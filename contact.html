@@ -12,8 +12,8 @@
 <meta property="og:image" content="https://gainstreetstrategy.com/home-poster.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="site-footer.css">
-<link rel="stylesheet" href="contact.css?v=20261216">
-<script src="contact.js?v=20261216b"></script>
+<link rel="stylesheet" href="contact.css?v=20261216c">
+<script src="contact.js?v=20261216c"></script>
 <noscript><style>.booking-widget{display:none}</style></noscript>
 <link rel="preload" as="font" href="home-montserrat.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css?v=20261216">
@@ -46,9 +46,9 @@
     <div class="gs-wrap lead-wide">
       <div class="lead-copy">
         <div class="only-roof">
-          <p class="gs-badge">Gain Street for roofers</p>
+          <p class="gs-badge" id="roof-audience">For roofing contractors</p>
           <h1>We build your roofing website and handle everything for <em>US$97/month.</em></h1>
-          <p class="pitch">Show off your best jobs and make it easy for customers to request a quote from their phone.</p>
+          <p class="pitch">Show homeowners and property managers your best work. Make it easy to request a quote from their phone.</p>
         </div>
         <div class="only-general">
           <p class="gs-badge">Get in touch</p>
@@ -59,14 +59,109 @@
           <a class="gs-action" href="#website-calendar"><span id="book-cta">Book a free 30-minute call</span> <span aria-hidden="true">↓</span></a>
           <a class="gs-text" data-email href="mailto:info@gainstreetstrategy.com">Email us</a>
         </div>
+        <div class="only-roof offer-jumps">
+          <a href="#packages">Compare packages <span aria-hidden="true">↓</span></a>
+          <a href="#roofing-work">See our work <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
       <figure class="only-roof lead-proof">
-        <a href="results.html#client-websites" aria-label="Explore the Texas Roof Repair website and other client projects">
+        <a href="#roofing-work" aria-label="See four more roofing website projects">
           <img src="images/website-texas-roof-repair.webp" alt="Texas Roof Repair website on a desktop computer" width="800" height="600">
           <img class="phone" src="images/texas-roof-repair-mobile.jpg" alt="Mobile view with a roof assessment request button" width="390" height="760">
         </a>
-        <figcaption>Texas Roof Repair <a href="results.html#more-websites">More roofing websites →</a></figcaption>
+        <figcaption>Texas Roof Repair <a href="#roofing-work">4 more websites ↓</a></figcaption>
       </figure>
+    </div>
+  </section>
+  <section class="only-roof proof-section" id="roofing-work" aria-labelledby="work-heading">
+    <div class="gs-wrap">
+      <div class="proof-intro">
+        <div>
+          <p class="gs-badge">Our work</p>
+          <h2 id="work-heading">Roofing websites in action</h2>
+        </div>
+        <a href="#packages" class="gs-text">Compare packages <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="proof-grid">
+        <figure>
+          <a class="proof-open" href="images/portfolio-tidewater.png" aria-label="Enlarge the Tidewater Roofing website">
+            <img loading="lazy" decoding="async" src="images/portfolio-tidewater.png" width="1905" height="904" alt="Tidewater Roofing homepage with a service request form next to the residential and commercial options">
+          </a>
+          <figcaption>
+            <h3>Tidewater Roofing</h3>
+            <p>Homeowners and property managers can request service right on the homepage.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="proof-open" href="images/portfolio-sellax.png" aria-label="Enlarge the Sellax Roofing website">
+            <img loading="lazy" decoding="async" src="images/portfolio-sellax.png" width="1905" height="904" alt="Sellax Roofing’s commercial roofing homepage with a yellow Report a Leak button">
+          </a>
+          <figcaption>
+            <h3>Sellax Roofing</h3>
+            <p>When a roof leaks, a building manager can find “Report a Leak” at the top of the page.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="proof-open" href="images/portfolio-ama-roof.png" aria-label="Enlarge the AMA Roof Solutions website">
+            <img loading="lazy" decoding="async" src="images/portfolio-ama-roof.png" width="1905" height="904" alt="AMA Roof Solutions showing its commercial and industrial roofing services in the Dallas and Fort Worth area">
+          </a>
+          <figcaption>
+            <h3>AMA Roof Solutions</h3>
+            <p>Facility managers can see which buildings AMA serves and where its crews work in North Texas.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="proof-open" href="images/portfolio-refresh-exteriors.png" aria-label="Enlarge the Refresh Exteriors website">
+            <img loading="lazy" decoding="async" src="images/portfolio-refresh-exteriors.png" width="1920" height="911" alt="Refresh Exteriors showing a consultation form and instant quote option for Twin Cities customers">
+          </a>
+          <figcaption>
+            <h3>Refresh Exteriors</h3>
+            <p>Customers in the Twin Cities can choose a service and request a consultation in one step.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="proof-credit">Selected projects we’ve worked on, including collaborations with development partners. Each site reflects that contractor’s project scope.</p>
+    </div>
+    <dialog id="proof-viewer" aria-labelledby="proof-title">
+      <div class="viewer-tools">
+        <h3 id="proof-title" aria-live="polite">Website preview</h3>
+        <form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
+      </div>
+      <div class="viewer-image"></div>
+      <div class="viewer-tools">
+        <button type="button" data-step="-1" aria-label="Previous website">← <span>Previous</span></button>
+        <a class="gs-text" href="images/portfolio-tidewater.png" target="_blank" rel="noopener">Full size ↗</a>
+        <button type="button" data-step="1" aria-label="Next website"><span>Next</span> →</button>
+      </div>
+    </dialog>
+  </section>
+  <section class="only-roof package-section" id="packages" aria-labelledby="package-title">
+    <div class="gs-wrap">
+      <p class="gs-badge">Website packages</p>
+      <h2 id="package-title">How would you like to get started?</h2>
+      <div class="package-grid">
+        <article class="package-monthly">
+          <h3>Build &amp; manage</h3>
+          <p class="monthly-price">US$97<span>/month</span></p>
+          <p>Tell us which jobs you want more of. We’ll build your roofing website and handle it for you.</p>
+          <ul>
+            <li>Show customers your work and service area</li>
+            <li>Make it easy to call or request a quote on a phone</li>
+            <li>Start with or without an existing website</li>
+          </ul>
+          <a href="#website-calendar" class="gs-action gs-gold" data-book>Book a free call with Alex <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="package-projects">
+          <h3>One-time website builds</h3>
+          <p>Prefer a project quote? Choose a site size. We’ll confirm the pages and price with you.</p>
+          <ul class="size-list">
+            <li><strong>Compact <span>5 pages</span></strong>Your services, your company and a way to request a quote.</li>
+            <li><strong>Mid-size <span>10 or 15 pages</span></strong>Give each service its own page and feature jobs in the towns you serve.</li>
+            <li><strong>Expanded <span>20 or 25 pages</span></strong>Cover multiple locations, more services and a larger project gallery.</li>
+          </ul>
+          <a class="gs-text" data-project-quote href="mailto:info@gainstreetstrategy.com?subject=One-time%20roofing%20website%20quote">Ask for a project quote <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
     </div>
   </section>
   <div class="gs-wrap contact-at">
