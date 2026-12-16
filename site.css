@@ -1,0 +1,83 @@
+/* Shared navigation, typography and controls for Gain Street business pages. */
+@font-face{font-family:GSDisplay;src:url('home-montserrat.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:GSBook;src:url('home-lora.woff2') format('woff2');font-weight:400 700;font-display:swap}
+:root{--gs-ink:#142f4c;--gs-blue:#1a3a5c;--gs-gold:#ffb703;--gs-red:#aa0033;--gs-paper:#faf0df;--gs-line:#d8dfe7;--gs-top:78px;--gs-title:GSDisplay,Montserrat,Arial,sans-serif;--gs-serif:GSBook,Lora,Georgia,serif}
+html{scroll-padding-top:var(--gs-top)}
+body{margin:0}
+.gs-head,.gs-head *,.gs-skip,.gs-action,.gs-badge{box-sizing:border-box}
+.gs-head{position:sticky;top:0;z-index:90;background:white;box-shadow:0 1px 0 #192e441a;color:var(--gs-ink);font:700 14px/1.4 var(--gs-title)}
+.gs-bar,.gs-wrap{width:min(1192px,90%);margin-inline:auto}
+.gs-bar{display:flex;min-height:var(--gs-top);gap:clamp(18px,2vw,38px);align-items:center}
+.gs-brand{display:flex;flex-shrink:0;margin-right:auto}
+.gs-brand img{display:block;width:clamp(169px,16vw,217px);height:auto}
+.gs-links{display:flex;gap:clamp(15px,1.8vw,28px);align-items:center}
+.gs-links a,.gs-head a,.gs-menu{font:inherit;text-decoration:none;color:inherit;white-space:nowrap}
+.gs-links a{padding:14px 0;position:relative}
+.gs-links a:hover,.gs-links a[aria-current]{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:3px;text-decoration-color:var(--gs-gold)}
+.gs-menu,.gs-links .gs-mobile-only{display:none}
+.gs-skip{position:fixed;inset:8px auto auto 8px;z-index:200;transform:translateY(-160%);font:700 15px var(--gs-title);background:#fff;color:var(--gs-ink);padding:14px}
+.gs-skip:focus{transform:none}
+a.gs-action,button.gs-action{display:inline-flex;align-items:center;justify-content:center;min-height:50px;font:750 15px/1.4 var(--gs-title);letter-spacing:-.01em;padding:14px 23px;gap:14px;text-decoration:none;border-radius:6px;border:0;background:var(--gs-red);color:#fff;cursor:pointer;transition:background-color .18s}
+a.gs-action:hover,button.gs-action:hover{color:#fff;background:#860129;text-decoration:none}
+.gs-head .gs-action{min-height:44px;padding:12px 19px;font-size:14px}
+a.gs-gold{background:var(--gs-gold);color:#112d48}
+a.gs-gold:hover{background:#ffcd4c;color:#112d48}
+a.gs-text{font:700 15px/1.5 var(--gs-title);color:var(--gs-ink);text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--gs-gold);text-underline-offset:5px}
+a.gs-text:hover{text-decoration-color:currentColor}
+.gs-badge{display:flex;align-items:center;gap:12px;font:800 12px/1.5 var(--gs-title);letter-spacing:.12em;text-transform:uppercase;color:var(--gs-ink);margin:0 0 16px}
+.gs-badge::before{content:"";display:inline-block;flex:none;width:34px;height:3px;background:var(--gs-gold)}
+.gs-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:16px 26px}
+body :is(a,button,input,textarea,select,summary):focus-visible{outline:3px solid #1267a7;outline-offset:4px;box-shadow:0 0 0 4px #fff}
+body [hidden]{display:none!important}
+body .gss-footer a{overflow-wrap:anywhere}
+body .gss-footer li,body .gss-footer .footer-bottom{color:#eef4f8}
+body .gss-footer .footer-tagline{opacity:1;color:#eef4f8}
+body .gss-footer .social-icons a{width:40px;height:40px}
+body .gss-footer .footer-legal a{text-decoration:underline;text-underline-offset:4px}
+body .gss-footer .footer-bottom{row-gap:16px}
+body .gss-footer .footer-container{max-width:1240px}
+body .gss-footer .footer-grid{grid-template-columns:1.3fr .75fr 1fr minmax(224px,1.1fr);gap:32px}
+@media(max-width:1050px){
+  :root{--gs-top:68px}
+  .gs-bar{gap:20px}
+  .gs-menu{display:inline-flex;height:44px;align-items:center;justify-content:center;gap:9px;background:transparent;padding:0 4px;border:0;cursor:pointer}
+  .gs-menu span{width:21px;height:14px;border-block:2px solid;position:relative}
+  .gs-menu span:before{position:absolute;inset:4px 0 auto;content:"";border-top:2px solid}
+  .gs-menu[aria-expanded=true] span{border:0}
+  .gs-menu[aria-expanded=true] span:before,.gs-menu[aria-expanded=true] span:after{content:"";position:absolute;inset:6px 0 auto;border-top:2px solid;transform:rotate(45deg)}
+  .gs-menu[aria-expanded=true] span:after{transform:rotate(-45deg)}
+  .gs-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:6px 5% 18px;box-shadow:0 18px 22px #12273b24;max-height:calc(100dvh - var(--gs-top));overflow:auto;border-top:1px solid var(--gs-line)}
+  .gs-links.is-open,.gs-links a,.gs-links .gs-mobile-only{display:block}
+  .gs-links a{font-size:16px;border-bottom:1px solid #e2e8ee}
+  .gs-links a:last-child{border:none}
+  .gs-links a[aria-current]{color:var(--gs-red);text-decoration:none}
+  .gs-head .gs-action{margin-left:auto;order:-1}
+  .gs-head .gs-brand{order:-2}
+  body .gss-footer .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  :root{--gs-top:62px}
+  .gs-bar{width:92%;gap:12px}
+  .gs-brand img{width:clamp(120px,40vw,176px)}
+  .gs-head .gs-action{font-size:12px;min-height:40px;padding:10px 13px}
+  .gs-menu{font-size:0;gap:0;width:40px}
+  .gs-badge{font-size:11px;letter-spacing:.08em;gap:8px}
+  .gs-badge::before{width:23px}
+  .gs-buttons{gap:15px 20px}
+  a.gs-action{padding:14px 17px;font-size:14px}
+  body .gss-footer .footer-grid{grid-template-columns:1fr 1fr;gap:22px}
+  body .gss-footer .footer-grid>div:first-child,body .gss-footer .footer-grid>div:last-child{grid-column:1/-1}
+  body .gss-footer .footer-badge{width:70px;height:70px}
+  body .gss-footer li{padding:8px 0}
+}
+@media(prefers-reduced-motion:reduce){
+ html,html *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+@media print{.gs-head,.gs-skip,.gss-footer,.hero-video,.hero-video-toggle{display:none!important}}
+
+/* Keep anchored sections directly below the common header. */
+body main :is(section,article,details,div,h2,h3)[id]:target{scroll-margin-top:16px}
+body main #book-a-call:target{scroll-margin-top:0}
+body main #website-calendar:target{scroll-margin-top:22px}
+html.js body main h1,html.js body main h2{opacity:1;transform:none;transition:none}
+@media(max-width:420px){.front a.gs-text{font-size:14px}}

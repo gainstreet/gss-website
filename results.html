@@ -4,13 +4,13 @@
 <script>document.documentElement.classList.add('js');</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Results — Gain Street Strategy</title>
-<meta name="description" content="See the real results Gain Street Strategy has delivered for roofing and construction contractors — from branding and websites to lead generation campaigns.">
+<title>Roofing Website Examples and Design Portfolio | Gain Street Strategy</title>
+<meta name="description" content="Explore the Texas Roof Repair and Tidewater Roofing websites, browse client booklets and see how Gain Street designs branding, print and digital work.">
 <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<meta property="og:title" content="Results — Gain Street Strategy">
-<meta property="og:description" content="Real results Gain Street Strategy has delivered for roofing and construction contractors.">
+<meta property="og:title" content="Roofing Website Examples and Design Portfolio | Gain Street Strategy">
+<meta property="og:description" content="Explore the Texas Roof Repair and Tidewater Roofing websites, browse client booklets and see how Gain Street designs branding, print and digital work.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="images/work-sample-01.webp">
+<meta property="og:image" content="https://gainstreetstrategy.com/images/texas-roof-repair-desktop.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
@@ -635,135 +635,210 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
   .lightbox-prev{left:8px}
   .lightbox-next{right:8px}
 }
+
+/* Project and founder layouts */
+.js h1,.js h2{opacity:1;transform:none;transition:none}
+.showcase-intro{padding:clamp(42px,6vw,84px) 0;background:var(--navy);color:white}
+.showcase-intro .container{display:grid;grid-template-columns:1fr 1.18fr;gap:clamp(32px,5vw,76px);align-items:center}
+.showcase-intro h1{font-size:clamp(38px,4.1vw,59px);letter-spacing:-.035em;color:white;text-wrap:balance}
+.showcase-intro .lede{font-size:clamp(17px,1.45vw,20px);margin:21px 0 26px;color:#f6f8fb;max-width:54ch}
+.showcase-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+.showcase-actions a:not(.btn),.project-text-link{display:inline-flex;align-items:center;gap:6px;text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:5px;min-height:44px;font:700 15px/1.4 'Inter',sans-serif}
+.showcase-actions a:hover:not(.btn),.project-text-link:hover{text-decoration-color:currentColor}
+.showcase-intro .btn,.final-cta .btn{padding:15px 22px}
+.testimonials,.final-cta{padding:clamp(46px,6vw,80px) 0}
+.testimonial-card{padding:clamp(20px,2vw,28px);gap:15px}
+.testimonial-card blockquote{font-size:16px}
+.testimonial-card .author-logo{border-radius:5px;width:64px;height:44px;padding:3px}
+.testimonial-card .author-logo img{object-fit:contain}
+.author-meta span{color:#526173}
+.final-cta h2,.testimonials h2{text-wrap:balance}
+.final-cta .lede{font-size:18px;margin-bottom:24px}
+:is(.showcase-intro,.final-cta,.work-samples) a:focus-visible,.work-samples button:focus-visible,.lightbox-overlay button:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+@media(max-width:900px){
+  .showcase-intro .container{grid-template-columns:minmax(0,1fr)}
+  .showcase-intro .lede{max-width:60ch}
+  .testimonial-grid{gap:16px;margin-top:26px}
+}
+@media(max-width:480px){
+  .showcase-intro h1{font-size:clamp(32px,9.5vw,40px)}
+  .showcase-intro .container{gap:24px}
+  .showcase-actions{gap:8px 18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work-card,.filter-btn,.btn,.results-card{transition:none}}
+
+#client-websites,#client-booklets,#work-samples,#more-websites{scroll-margin-top:94px}
+.project-preview{position:relative;padding:0 12% 0 1%;margin:12px 0 0}
+.project-monitor{position:relative;border:clamp(5px,.75vw,10px) solid #151b24;border-radius:12px 12px 4px 4px;box-shadow:0 0 0 1px #929aa1,0 18px 29px #0d203e7d;background:#151b24}
+.project-monitor::after{content:"";display:block;position:absolute;left:-6%;bottom:-6%;width:112%;height:4%;background:linear-gradient(#e6e8ea 2%,#9da7b0 60%,#747d87);border-radius:3px 3px 16px 16px}
+.project-monitor::before{content:"";position:absolute;z-index:1;bottom:-3.5%;left:42%;width:16%;height:1.5%;background:#747d87;border-radius:0 0 8px 8px}
+.project-phone{position:absolute;bottom:-9%;right:0;width:22%;border:clamp(4px,.55vw,7px) solid #111722;background:#111722;border-radius:16% / 8%;box-shadow:0 0 0 2px #929aa1,0 12px 18px #081c324d;overflow:hidden}
+.project-preview img{width:100%;height:auto}
+.project-preview figure{margin:0}
+.project-jumps{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 25px;color:var(--navy);margin-top:34px}
+.more-sites{padding:clamp(46px,5vw,68px) 0;background:#fffbf5}
+.more-sites .container{max-width:1080px}
+.more-sites h2{text-align:center;text-wrap:balance}
+.website-showcase{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px;margin-top:28px}
+.website-item .monitor-mockup{max-width:410px}
+.website-item h3,.results-card h3{font-size:clamp(18px,1.9vw,22px)}
+.website-item p,.results-card p{color:#425366;font-size:16px}
+.website-item p{max-width:36ch}
+.website-item .visit-site,.results-card .view-booklet{background:transparent;color:var(--navy);border-radius:0;font-size:15px;letter-spacing:0;text-transform:none;padding:10px 0 8px;min-height:44px;border-bottom:2px solid var(--amber);margin-top:auto}
+.website-item .visit-site:hover,.results-card .view-booklet:hover{border-color:var(--navy)}
+.portfolio-offer{margin-top:46px;border-top:1px solid #d8cbb5;padding-top:34px;display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center;justify-content:space-between}
+.portfolio-offer h3{font-size:clamp(21px,2.6vw,30px);text-wrap:balance}
+.portfolio-offer p{font-size:17px;margin-top:6px}
+.portfolio-offer .project-text-link{color:var(--navy)}
+#client-booklets,.work-samples{padding:clamp(46px,6vw,80px) 0}
+#client-booklets .results-grid{margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px)}
+.results-card{box-shadow:none;border:none;padding:0;gap:8px}
+.results-card .flipbook-cover{width:min(80%,276px);margin-bottom:12px;background:#f1f3f6;aspect-ratio:17/22}
+.results-card .flipbook-cover img{object-fit:contain}
+.filter-btn{min-height:44px}
+.work-card{border-radius:5px}
+button.work-image{border:0;width:100%;cursor:zoom-in;background:white}
+.work-card:focus-within{outline:3px solid var(--amber);outline-offset:4px}
+.work-image .ph-label{inset:auto 0 0 0;background:linear-gradient(transparent,rgba(8,26,45,.88));padding:28px 12px 10px;text-align:left;font-size:11px;letter-spacing:.06em}
+#lightbox{border:none;margin:0;max-width:none;max-height:none;width:100%;height:100%;background:rgba(10,20,30,.96);color:white;padding:24px}
+#lightbox[open]{display:flex;flex-direction:column;gap:12px}
+#lightbox::backdrop{background:#0a141e}
+#lightbox img{max-width:calc(100vw - 176px);max-height:calc(100dvh - 136px);border-radius:2px}
+#lightbox .lightbox-caption{font:600 15px/1.4 'Inter',sans-serif}
+#lightbox .lightbox-close{right:22px;top:14px;transform:none;font-size:32px}
+body:has(#lightbox[open]){overflow:hidden}
+@media(max-width:900px){
+  .project-preview{width:95%;max-width:590px;justify-self:center;margin:12px 0 30px}
+  .work-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+}
+@media(max-width:680px){
+  .website-showcase,#client-booklets .results-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .work-filter{gap:6px;margin-top:22px}
+  .filter-btn{padding:8px 11px}
+  .work-image .ph-label{font-size:10px;letter-spacing:.015em;padding:25px 8px 7px}
+  #lightbox .lightbox-nav{width:44px;height:44px}
+  #lightbox .lightbox-prev,#lightbox .lightbox-next{top:auto;bottom:24px;transform:none}
+  #lightbox .lightbox-prev{left:calc(50% - 65px)}
+  #lightbox .lightbox-next{right:calc(50% - 65px)}
+  #lightbox img{max-width:96vw;max-height:calc(100dvh - 210px)}
+  .portfolio-offer .showcase-actions{align-items:flex-start;flex-direction:column}
+}
 </style>
 <link rel="stylesheet" href="site-footer.css">
+<link rel="preload" as="font" href="home-montserrat.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=20261216">
+<script src="site.js?v=20261216" defer></script>
+<noscript><style>.gs-menu{display:none}.gs-head{position:static}.gs-bar{flex-wrap:wrap;padding:10px 0}.gs-links{position:static;display:flex;flex-wrap:wrap;box-shadow:none;padding:0;gap:8px 16px}.gs-links a{padding:6px 0}</style></noscript>
+<link rel="canonical" href="https://gainstreetstrategy.com/results.html">
+<meta property="og:url" content="https://gainstreetstrategy.com/results.html">
 </head>
 <body>
-
-<section id="results">
-
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="index.html" class="logo"><img src="images/gss-horizontal-logo.svg" alt="Gain Street Strategy"></a>
-      <ul class="nav-links">
-        <li class="nav-dropdown">
-          <a href="services.html" class="nav-dropdown-trigger">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
-          <ul class="nav-dropdown-menu">
-            <li><a href="services.html">Services Overview</a></li>
-            <li><a href="branding.html">Branding &amp; Design</a></li>
-            <li><a href="websites.html">Websites</a></li>
-            <li><a href="crm.html">CRM</a></li>
-          </ul>
-        </li>
-        <li><a href="results.html" class="active">Results</a></li>
-        <li><a href="about.html">About</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <a href="contact.html" class="btn nav-cta">Get in touch</a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <ul class="mobile-menu-links">
-        <li class="mobile-dropdown">
-          <button type="button" class="mobile-dropdown-trigger">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
-          <ul class="mobile-dropdown-menu">
-            <li><a href="services.html">Services Overview</a></li>
-            <li><a href="branding.html">Branding &amp; Design</a></li>
-            <li><a href="websites.html">Websites</a></li>
-            <li><a href="crm.html">CRM</a></li>
-          </ul>
-        </li>
-        <li><a href="results.html">Results</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <a href="contact.html" class="btn mobile-menu-cta">Get in touch</a>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <div class="hero-dark">
-    <div class="container">
-      <span class="eyebrow">Results</span>
-      <h1>Real results for <span class="amber-mark">real contractors.</span></h1>
-      <p class="lede">We're putting together detailed case studies from our clients. Check back soon — or book a call and we'll walk you through what we've done.</p>
-      <div class="hero-actions">
-        <a href="contact.html" class="btn btn-lg"><span class="chk">✓</span>Get in touch</a>
-      </div>
-    </div>
+<a class="gs-skip" href="#main">Skip to content</a>
+<header class="gs-head">
+  <div class="gs-bar">
+    <a class="gs-brand" href="index.html" aria-label="Gain Street Strategy home"><img src="images/gss-horizontal-logo.svg" width="215" height="43" alt="Gain Street Strategy"></a>
+    <button type="button" class="gs-menu" aria-controls="gs-links" aria-expanded="false" aria-label="Open menu">Menu<span aria-hidden="true"></span></button>
+    <nav class="gs-links" id="gs-links" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="websites.html">Websites</a>
+      <a href="branding.html">Branding</a>
+      <a href="services.html#marketing">Marketing</a>
+      <a href="crm.html">CRM</a>
+      <a href="results.html" aria-current="page">Our work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="gs-mobile-only">Contact</a>
+    </nav>
+    <a class="gs-action" href="contact.html#book-a-call">Book a call</a>
   </div>
+</header>
 
-  <!-- FLIPBOOK SHOWCASE -->
-  <section class="section" style="background:#fff">
-    <div class="container">
-      <div class="center" style="max-width:780px;margin:0 auto 12px">
-        <span class="eyebrow">Take a look</span>
-        <h2>Browse our work, page by page.</h2>
-        <p class="lede" style="margin-top:12px">A few interactive booklets we've put together for clients — flip through branding guidelines and capability documents right in your browser.</p>
+<main id="main" tabindex="-1"><section id="results">
+
+
+
+  <section id="client-websites" aria-labelledby="featured-title">
+    <div class="showcase-intro">
+      <div class="container">
+        <div>
+          <span class="eyebrow">Featured roofing website</span>
+          <h1 id="featured-title">Texas Roof Repair<span class="amber-mark">.</span></h1>
+          <p class="lede">A building owner can see the crew at work, browse completed projects and request a roof assessment right from their phone.</p>
+          <div class="showcase-actions">
+            <a href="https://texasroofrepair.com/" target="_blank" rel="noopener" class="btn" aria-label="Visit Texas Roof Repair in a new tab">Visit the live site <span aria-hidden="true">↗</span></a>
+            <a href="#more-websites">More websites <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="project-preview">
+          <div class="project-monitor"><img src="images/texas-roof-repair-desktop.jpg" alt="Texas Roof Repair homepage with links to roofing services and a project gallery" width="1200" height="740" fetchpriority="high"></div>
+          <div class="project-phone"><img src="images/texas-roof-repair-mobile.jpg" alt="The mobile homepage with a Request a Roof Assessment button" width="390" height="760"></div>
+        </figure>
       </div>
-      <div class="results-grid">
-        <div class="results-card">
-          <a class="flipbook-cover" href="https://heyzine.com/flip-book/da82b1f7d7.html" target="_blank" rel="noopener">
-            <img src="images/flipbook-centerpoint-cover.webp" alt="Centerpoint Connect Branding Guidelines cover">
-          </a>
-          <h4>Centerpoint Connect</h4>
-          <p>Branding guidelines</p>
-          <a class="view-booklet" href="https://heyzine.com/flip-book/da82b1f7d7.html" target="_blank" rel="noopener">View booklet</a>
+    </div>
+    <div class="more-sites" id="more-websites">
+      <div class="container">
+        <h2>More of our roofing websites</h2>
+        <div class="website-showcase">
+          <article class="website-item">
+            <div class="monitor-mockup"><img src="images/website-tidewater-roofing.webp" width="800" height="600" loading="lazy" decoding="async" alt="Tidewater Roofing homepage on a desktop monitor"></div>
+            <h3>Tidewater Roofing</h3>
+            <p>Commercial and residential roofing services</p>
+            <a class="visit-site" href="https://tidewaterroofing.com/" target="_blank" rel="noopener" aria-label="Visit Tidewater Roofing in a new tab">Visit Tidewater Roofing</a>
+          </article>
+          <article class="website-item">
+            <div class="monitor-mockup"><img src="images/website-rapid-roof-care.webp" width="800" height="600" loading="lazy" decoding="async" alt="Rapid Roof Care homepage on a desktop monitor"></div>
+            <h3>Rapid Roof Care</h3>
+            <p>Licensing and business support for roofers</p>
+            <a class="visit-site" href="https://rapidroofcare.com/" target="_blank" rel="noopener" aria-label="Visit Rapid Roof Care in a new tab">Visit Rapid Roof Care</a>
+          </article>
         </div>
-        <div class="results-card">
-          <a class="flipbook-cover" href="https://heyzine.com/flip-book/Waterline-Marine-Cosmetics" target="_blank" rel="noopener">
-            <img src="https://cdnc.heyzine.com/files/uploaded/7fe083bf2b379225efca13ff6a5149ef4cfe8e6a.pdf-thumb.jpg" alt="Waterline Services Guide cover">
-          </a>
-          <h4>Waterline Marine Cosmetics</h4>
-          <p>Services guide</p>
-          <a class="view-booklet" href="https://heyzine.com/flip-book/Waterline-Marine-Cosmetics" target="_blank" rel="noopener">View booklet</a>
-        </div>
-        <div class="results-card">
-          <a class="flipbook-cover" href="https://heyzine.com/flip-book/108c351dc3.html" target="_blank" rel="noopener">
-            <img src="https://cdnc.heyzine.com/files/uploaded/v3/108c351dc311b623bfbe9ba689b7ba3a679c5491.pdf-thumb.jpg" alt="Texas Roof Repair Commercial Capabilities cover">
-          </a>
-          <h4>Texas Roof Repair</h4>
-          <p>Commercial capabilities</p>
-          <a class="view-booklet" href="https://heyzine.com/flip-book/108c351dc3.html" target="_blank" rel="noopener">View booklet</a>
+        <div class="portfolio-offer">
+          <div>
+            <h3>Want a website for your roofing business?</h3>
+            <p>We build your site and handle everything for <strong>US$97/month.</strong></p>
+          </div>
+          <div class="showcase-actions">
+            <a class="btn" href="contact.html?from=websites#book-a-call">Book a free 30-minute call</a>
+            <a class="project-text-link" href="websites.html">Website details</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- WEBSITES -->
-  <section class="section" id="client-websites" style="background:var(--cream);scroll-margin-top:85px">
+  <!-- FLIPBOOK SHOWCASE -->
+  <section id="client-booklets" class="section">
     <div class="container">
       <div class="center" style="max-width:780px;margin:0 auto 12px">
-        <span class="eyebrow">Live sites</span>
-        <h2>Websites we've launched.</h2>
-        <p class="lede" style="margin-top:12px">A few client sites built and launched under the Gain Street Strategy playbook — click through to see them live.</p>
+        <span class="eyebrow">Client booklets</span>
+        <h2>Open a sales booklet or brand guide.</h2>
+        <p class="lede" style="margin-top:12px">See how each company presents its services, explains its experience or keeps its brand consistent.</p>
       </div>
-      <div class="website-showcase">
-        <div class="website-item">
-          <div class="monitor-mockup"><img src="images/website-rapid-roof-care.webp" alt="Rapid Roof Care website on a computer screen"></div>
-          <h4>Rapid Roof Care</h4>
-          <p>Roofing licensing &amp; business platform</p>
-          <a class="visit-site" href="https://rapidroofcare.com/" target="_blank" rel="noopener">Visit site</a>
+      <div class="results-grid">
+        <div class="results-card">
+          <a class="flipbook-cover" href="https://heyzine.com/flip-book/da82b1f7d7.html" target="_blank" rel="noopener">
+            <img width="966" height="1250" loading="lazy" decoding="async" src="images/flipbook-centerpoint-cover.webp" alt="Centerpoint Connect Branding Guidelines cover">
+          </a>
+          <h3>Centerpoint Connect</h3>
+          <p>Branding guidelines</p>
+          <a class="view-booklet" aria-label="View Centerpoint Connect brand guide in a new tab" href="https://heyzine.com/flip-book/da82b1f7d7.html" target="_blank" rel="noopener">View booklet</a>
         </div>
-        <div class="website-item">
-          <div class="monitor-mockup"><img src="images/website-tidewater-roofing.webp" alt="Tidewater Roofing website on a computer screen"></div>
-          <h4>Tidewater Roofing</h4>
-          <p>Commercial &amp; residential roofing</p>
-          <a class="visit-site" href="https://tidewaterroofing.com/" target="_blank" rel="noopener">Visit site</a>
+        <div class="results-card">
+          <a class="flipbook-cover" href="https://heyzine.com/flip-book/Waterline-Marine-Cosmetics" target="_blank" rel="noopener">
+            <img loading="lazy" decoding="async" src="https://cdnc.heyzine.com/files/uploaded/7fe083bf2b379225efca13ff6a5149ef4cfe8e6a.pdf-thumb.jpg" alt="Waterline Services Guide cover">
+          </a>
+          <h3>Waterline Marine Cosmetics</h3>
+          <p>Services guide</p>
+          <a class="view-booklet" aria-label="View Waterline services guide in a new tab" href="https://heyzine.com/flip-book/Waterline-Marine-Cosmetics" target="_blank" rel="noopener">View booklet</a>
         </div>
-        <div class="website-item">
-          <div class="monitor-mockup"><img src="images/website-texas-roof-repair.webp" alt="Texas Roof Repair website on a computer screen"></div>
-          <h4>Texas Roof Repair</h4>
-          <p>Commercial &amp; residential roofing</p>
-          <a class="visit-site" href="https://texasroofrepair.com/" target="_blank" rel="noopener">Visit site</a>
+        <div class="results-card">
+          <a class="flipbook-cover" href="https://heyzine.com/flip-book/108c351dc3.html" target="_blank" rel="noopener">
+            <img loading="lazy" decoding="async" src="https://cdnc.heyzine.com/files/uploaded/v3/108c351dc311b623bfbe9ba689b7ba3a679c5491.pdf-thumb.jpg" alt="Texas Roof Repair Commercial Capabilities cover">
+          </a>
+          <h3>Texas Roof Repair</h3>
+          <p>Commercial capabilities</p>
+          <a class="view-booklet" aria-label="View Texas Roof Repair capabilities booklet in a new tab" href="https://heyzine.com/flip-book/108c351dc3.html" target="_blank" rel="noopener">View booklet</a>
         </div>
-      </div>
-      <div class="center" style="margin-top:72px">
-        <p class="lede" style="margin-bottom:20px">Want a site like these for your business?</p>
-        <a href="websites.html" class="btn btn-lg"><span class="chk">✓</span>Explore website services</a>
       </div>
     </div>
   </section>
@@ -773,195 +848,195 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
     <div class="container">
       <div class="center" style="max-width:740px;margin:0 auto 12px">
         <span class="eyebrow">Work samples</span>
-        <h2>A closer look at the work.</h2>
-        <p class="lede" style="margin-top:12px">Branding, print collateral, and digital work we've shipped for contractors — while the full case studies are being written up.</p>
+        <h2>Explore our design work.</h2>
+        <p class="lede" style="margin-top:12px">Choose a category and select an image to see it full size.</p>
       </div>
-      <div class="work-filter" role="tablist" aria-label="Filter work samples by type">
-        <button type="button" class="filter-btn active" data-filter="all">All</button>
-        <button type="button" class="filter-btn" data-filter="branding">Branding</button>
-        <button type="button" class="filter-btn" data-filter="print">Print</button>
-        <button type="button" class="filter-btn" data-filter="digital">Digital</button>
+      <div class="work-filter" role="group" aria-label="Filter work samples by type">
+        <button type="button" class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="branding">Branding</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="print">Print</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="digital">Digital</button>
       </div>
       <div class="work-grid-wrap">
       <div class="work-grid">
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-01.webp" alt="Roof Care Booklet">
-            <div class="ph-label">Roof Care Booklet</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Roof Care Booklet">
+            <img width="1200" height="1200" src="images/work-sample-01.webp" alt="Roof Care Booklet" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Roof Care Booklet</span>
+          </button>
         </div>
         <div class="work-card" data-category="branding">
-          <div class="work-image">
-            <img src="images/work-sample-02.webp" alt="Van Decal">
-            <div class="ph-label">Van Decal</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Van Decal">
+            <img width="1200" height="1200" src="images/work-sample-02.webp" alt="Van Decal" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Van Decal</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-03.webp" alt="Mailer Postcard">
-            <div class="ph-label">Mailer Postcard</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Mailer Postcard">
+            <img width="1200" height="1200" src="images/work-sample-03.webp" alt="Mailer Postcard" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Mailer Postcard</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-04.webp" alt="Roll-Up Banner: We're Hiring">
-            <div class="ph-label">Roll-Up Banner: We're Hiring</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Roll-Up Banner: We're Hiring">
+            <img width="1200" height="1200" src="images/work-sample-04.webp" alt="Roll-Up Banner: We're Hiring" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Roll-Up Banner: We're Hiring</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-05.webp" alt="A-Stand Sign">
-            <div class="ph-label">A-Stand Sign</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge A-Stand Sign">
+            <img width="1200" height="1200" src="images/work-sample-05.webp" alt="A-Stand Sign" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">A-Stand Sign</span>
+          </button>
         </div>
         <div class="work-card" data-category="digital">
-          <div class="work-image">
-            <img src="images/work-sample-06.webp" alt="Social Media Post">
-            <div class="ph-label">Social Media Post</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Social Media Post">
+            <img width="1200" height="1200" src="images/work-sample-06.webp" alt="Social Media Post" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Social Media Post</span>
+          </button>
         </div>
         <div class="work-card" data-category="digital">
-          <div class="work-image">
-            <img src="images/work-sample-07.webp" alt="Email Signature">
-            <div class="ph-label">Email Signature</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Email Signature">
+            <img width="1200" height="1200" src="images/work-sample-07.webp" alt="Email Signature" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Email Signature</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-08.webp" alt="Roll-Up Banner">
-            <div class="ph-label">Roll-Up Banner</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Roll-Up Banner">
+            <img width="1200" height="1200" src="images/work-sample-08.webp" alt="Roll-Up Banner" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Roll-Up Banner</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-09.webp" alt="Sales Booklet">
-            <div class="ph-label">Sales Booklet</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Sales Booklet">
+            <img width="1200" height="1200" src="images/work-sample-09.webp" alt="Sales Booklet" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Sales Booklet</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-10.webp" alt="Mailer Postcard: Services Overview">
-            <div class="ph-label">Mailer Postcard: Services Overview</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Mailer Postcard: Services Overview">
+            <img width="1200" height="1200" src="images/work-sample-10.webp" alt="Mailer Postcard: Services Overview" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Mailer Postcard: Services Overview</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-11.webp" alt="Flyer: Reactive vs. Preventative Maintenance">
-            <div class="ph-label">Flyer: Reactive vs. Preventative Maintenance</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Flyer: Reactive vs. Preventative Maintenance">
+            <img width="1200" height="1200" src="images/work-sample-11.webp" alt="Flyer: Reactive vs. Preventative Maintenance" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Flyer: Reactive vs. Preventative Maintenance</span>
+          </button>
         </div>
         <div class="work-card" data-category="branding">
-          <div class="work-image">
-            <img src="images/work-sample-12.webp" alt="Letterhead">
-            <div class="ph-label">Letterhead</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Letterhead">
+            <img width="1200" height="1200" src="images/work-sample-12.webp" alt="Letterhead" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Letterhead</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-13.webp" alt="RoofCare Booklet: Multi-Family Properties">
-            <div class="ph-label">RoofCare Booklet: Multi-Family Properties</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge RoofCare Booklet: Multi-Family Properties">
+            <img width="1200" height="1200" src="images/work-sample-13.webp" alt="RoofCare Booklet: Multi-Family Properties" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">RoofCare Booklet: Multi-Family Properties</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-14.webp" alt="Roll-Up Banner: For Commercial Roofers">
-            <div class="ph-label">Roll-Up Banner: For Commercial Roofers</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Roll-Up Banner: For Commercial Roofers">
+            <img width="1200" height="1200" src="images/work-sample-14.webp" alt="Roll-Up Banner: For Commercial Roofers" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Roll-Up Banner: For Commercial Roofers</span>
+          </button>
         </div>
         <div class="work-card" data-category="digital">
-          <div class="work-image">
-            <img src="images/work-sample-15.webp" alt="Leak Alert App">
-            <div class="ph-label">Leak Alert App</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Leak Alert App">
+            <img width="1200" height="1200" src="images/work-sample-15.webp" alt="Leak Alert App" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Leak Alert App</span>
+          </button>
         </div>
         <div class="work-card" data-category="branding">
-          <div class="work-image">
-            <img src="images/work-sample-16.webp" alt="Business Cards">
-            <div class="ph-label">Business Cards</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Business Cards">
+            <img width="1200" height="1200" src="images/work-sample-16.webp" alt="Business Cards" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Business Cards</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-17.webp" alt="Residential &amp; Commercial Booklet">
-            <div class="ph-label">Residential &amp; Commercial Booklet</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Residential &amp; Commercial Booklet">
+            <img width="1200" height="1200" src="images/work-sample-17.webp" alt="Residential &amp; Commercial Booklet" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Residential &amp; Commercial Booklet</span>
+          </button>
         </div>
         <div class="work-card" data-category="digital">
-          <div class="work-image">
-            <img src="images/work-sample-18.webp" alt="Social Media Post">
-            <div class="ph-label">Social Media Post</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Social Media Post">
+            <img width="1200" height="1200" src="images/work-sample-18.webp" alt="Social Media Post" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Social Media Post</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-19.webp" alt="Recruitment Flyer">
-            <div class="ph-label">Recruitment Flyer</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Recruitment Flyer">
+            <img width="1200" height="1200" src="images/work-sample-19.webp" alt="Recruitment Flyer" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Recruitment Flyer</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-20.webp" alt="Leak Alert Booklet">
-            <div class="ph-label">Leak Alert Booklet</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Leak Alert Booklet">
+            <img width="1200" height="1200" src="images/work-sample-20.webp" alt="Leak Alert Booklet" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Leak Alert Booklet</span>
+          </button>
         </div>
         <div class="work-card" data-category="branding">
-          <div class="work-image">
-            <img src="images/work-sample-21.webp" alt="Business Cards">
-            <div class="ph-label">Business Cards</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Business Cards">
+            <img width="1200" height="1200" src="images/work-sample-21.webp" alt="Business Cards" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Business Cards</span>
+          </button>
         </div>
         <div class="work-card" data-category="branding">
-          <div class="work-image">
-            <img src="images/work-sample-22.webp" alt="Uniforms">
-            <div class="ph-label">Uniforms</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Uniforms">
+            <img width="1200" height="1200" src="images/work-sample-22.webp" alt="Uniforms" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Uniforms</span>
+          </button>
         </div>
         <div class="work-card" data-category="print">
-          <div class="work-image">
-            <img src="images/work-sample-23.webp" alt="App Booklet">
-            <div class="ph-label">App Booklet</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge App Booklet">
+            <img width="1200" height="1200" src="images/work-sample-23.webp" alt="App Booklet" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">App Booklet</span>
+          </button>
         </div>
         <div class="work-card" data-category="branding">
-          <div class="work-image">
-            <img src="images/work-sample-24.webp" alt="Business Card">
-            <div class="ph-label">Business Card</div>
-          </div>
+          <button type="button" class="work-image" aria-label="Enlarge Business Card">
+            <img width="1200" height="1200" src="images/work-sample-24.webp" alt="Business Card" loading="lazy" decoding="async">
+            <span class="ph-label" aria-hidden="true">Business Card</span>
+          </button>
         </div>
       </div>
       </div>
     </div>
   </section>
 
-  <!-- TESTIMONIALS (repeat) -->
+  <!-- Client feedback -->
   <section class="testimonials">
     <div class="container">
       <div class="center" style="max-width:700px;margin:0 auto 12px">
-        <span class="eyebrow">In the meantime</span>
-        <h2>Hear it from contractors directly</h2>
+        <span class="eyebrow">Client feedback</span>
+        <h2>What our clients say</h2>
       </div>
       <div class="testimonial-grid">
         <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
+          <div class="stars" role="img" aria-label="Five out of five stars">★★★★★</div>
           <blockquote>"Tom and the GSS team have been instrumental in building our brand. What sets them apart is Tom's commitment to truly understanding our company's unique persona."</blockquote>
           <div class="testimonial-author">
-            <div class="author-logo"><img src="images/Service AdvantEdge logo.webp" alt="Service AdvantEdge"></div>
+            <div class="author-logo"><img width="191" height="115" loading="lazy" decoding="async" src="images/Service AdvantEdge logo.webp" alt="Service AdvantEdge"></div>
             <div class="author-meta"><strong>Ross Friedman</strong><span>Service AdvantEdge</span></div>
           </div>
         </div>
         <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
+          <div class="stars" role="img" aria-label="Five out of five stars">★★★★★</div>
           <blockquote>"Tom and his team provide a wealth of experienced-based knowledge. They helped us streamline our ideas and get us to a much better spot with our marketing."</blockquote>
           <div class="testimonial-author">
-            <div class="author-logo"><img src="images/Refresh Exteriors logo.webp" alt="Refresh Exteriors"></div>
+            <div class="author-logo"><img width="191" height="115" loading="lazy" decoding="async" src="images/Refresh Exteriors logo.webp" alt="Refresh Exteriors"></div>
             <div class="author-meta"><strong>Zachary Schoop</strong><span>Refresh Exteriors</span></div>
           </div>
         </div>
         <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
+          <div class="stars" role="img" aria-label="Five out of five stars">★★★★★</div>
           <blockquote>"I had a fantastic experience working with Tom and the team at GSS. Their professionalism, responsiveness, and commitment to results were evident throughout the entire process."</blockquote>
           <div class="testimonial-author">
-            <div class="author-logo"><img src="images/Untold Branding logo.webp" alt="Untold Branding"></div>
+            <div class="author-logo"><img width="191" height="115" loading="lazy" decoding="async" src="images/Untold Branding logo.webp" alt="Untold Branding"></div>
             <div class="author-meta"><strong>Paul Beauchemin</strong><span>Untold Branding</span></div>
           </div>
         </div>
@@ -972,19 +1047,20 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
   <!-- FINAL CTA -->
   <section class="final-cta">
     <div class="container">
-      <h2>Want the case study walkthrough now?</h2>
-      <p class="lede">Book a strategy call and we'll show you the work — and how we'd apply it to your business.</p>
-      <a href="contact.html" class="btn btn-lg"><span class="chk">✓</span>Get in touch</a>
+      <h2>What do you want your customers to see?</h2>
+      <p class="lede">Tell us about the jobs you want to win. We’ll help you choose the right website, printed materials or branding for your business.</p>
+      <a href="contact.html" class="btn">Discuss your project <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
 </section>
 
+</main>
 <footer class="gss-footer" id="site-footer">
   <div class="footer-container">
     <div class="footer-grid">
       <div>
-        <div class="footer-badge"><img src="images/gss-logo-round-white.svg" alt="Gain Street Strategy"></div>
+        <div class="footer-badge"><img src="images/gss-logo-round-white.svg" width="88" height="88" loading="lazy" alt="Gain Street Strategy"></div>
         <p class="footer-tagline">The marketing team built for the trades.<br>Serving contractors across Canada and the United States.</p>
       </div>
       <div>
@@ -992,7 +1068,7 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Results</a></li>
+          <li><a href="results.html">Our work</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -1002,13 +1078,14 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
         <ul>
           <li><a href="branding.html">Branding &amp; Design</a></li>
           <li><a href="websites.html">Websites</a></li>
+          <li><a href="services.html#marketing">Marketing</a></li>
           <li><a href="crm.html">CRM</a></li>
         </ul>
       </div>
       <div>
         <h5>Contact</h5>
         <ul>
-          <li><a href="tel:+12369006042">236-900-6042</a></li>
+          <li><a href="tel:+12369006042">+1 236-900-6042</a></li>
           <li><a href="mailto:info@gainstreetstrategy.com">info@gainstreetstrategy.com</a></li>
           <li>Kelowna, BC</li>
         </ul>
@@ -1021,92 +1098,71 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
     </div>
     <div class="footer-bottom">
       <div>© 2026 Gain Street Strategy<br>Built and managed by Gain Street Strategy</div>
-      <div class="footer-legal"><a href="https://www.gainstreet.ca/terms-of-service-and-privacy-agreement" target="_blank" rel="noopener">Privacy Policy</a><a href="https://www.gainstreet.ca/terms-of-service-and-privacy-agreement" target="_blank" rel="noopener">Terms of Service</a></div>
+      <div class="footer-legal"><a href="mailto:info@gainstreetstrategy.com?subject=Privacy%20and%20terms%20question">Privacy and terms questions</a></div>
     </div>
   </div>
 </footer>
 
-<div class="lightbox-overlay" id="lightbox">
-  <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">&#8592;</button>
-  <img src="" alt="">
-  <button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">&#8594;</button>
-</div>
+<dialog class="lightbox-overlay" id="lightbox" aria-label="Enlarged work sample">
+  <button type="button" class="lightbox-nav lightbox-close" aria-label="Close preview" autofocus>×</button>
+  <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">←</button>
+  <img alt="">
+  <button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">→</button>
+  <p class="lightbox-caption" aria-live="polite"></p>
+</dialog>
 <script>
 (function(){
-  var filterBtns = document.querySelectorAll('.work-filter .filter-btn');
-  var workCards = document.querySelectorAll('.work-samples .work-card');
-  filterBtns.forEach(function(btn){
-    btn.addEventListener('click', function(){
-      filterBtns.forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      var filter = btn.getAttribute('data-filter');
-      workCards.forEach(function(card){
-        var match = filter === 'all' || card.getAttribute('data-category') === filter;
-        card.classList.toggle('is-hidden', !match);
-      });
+  const buttons = document.querySelectorAll('.work-filter .filter-btn');
+  const cards = Array.from(document.querySelectorAll('.work-samples .work-card'));
+  const dialog = document.getElementById('lightbox');
+  const preview = dialog.querySelector('img');
+  const caption = dialog.querySelector('.lightbox-caption');
+  let visible = cards;
+  let position = 0;
+  let opener;
+  buttons.forEach(button => button.addEventListener('click', () => {
+    buttons.forEach(other => {
+      other.classList.toggle('active', other === button);
+      other.setAttribute('aria-pressed', String(other === button));
+    });
+    const category = button.dataset.filter;
+    visible = cards.filter(card => {
+      const matches = category === 'all' || card.dataset.category === category;
+      card.classList.toggle('is-hidden', !matches);
+      return matches;
+    });
+  }));
+  function display(index){
+    position = (index + visible.length) % visible.length;
+    const image = visible[position].querySelector('img');
+    preview.src = image.currentSrc || image.src;
+    preview.alt = image.alt;
+    caption.textContent = image.alt + ' · ' + (position + 1) + ' of ' + visible.length;
+  }
+  cards.forEach(card => {
+    const button = card.querySelector('.work-image');
+    button.addEventListener('click', () => {
+      opener = button;
+      display(visible.indexOf(card));
+      if (typeof dialog.showModal === 'function') dialog.showModal();
+      else window.open(preview.src, '_blank', 'noopener');
     });
   });
-})();
-</script>
-<script>
-(function(){
-  var overlay = document.getElementById('lightbox');
-  var overlayImg = overlay ? overlay.querySelector('img') : null;
-  var prevBtn = overlay ? overlay.querySelector('.lightbox-prev') : null;
-  var nextBtn = overlay ? overlay.querySelector('.lightbox-next') : null;
-  var visibleImgs = [];
-  var currentIndex = -1;
-
-  function getVisibleImgs(){
-    return Array.prototype.slice.call(document.querySelectorAll('.work-image img')).filter(function(img){
-      var card = img.closest('.work-card');
-      return !card || !card.classList.contains('is-hidden');
-    });
-  }
-
-  function openAt(index){
-    if(!visibleImgs.length) return;
-    currentIndex = (index + visibleImgs.length) % visibleImgs.length;
-    var img = visibleImgs[currentIndex];
-    overlayImg.src = img.src;
-    overlayImg.alt = img.alt;
-    overlay.classList.add('active');
-  }
-
-  function closeLightbox(){
-    overlay.classList.remove('active');
-    overlayImg.src = '';
-    currentIndex = -1;
-  }
-
-  if(overlay && overlayImg){
-    document.querySelectorAll('.work-image img').forEach(function(img){
-      img.addEventListener('click', function(){
-        visibleImgs = getVisibleImgs();
-        var idx = visibleImgs.indexOf(img);
-        openAt(idx === -1 ? 0 : idx);
-      });
-    });
-    overlay.addEventListener('click', closeLightbox);
-    if(prevBtn){
-      prevBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        openAt(currentIndex - 1);
-      });
+  dialog.querySelector('.lightbox-prev').addEventListener('click', () => display(position - 1));
+  dialog.querySelector('.lightbox-next').addEventListener('click', () => display(position + 1));
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog || event.target.closest('.lightbox-close')) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      display(position + (event.key === 'ArrowLeft' ? -1 : 1));
     }
-    if(nextBtn){
-      nextBtn.addEventListener('click', function(e){
-        e.stopPropagation();
-        openAt(currentIndex + 1);
-      });
-    }
-    document.addEventListener('keydown', function(e){
-      if(!overlay.classList.contains('active')) return;
-      if(e.key === 'ArrowLeft') openAt(currentIndex - 1);
-      else if(e.key === 'ArrowRight') openAt(currentIndex + 1);
-      else if(e.key === 'Escape') closeLightbox();
-    });
-  }
+  });
+  dialog.addEventListener('close', () => {
+    preview.removeAttribute('src');
+    if (opener) opener.focus({preventScroll:true});
+  });
 })();
 </script>
 <script>
@@ -1140,23 +1196,6 @@ p{font-size:17px;font-family:'Lora',Georgia,serif}
   }
 })();
 </script>
-<script>
-(function(){
-  var toggle = document.getElementById('navToggle');
-  var menu = document.getElementById('mobileMenu');
-  if(toggle && menu){
-    toggle.addEventListener('click', function(){
-      var isOpen = menu.classList.toggle('active');
-      toggle.classList.toggle('active', isOpen);
-      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    });
-  }
-  document.querySelectorAll('.mobile-dropdown-trigger').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      btn.closest('.mobile-dropdown').classList.toggle('open');
-    });
-  });
-})();
-</script>
+
 </body>
 </html>
