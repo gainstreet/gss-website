@@ -36,8 +36,29 @@
       document.querySelector('#book-cta').textContent = 'Choose a demo time';
       document.querySelector('#message-intro').textContent = 'Tell us how you manage quotes today and what you’d like to see in the demo.';
     }
+    // The small-screen form needs the whole viewport to avoid two scroll areas.
     const frame = document.querySelector('.booking-widget');
-    frame.src = calendar.href;
+    const section = document.getElementById('website-calendar');
+    const primary = document.getElementById('book-cta').closest('a');
+    const narrow = window.matchMedia('(max-width: 780px)');
+    function chooseCalendar() {
+      const direct = narrow.matches;
+      const target = direct ? calendar.href : '#website-calendar';
+      primary.href = target;
+      primary.querySelector('[aria-hidden]').textContent = direct ? '→' : '↓';
+      if (cta) cta.href = target;
+      section.hidden = direct && location.hash !== '#website-calendar';
+      frame.hidden = direct;
+      if (!direct && !frame.hasAttribute('src')) {
+        frame.src = calendar.href;
+        const embed = document.createElement('script');
+        embed.src = 'https://link.gainstreet.ca/js/form_embed.js';
+        document.body.appendChild(embed);
+      }
+    }
+    chooseCalendar();
+    narrow.addEventListener('change', chooseCalendar);
+    window.addEventListener('hashchange', chooseCalendar);
   }
   document.addEventListener('DOMContentLoaded', setup, {once:true});
 })();
