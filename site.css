@@ -81,3 +81,18 @@ body main #book-a-call:target{scroll-margin-top:0}
 body main #website-calendar:target{scroll-margin-top:22px}
 html.js body main h1,html.js body main h2{opacity:1;transform:none;transition:none}
 @media(max-width:420px){.front a.gs-text{font-size:14px}}
+
+/* Member access stays distinct from the CRM service page. */
+.gs-links a.gs-login{display:inline-flex;align-items:center;gap:7px;color:var(--gs-blue)}
+.gs-links .gs-login svg{flex:none}
+.gs-links a.gs-login:focus-visible{outline:3px solid var(--gs-gold);outline-offset:3px}
+@media(min-width:1051px){
+ .gs-links a.gs-login{padding:7px 0 7px clamp(12px,1.5vw,22px);border-left:1px solid var(--gs-line)}
+}
+@media(min-width:1051px) and (max-width:1220px){
+ .gs-bar,.gs-links{gap:clamp(12px,1.25vw,16px)}
+ .gs-head,.gs-head .gs-action{font-size:13px}
+}
+@media(max-width:1050px){
+ .gs-links a.gs-login{width:100%}
+}
