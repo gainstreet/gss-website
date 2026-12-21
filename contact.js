@@ -78,7 +78,7 @@
       cta.textContent = mode === 'crm' ? 'Book a demo' : 'Book a call';
     }
     if (mode === 'crm') {
-      document.querySelector('#booking-heading').textContent = 'Book a CRM demo with Alex';
+      document.querySelector('#booking-heading').textContent = 'Book a demo';
       document.querySelector('#booking-intro').textContent = 'See how to track an inquiry, assign the follow-up and keep a quote moving in a free 30-minute demo.';
       document.querySelector('#book-cta').textContent = 'Choose a demo time';
       document.querySelector('#message-intro').textContent = 'Tell us how you manage quotes today and what you’d like to see in the demo.';
