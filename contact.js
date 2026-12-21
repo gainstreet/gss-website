@@ -6,7 +6,7 @@
   const website = from === 'websites' || usCampaign;
   const mode = from === 'crm' ? 'crm' : website ? 'website' : 'general';
   document.documentElement.dataset.visit = mode;
-  if (mode === 'website') document.title = 'Roofing websites for US$97/month | Gain Street Strategy';
+  if (mode === 'website') document.title = 'Roofing websites for $97/month | Gain Street Strategy';
   if (mode === 'crm') document.title = 'Book a Gain Street CRM demo | Gain Street Strategy';
 
   const calendar = new URL('https://link.gainstreet.ca/widget/booking/SCoyY9gEdddT2vtw8hi2');
@@ -57,11 +57,11 @@
     const channel = (params.get('utm_source') || '').toLowerCase();
     const via = channel === 'linkedin' ? 'LinkedIn' : ['meta','facebook','instagram','fb','ig'].includes(channel) ? 'Meta' : '';
     let subject = 'Project inquiry';
-    if (mode === 'website') subject = 'Roofing website for US$97/month' + (via ? ' (' + via + ')' : '');
+    if (mode === 'website') subject = 'Roofing website for $97/month' + (via ? ' (' + via + ')' : '');
     if (mode === 'crm') subject = 'Gain Street CRM demo';
     const link = new URL('mailto:info@gainstreetstrategy.com');
     link.search = '?subject=' + encodeURIComponent(subject);
-    if (mode === 'website') link.search += '&body=' + encodeURIComponent('I’m interested in a roofing website for US$97/month.\n\nMy business name is ');
+    if (mode === 'website') link.search += '&body=' + encodeURIComponent('I’m interested in a roofing website for $97/month.\n\nMy business name is ');
     document.querySelectorAll('[data-email]').forEach(a => { a.href = link.href; });
     document.querySelectorAll('[data-calendar]').forEach(a => { a.href = calendar.href; });
     if (mode === 'website') {
