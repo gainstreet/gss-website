@@ -200,6 +200,29 @@
 }
 
 
+#gss-roofing-funnel .add-on-list{display:grid;gap:10px;margin-top:20px}
+#gss-roofing-funnel .add-on{border:1px solid var(--line);border-radius:9px;background:#fff;overflow:hidden}
+#gss-roofing-funnel .add-on:has(input[type=checkbox]:checked){border-color:var(--red);background:#fff7f8}
+#gss-roofing-funnel .add-select{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px;padding:14px;align-items:start;cursor:pointer;font:600 .81rem/1.4 var(--gs-title)}
+#gss-roofing-funnel .add-select>input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--red)}
+#gss-roofing-funnel .add-select strong{display:block;font-size:.88rem}
+#gss-roofing-funnel .add-meta{display:block;color:var(--muted);font:500 .75rem/1.45 var(--gs-title);margin-top:5px}
+#gss-roofing-funnel .add-price{white-space:nowrap;color:var(--navy);font-size:.75rem;font-weight:750;text-align:right}
+#gss-roofing-funnel .add-quantity{display:flex;align-items:center;gap:10px;margin:0 14px 13px 44px;color:var(--muted);font:650 .78rem var(--gs-title)}
+#gss-roofing-funnel .add-quantity input{width:75px;background:white;border:1px solid var(--line);border-radius:5px;padding:7px;font:650 .85rem var(--gs-title);color:var(--navy)}
+#gss-roofing-funnel .add-totals{display:grid;gap:5px;padding:15px;background:var(--navy);color:#fff;border-radius:9px;margin:18px 0 8px;font:650 .78rem/1.5 var(--gs-title)}
+#gss-roofing-funnel .add-totals div{display:flex;justify-content:space-between;gap:10px}
+#gss-roofing-funnel .add-totals strong{color:var(--gold)}
+#gss-roofing-funnel .review-addons{list-style:none;padding:0;margin:8px 0}
+#gss-roofing-funnel .review-addons li{display:flex;justify-content:space-between;padding:8px 0;gap:10px;color:var(--muted);font:600 .78rem/1.4 var(--gs-title);border-bottom:1px solid var(--line)}
+#gss-roofing-funnel .review-addons li strong{font-size:.78rem}
+#gss-roofing-funnel .review-addons li span:last-child{white-space:nowrap}
+#gss-roofing-funnel .progress{grid-template-columns:repeat(4,1fr)}
+@media(max-width:540px){#gss-roofing-funnel .add-select{grid-template-columns:20px minmax(0,1fr);padding:12px}
+#gss-roofing-funnel .add-price{grid-column:2;white-space:normal;text-align:left}
+#gss-roofing-funnel .add-quantity{margin-left:42px}
+}
+
 </style>
 
 <a class="gs-skip" href="#gss-funnel-content">Skip to content</a>
@@ -213,7 +236,7 @@
    <p class="lead">We build a custom WordPress website that shows off your roofing work, plus a basic CRM to keep incoming inquiries and follow-ups organized.</p>
    <div class="offer"><div class="price">$149<small>USD / month</small></div><div class="no-fee"><del>$497 build fee</del><span>Build fee waived for a limited time</span></div></div>
    <a class="gs-action" href="#get-started">Get Started <span aria-hidden="true">→</span></a>
-   <p class="micro">See the package and setup steps before signing up. Optional services are separate.</p>
+   <p class="micro">See the package and setup steps before signing up. Choose fixed-price add-ons as needed.</p>
   </div>
   <div class="visual">
    <figure class="web-shot"><div class="crumb" aria-hidden="true"><i></i><i></i><i></i></div><img src="https://gainstreetstrategy.com/images/website-texas-roof-repair.webp" width="800" height="600" alt="Example of a roofing contractor website for Texas Roof Repair"><figcaption>Real website example · Texas Roof Repair</figcaption></figure>
@@ -259,16 +282,16 @@
  <div class="wrap"><div class="section-head"><p class="gs-badge">How it works</p><h2>Four simple steps to get up and running.</h2></div>
  <div class="steps">
   <article class="step"><b>STEP 01</b><h3>Choose your domain</h3><p>Keep a domain you own, or tell us you need a new one. Domain availability and applicable fees are confirmed before any purchase.</p></article>
-  <article class="step"><b>STEP 02</b><h3>Review the package</h3><p>Start with the website and basic CRM at $149 USD per month. See any optional services before you decide.</p></article>
+  <article class="step"><b>STEP 02</b><h3>Review the package</h3><p>Start with the website and basic CRM at $149 USD per month. Choose fixed-price optional add-ons and see separate monthly and one-time totals before you decide.</p></article>
   <article class="step"><b>STEP 03</b><h3>Complete signup and intake</h3><p>Provide your business details, services, brand and photos through the onboarding process after signup.</p></article>
   <article class="step"><b>STEP 04</b><h3>Review your website</h3><p>Our team prepares your website and CRM workspace, checks the contact path, and gets your feedback before launch.</p></article>
  </div></div>
 </section>
 <section class="section signup" id="get-started">
  <div class="wrap signup-inner">
- <div class="signup-copy"><p class="gs-badge">Get Started</p><h2>Let's build your package.</h2><p>Make a few choices about your business. Your website and CRM are included in the base package.</p><div class="order-card"><div class="price">$149<small>USD / month</small></div><p><strong><del>$497 build fee</del> waived for a limited time.</strong> Custom WordPress website + basic CRM.</p><p>Domain registration, extra services, usage costs, and taxes may be separate. Nothing is purchased or submitted in this preview.</p></div></div>
+ <div class="signup-copy"><p class="gs-badge">Get Started</p><h2>Let's build your package.</h2><p>Make a few choices about your business, then select any fixed-scope add-ons you want. Your website and CRM are included in the base package.</p><div class="order-card"><div class="price">$149<small>USD / month</small></div><p><strong><del>$497 build fee</del> waived for a limited time.</strong> Custom WordPress website + basic CRM.</p><p>Domain registration, extra services, usage costs, and taxes may be separate. Nothing is purchased or submitted in this preview.</p></div></div>
  <div class="wizard" id="wizard">
-  <div class="progress" aria-hidden="true"><div class="active"></div><div></div><div></div></div><div class="step-counter" id="step-counter" aria-live="polite">Step 1 of 3</div>
+  <div class="progress" aria-hidden="true"><div class="active"></div><div></div><div></div><div></div></div><div class="step-counter" id="step-counter" aria-live="polite">Step 1 of 4</div>
   <div class="wizard-stage" data-stage="1"><h3>Do you have a domain?</h3><p>Choose how you’d like to start.</p><div class="choice-list" role="radiogroup" aria-label="Domain preference">
    <label class="choice"><input type="radio" name="domain" value="I already own a domain" checked><span class="choice-box">I already own a domain<small>Use the domain you have today.</small></span></label>
    <label class="choice"><input type="radio" name="domain" value="I need a new domain"><span class="choice-box">I need a new domain<small>Check availability and registration as part of onboarding.</small></span></label>
@@ -277,7 +300,21 @@
    <label class="choice"><input type="radio" name="site" value="Replace an existing website" checked><span class="choice-box">Replace an existing website<small>Review your existing content and what should carry over.</small></span></label>
    <label class="choice"><input type="radio" name="site" value="Build a new website"><span class="choice-box">Build a new website<small>Start from scratch with your brand and services.</small></span></label>
   </div><div class="choice-list" role="radiogroup" aria-label="CRM preference"><label class="choice"><input type="radio" name="crm" value="Start with a new CRM" checked><span class="choice-box">Start with a new CRM<small>Set up a basic pipeline for website inquiries.</small></span></label><label class="choice"><input type="radio" name="crm" value="Discuss current lead process"><span class="choice-box">Discuss our current lead process<small>Review existing workflows during onboarding.</small></span></label></div></div>
-  <div class="wizard-stage" data-stage="3" hidden><h3>Review your selections</h3><p>Your plan will start with the combined website and basic CRM package.</p><div class="review-details"><div class="detail"><span>Domain</span><strong id="review-domain"></strong></div><div class="detail"><span>Website</span><strong id="review-site"></strong></div><div class="detail"><span>CRM</span><strong id="review-crm"></strong></div><div class="detail"><span>Normal one-time build fee</span><strong><del>$497</del> $0 (waived)</strong></div><div class="detail"><span>Monthly base price</span><strong class="review-price">$149 USD</strong></div><div class="detail"><span>Due at signup (before applicable taxes)</span><strong class="review-price">$149 USD</strong></div></div>
+  <div class="wizard-stage" data-stage="3" hidden><h3>Make it your own.</h3><p>Everything is optional. Add services with clear fixed pricing and see your total update instantly.</p><div class="add-on-list"><div class="add-on"><label for="add-pages" class="add-select"><input id="add-pages" type="checkbox" data-addon="pages" data-price="75" data-kind="one" data-title="Additional website pages" data-qty="qty-pages"><span><strong>Additional website pages</strong><span class="add-meta">One extra standard content page. Choose the number of pages.</span></span><span class="add-price">$75 each · one-time</span></label><label class="add-quantity" for="qty-pages">Number of pages <input id="qty-pages" type="number" inputmode="numeric" min="1" max="25" step="1" value="1" data-addon-qty aria-label="Additional website page quantity"></label></div>
+<div class="add-on"><label for="add-local-seo" class="add-select"><input id="add-local-seo" type="checkbox" data-addon="local-seo" data-price="199" data-kind="monthly" data-title="Local SEO" ><span><strong>Local SEO</strong><span class="add-meta">One location: monthly Google Business Profile and local on-page optimization.</span></span><span class="add-price">$199/month</span></label></div>
+<div class="add-on"><label for="add-blog" class="add-select"><input id="add-blog" type="checkbox" data-addon="blog" data-price="149" data-kind="monthly" data-title="Blog writing" ><span><strong>Blog writing</strong><span class="add-meta">Two original articles per month, approved topics and one revision each.</span></span><span class="add-price">$149/month</span></label></div>
+<div class="add-on"><label for="add-social" class="add-select"><input id="add-social" type="checkbox" data-addon="social" data-price="199" data-kind="monthly" data-title="Social content" ><span><strong>Social content</strong><span class="add-meta">Eight designed posts per month for one business brand; captions included.</span></span><span class="add-price">$199/month</span></label></div>
+<div class="add-on"><label for="add-ads-google" class="add-select"><input id="add-ads-google" type="checkbox" data-addon="ads-google" data-price="299" data-kind="monthly" data-title="Google Ads management" ><span><strong>Google Ads management</strong><span class="add-meta">One channel, one campaign family: routine optimization and reporting. Ad spend is separate.</span></span><span class="add-price">$299/month</span></label></div>
+<div class="add-on"><label for="add-ads-meta" class="add-select"><input id="add-ads-meta" type="checkbox" data-addon="ads-meta" data-price="299" data-kind="monthly" data-title="Meta Ads management" ><span><strong>Meta Ads management</strong><span class="add-meta">One channel, one campaign family: routine optimization and reporting. Ad spend is separate.</span></span><span class="add-price">$299/month</span></label></div>
+<div class="add-on"><label for="add-booking" class="add-select"><input id="add-booking" type="checkbox" data-addon="booking" data-price="29" data-kind="monthly" data-title="Online booking" ><span><strong>Online booking</strong><span class="add-meta">One connected appointment calendar with booking link and standard reminders; separate from the base lead pipeline.</span></span><span class="add-price">$29/month</span></label></div>
+<div class="add-on"><label for="add-reviews" class="add-select"><input id="add-reviews" type="checkbox" data-addon="reviews" data-price="49" data-kind="monthly" data-title="Review automation" ><span><strong>Review automation</strong><span class="add-meta">One review-request workflow for one business location; message usage excluded.</span></span><span class="add-price">$49/month</span></label></div>
+<div class="add-on"><label for="add-logo" class="add-select"><input id="add-logo" type="checkbox" data-addon="logo" data-price="299" data-kind="one" data-title="Logo refresh" ><span><strong>Logo refresh</strong><span class="add-meta">One existing-logo redesign direction and one revision round.</span></span><span class="add-price">$299 one-time</span></label></div>
+<div class="add-on"><label for="add-brand" class="add-select"><input id="add-brand" type="checkbox" data-addon="brand" data-price="499" data-kind="one" data-title="Brand kit" ><span><strong>Brand kit</strong><span class="add-meta">One brand's colors, typography, logo-use guidance and compact style sheet; existing logo required.</span></span><span class="add-price">$499 one-time</span></label></div>
+<div class="add-on"><label for="add-design" class="add-select"><input id="add-design" type="checkbox" data-addon="design" data-price="50" data-kind="one" data-title="Graphic design hours" data-qty="qty-design"><span><strong>Graphic design hours</strong><span class="add-meta">Buy design hours at $50 USD each for approved graphic design tasks. Choose your hours.</span></span><span class="add-price">$50/hour · one-time</span></label><label class="add-quantity" for="qty-design">Design hours <input id="qty-design" type="number" inputmode="numeric" min="1" max="40" step="1" value="1" data-addon-qty aria-label="Graphic design hour quantity"></label></div>
+<div class="add-on"><label for="add-email" class="add-select"><input id="add-email" type="checkbox" data-addon="email" data-price="149" data-kind="one" data-title="Email campaign setup" ><span><strong>Email campaign setup</strong><span class="add-meta">Setup of one email campaign, template and one approved audience; sending usage excluded.</span></span><span class="add-price">$149 one-time</span></label></div>
+<div class="add-on"><label for="add-roof-planner" class="add-select"><input id="add-roof-planner" type="checkbox" data-addon="roof-planner" data-price="199" data-kind="monthly" data-title="Roof Budget Planner" ><span><strong>Roof Budget Planner</strong><span class="add-meta">Branded roof-budget inquiry tool. Feature readiness must be verified before billing or activation.</span></span><span class="add-price">$199/month · planned</span></label></div>
+<div class="add-on"><label for="add-phone" class="add-select"><input id="add-phone" type="checkbox" data-addon="phone" data-price="99" data-kind="one" data-title="Calling and texting setup" ><span><strong>Calling and texting setup</strong><span class="add-meta">One basic number/link and messaging setup; calling, texting, carrier and registration fees vary and are separate.</span></span><span class="add-price">$99 one-time + usage</span></label></div></div><div class="add-totals" aria-live="polite"><div><span>Monthly total</span><strong id="addons-monthly">$149 USD</strong></div><div><span>One-time add-ons</span><strong id="addons-once">$0 USD</strong></div><div><span>First month + one-time add-ons</span><strong id="addons-due">$149 USD</strong></div></div><p class="notice">Add-on prices and defined scope are planning choices for this preview (except the $50/hour graphic design rate). No service is activated or billed. Domain fees, applicable taxes, direct ad spend, calling/texting and other metered costs are separate; confirm their rates before live checkout.</p></div>
+<div class="wizard-stage" data-stage="4" hidden><h3>Review your selections</h3><p>Your plan starts with the combined website and basic CRM package, plus the optional services you selected.</p><div class="review-details"><div class="detail"><span>Domain</span><strong id="review-domain"></strong></div><div class="detail"><span>Website</span><strong id="review-site"></strong></div><div class="detail"><span>CRM</span><strong id="review-crm"></strong></div><div class="detail"><span>Normal one-time build fee</span><strong><del>$497</del> $0 (waived)</strong></div><div class="detail"><span>Monthly base price</span><strong>$149 USD</strong></div></div><h3 style="font-size:1rem;margin-top:22px">Selected add-ons</h3><ul class="review-addons" id="review-addons"></ul><div class="review-details"><div class="detail"><span>Monthly total</span><strong class="review-price" id="review-monthly">$149 USD</strong></div><div class="detail"><span>One-time add-ons</span><strong id="review-once">$0 USD</strong></div><div class="detail"><span>First month and one-time add-ons (before separately disclosed taxes, domain, direct ad spend and metered usage fees)</span><strong class="review-price" id="review-due">$149 USD</strong></div></div>
     <div class="notice">Preview only. Live signup and payment are not connected yet. No contact information is collected, no charge is made, and no account is created.</div>
     <button class="checkout-disabled" type="button" disabled>Continue to signup (not connected)</button>
   </div>
@@ -285,9 +322,9 @@
  </div></div>
 </section>
 <section class="section"><div class="wrap faq"><div class="section-head"><p class="gs-badge">Questions</p><h2>Know exactly what you're getting.</h2></div>
- <details><summary>Is the normal $497 build fee really waived?</summary><p>The base package is $149 USD monthly. The normal $497 one-time website build fee is waived for a limited time. Optional services, domain registration, usage costs or taxes may be additional and would be shown separately.</p></details>
+ <details><summary>Is the normal $497 build fee really waived?</summary><p>The base package is $149 USD monthly. The normal $497 one-time website build fee is waived for a limited time. Select optional fixed-price services during signup. Domain registration, metered usage costs and taxes may be additional and would be shown separately.</p></details>
  <details><summary>What if I already have a website or domain?</summary><p>You can start with your current domain. We would review your site and requirements as part of intake before making changes. Nothing is switched without the necessary setup and review.</p></details>
- <details><summary>What does the basic CRM do?</summary><p>It gives you a workspace for managing connected website inquiries, contact details, your pipeline and follow-ups. Additional automation, texting, calling or other marketing services are separate when applicable.</p></details>
+ <details><summary>What does the basic CRM do?</summary><p>It gives you a workspace for managing connected website inquiries, contact details, your pipeline and follow-ups. Booking, review automation, calling/texting setup and other marketing services are optional fixed-price add-ons. Metered calling, texting and sending costs are separately disclosed.</p></details>
  <details><summary>Can I review my website before it goes live?</summary><p>Yes. The website review step lets you see the draft, request changes and confirm the site before launch. Timing depends on intake, assets and domain setup.</p></details>
  <details><summary>Do you make the website for me?</summary><p>Yes. The website is custom-built in WordPress around your roofing business, its services and branding. We confirm the details during onboarding.</p></details>
 </div></section>
@@ -308,7 +345,30 @@ buttons.forEach(function(button){
   panels.forEach(function(p){p.hidden=p.dataset.panel!==button.dataset.demo;});
  });
 });
-var current=1, stageCount=3;
+var current=1, stageCount=4;
+function usd(n){return '$'+n.toLocaleString('en-US',{maximumFractionDigits:0})+' USD';}
+function clampQuantity(input){var val=Math.floor(Number(input.value));var min=Number(input.min)||1;var max=Number(input.max)||min;return Number.isFinite(val)?Math.min(max,Math.max(min,val)):min;}
+function calculate(){
+ var monthly=149,once=0,selected=[];
+ root.querySelectorAll('[data-addon]').forEach(function(box){
+  if(!box.checked)return;
+  var q=box.dataset.qty?clampQuantity(root.querySelector('#'+box.dataset.qty)):1;
+  var amount=Number(box.dataset.price)*q;
+  if(box.dataset.kind==='monthly')monthly+=amount;else once+=amount;
+  selected.push({title:box.dataset.title+(q>1?' × '+q:''),amount:amount,kind:box.dataset.kind});
+ });
+ root.querySelector('#'+'addons-monthly').textContent=usd(monthly);
+ root.querySelector('#'+'addons-once').textContent=usd(once);
+ root.querySelector('#'+'addons-due').textContent=usd(monthly+once);
+ root.querySelector('#'+'review-monthly').textContent=usd(monthly);
+ root.querySelector('#'+'review-once').textContent=usd(once);
+ root.querySelector('#'+'review-due').textContent=usd(monthly+once);
+ var list=root.querySelector('#'+'review-addons');list.replaceChildren();
+ if(!selected.length){var li=document.createElement('li');li.textContent='No optional add-ons selected.';list.appendChild(li);}
+ selected.forEach(function(item){var li=document.createElement('li');var name=document.createElement('span');name.textContent=item.title;var price=document.createElement('span');price.textContent=usd(item.amount)+(item.kind==='monthly'?'/mo':' one-time');li.appendChild(name);li.appendChild(price);list.appendChild(li);});
+}
+root.querySelectorAll('[data-addon]').forEach(function(input){input.addEventListener('change',calculate);});
+root.querySelectorAll('[data-addon-qty]').forEach(function(input){input.addEventListener('input',calculate);input.addEventListener('change',function(){input.value=clampQuantity(input);calculate();});});
 var stages=Array.from(root.querySelectorAll('[data-stage]'));
 var segments=Array.from(root.querySelectorAll('.progress div'));
 var back=root.querySelector('#'+'wizard-back');
@@ -320,11 +380,12 @@ function render(focus){
  back.disabled=current===1;
  next.hidden=current===stageCount;
  root.querySelector('#'+'step-counter').textContent='Step '+current+' of '+stageCount;
- if(current===3){
+ if(current===4){
   root.querySelector('#'+'review-domain').textContent=value('domain');
   root.querySelector('#'+'review-site').textContent=value('site');
   root.querySelector('#'+'review-crm').textContent=value('crm');
  }
+ calculate();
  if(focus){var heading=root.querySelector('[data-stage="'+current+'"] h3');heading.setAttribute('tabindex','-1');heading.focus();}
 }
 next.addEventListener('click',function(){if(current<stageCount){current++;render(true);}});
