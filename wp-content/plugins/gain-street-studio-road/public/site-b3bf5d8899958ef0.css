@@ -1,0 +1,29 @@
+/* Keep every destination a plain anchor. The adjacent disclosure has a separate hit area. */
+#gs-trail .gsn-unit{display:flex;align-items:center;flex:0 0 auto}
+#gs-trail .gsn-unit>.gsn-direct{display:flex;align-items:center;min-height:46px;padding:0 4px 0 clamp(4px,.55vw,10px);font-size:clamp(14px,1.09vw,18px);font-weight:740;letter-spacing:-.023em;line-height:1.2;white-space:nowrap;border-radius:6px}
+#gs-trail .gsn-unit>.gsn-group>summary{justify-content:center;min-width:30px;width:clamp(30px,2.45vw,43px);min-height:44px;padding:0;gap:0;margin:0}
+#gs-trail .gsn-unit>.gsn-group[data-current]>summary::after{display:none}
+#gs-trail .gsn-direct[aria-current=page],#gs-trail .gsn-unit[data-current]>.gsn-direct{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px;text-decoration-color:#b97100}
+#gs-trail .gsn-explore{display:none}
+@media(hover:hover){#gs-trail .gsn-unit>.gsn-direct:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:#b97100}}
+@media(min-width:941px) and (max-width:1210px){
+ #gs-trail .gsn-wrap{width:95%;gap:9px}
+ #gs-trail #gsn-main{gap:3px}
+ #gs-trail .gsn-unit>.gsn-direct{padding-inline:4px}
+ #gs-trail .gsn-unit>.gsn-group>summary{width:30px}
+}
+@media(max-width:940px){
+ #gs-trail .gsn-unit{display:block;position:relative;min-height:60px}
+ #gs-trail .gsn-unit>.gsn-direct{position:absolute;inset:0 100px auto 0;padding:0 10px 0 5px;height:60px;font-size:18px;letter-spacing:-.03em;gap:9px;z-index:1}
+ #gs-trail .gsn-unit>.gsn-direct::after{display:inline-block;content:"";width:11px;height:11px;background:currentColor;clip-path:polygon(0 41%,65% 41%,36% 12%,48% 0,100% 50%,48% 100%,36% 88%,65% 59%,0 59%)}
+ #gs-trail .gsn-unit>.gsn-group{position:static;min-height:60px;padding-top:7px}
+ #gs-trail .gsn-unit>.gsn-group>summary{width:92px;min-height:46px;padding:0 7px;gap:9px;margin:0 2px 7px auto;border-radius:9px;border:1px solid #112f4b48;background:#112f4b08;font-size:14px;font-weight:720;letter-spacing:-.015em}
+ #gs-trail .gsn-unit>.gsn-group[open]>summary{background:var(--nav-gold);border-color:transparent}
+ #gs-trail .gsn-unit .gsn-explore{display:inline}
+ #gs-trail .gsn-unit .gsn-v{height:8px;width:8px;margin:0}
+ #gs-trail .gsn-unit .gsn-hub{display:flex;align-items:center;gap:7px}
+ #gs-trail .gsn-unit .gsn-hub span{margin:0}
+ #gs-trail .gsn-unit .gsn-col>.gsn-link{width:100%;min-height:48px}
+ #gs-trail .gsn-unit .gsn-panel{animation:none}
+ #gs-trail[data-ready] #gsn-main{max-height:calc(100vh - var(--gsn-bar) - var(--gsn-admin));max-height:calc(100svh - var(--gsn-bar) - var(--gsn-admin));scroll-padding-bottom:70px;overflow-anchor:none}
+}
