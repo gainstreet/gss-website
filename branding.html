@@ -1,523 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Branding &amp; Design for Contractors | Gain Street Strategy</title>
-<meta name="description" content="See logos, vehicle graphics, sales booklets and social designs for roofing and construction companies. Book a free design call with Gain Street Strategy.">
-<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<meta property="og:title" content="Branding &amp; Design for Contractors | Gain Street Strategy">
-<meta property="og:description" content="See logos, vehicle graphics, sales booklets and social designs for roofing and construction companies. Book a free design call with Gain Street Strategy.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://gainstreetstrategy.com/images/branding/uproof-brand.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-<style>
-/* =====================================================
-   GAIN STREET STRATEGY — BRAND TOKENS
-   Matches the "what we do" Canva reference file.
-   Swap these in GHL theme settings or color picker.
-   ===================================================== */
-:root{
-  --navy:    #1A3A5C;   /* primary dark */
-  --amber:   #FFB703;   /* accent (highlights, NOT buttons) */
-  --red:     #AA0033;   /* deep red — BUTTONS ONLY */
-  --red-dark:#8a0029;   /* button hover */
-  --cream:   #FAEEDA;   /* warm off-white accent bg */
-  --text:    #333333;
-  --muted:   #6B7280;
-  --line:    #E5E7EB;
-  --bg:      #FFFFFF;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Lora',Georgia,serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.55;
-  font-size:17px;
-  -webkit-font-smoothing:antialiased;
-}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-
-/* ================ TYPOGRAPHY ================ */
-h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-0.01em;line-height:1.1;color:var(--navy)}
-h1{font-size:clamp(40px,5.5vw,64px);font-weight:900;line-height:1.05}
-h2{font-size:clamp(30px,3.6vw,44px)}
-h3{font-size:clamp(22px,2.2vw,28px);font-weight:700}
-h4{font-size:18px;font-weight:700}
-p{font-size:17px;font-family:'Lora',Georgia,serif}
-.lede{font-size:20px;color:var(--text);line-height:1.5;font-family:'Lora',Georgia,serif}
-
-/* ================ LAYOUT UTILITIES ================ */
-.container{max-width:1200px;margin:0 auto;padding:0 24px}
-.section{padding:96px 0}
-.section-sm{padding:64px 0}
-.section-tight{padding:48px 0}
-.center{text-align:center}
-.eyebrow{
-  display:inline-block;
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--navy);background:var(--amber);
-  padding:6px 14px;border-radius:4px;margin-bottom:20px;
-}
-.eyebrow.on-dark{color:var(--navy);background:var(--amber)}
-.eyebrow.subtle{background:transparent;color:var(--muted);padding:0;margin-bottom:12px}
-.amber-mark{color:var(--amber)}
-.amber-underline{
-  background:linear-gradient(transparent 65%,var(--amber) 65%);
-  padding:0 4px;
-}
-
-/* ================ BUTTONS (deep red only) ================ */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  background:var(--red);color:#fff;
-  padding:16px 28px;border-radius:6px;border:none;
-  font-family:'Inter',sans-serif;font-weight:700;font-size:16px;
-  cursor:pointer;transition:.15s;letter-spacing:0.01em;
-}
-.btn:hover{background:var(--red-dark);transform:translateY(-1px)}
-.btn-lg{padding:20px 36px;font-size:17px}
-.btn-arrow::after{content:"→";font-weight:700}
-.chk{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:18px;height:18px;border-radius:50%;border:1.5px solid #fff;
-  font-size:11px;font-weight:900;flex-shrink:0;
-}
-.link-secondary{
-  display:inline-flex;align-items:center;gap:6px;
-  color:#fff;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-}
-.link-amber{
-  color:var(--navy);font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-  display:flex;align-items:center;gap:6px;
-  width:fit-content;
-}
-
-/* ================ NAV ================ */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:var(--bg);border-bottom:1px solid var(--line);
-}
-.nav-inner{
-  max-width:1200px;margin:0 auto;padding:18px 24px;
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-}
-.logo{
-  display:flex;align-items:center;gap:10px;
-  font-family:'Montserrat',sans-serif;font-weight:800;font-size:22px;
-  color:var(--navy);letter-spacing:-0.01em;line-height:1;
-}
-.logo img{height:36px;width:auto;display:block}
-.logo .gain{color:var(--amber)}
-.logo .street{color:var(--navy)}
-.logo .dot{color:var(--amber)}
-.nav-links{display:flex;align-items:center;gap:32px;list-style:none;margin-left:auto;margin-right:32px}
-.nav-links a{font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text);transition:.15s}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom:2px solid var(--amber);padding-bottom:4px}
-.nav-cta{padding:12px 22px;font-size:14px;white-space:nowrap;flex-shrink:0}
-
-/* ---- Services dropdown ---- */
-.nav-dropdown{position:relative}
-.nav-dropdown-trigger{display:inline-flex;align-items:center;gap:5px;cursor:default}
-.nav-dropdown-trigger svg{width:11px;height:11px;transition:.15s;flex-shrink:0}
-.nav-dropdown:hover .nav-dropdown-trigger svg{transform:rotate(180deg)}
-.nav-dropdown-menu{
-  position:absolute;top:100%;left:50%;transform:translateX(-50%);
-  background:#fff;border:1px solid var(--line);border-radius:8px;
-  box-shadow:0 16px 36px rgba(20,30,45,0.14);
-  min-width:200px;padding:8px;list-style:none;
-  opacity:0;visibility:hidden;pointer-events:none;
-  transition:opacity .15s;
-  z-index:60;
-}
-.nav-dropdown:hover .nav-dropdown-menu,
-.nav-dropdown:focus-within .nav-dropdown-menu{opacity:1;visibility:visible;pointer-events:auto}
-.nav-dropdown-menu li{padding:0}
-.nav-dropdown-menu a{
-  display:block;padding:10px 14px;border-radius:6px;font-size:14px;font-weight:600;color:var(--text);
-  border:none;box-shadow:none;outline:none;
-}
-.nav-dropdown-menu a:hover{background:var(--cream);color:var(--navy)}
-.nav-dropdown-menu a:focus-visible{outline:2px solid var(--navy);outline-offset:-2px}
-.nav-dropdown-menu a.active{color:var(--navy);background:var(--cream)}
-
-/* ---- Mobile menu ---- */
-.nav-toggle{
-  display:none;flex-direction:column;justify-content:center;gap:5px;
-  width:36px;height:36px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0;
-}
-.nav-toggle span{display:block;width:100%;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
-.nav-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav-toggle.active span:nth-child(2){opacity:0}
-.nav-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{
-  display:none;position:absolute;top:100%;left:0;right:0;
-  background:#fff;border-top:1px solid var(--line);
-  padding:8px 24px 24px;max-height:80vh;overflow-y:auto;
-  box-shadow:0 16px 32px rgba(20,30,45,0.1);
-}
-.mobile-menu.active{display:block}
-.mobile-menu-links{list-style:none;display:flex;flex-direction:column}
-.mobile-menu-links>li{border-bottom:1px solid var(--line)}
-.mobile-menu-links>li:last-child{border-bottom:none}
-.mobile-menu-links>li>a,
-.mobile-dropdown-trigger{
-  display:flex;align-items:center;justify-content:space-between;width:100%;
-  padding:16px 4px;font-family:'Inter',sans-serif;font-weight:600;font-size:17px;color:var(--navy);
-  background:none;border:none;text-align:left;cursor:pointer;
-}
-.mobile-dropdown-trigger svg{width:14px;height:14px;transition:.2s;flex-shrink:0;color:var(--muted)}
-.mobile-dropdown.open .mobile-dropdown-trigger svg{transform:rotate(180deg)}
-.mobile-dropdown-menu{list-style:none;max-height:0;overflow:hidden;transition:max-height .25s ease}
-.mobile-dropdown.open .mobile-dropdown-menu{max-height:320px}
-.mobile-dropdown-menu li{padding-left:12px}
-.mobile-dropdown-menu a{display:block;padding:12px 8px;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text)}
-.mobile-dropdown-menu a.active{color:var(--navy)}
-.mobile-menu-cta{margin-top:20px;width:100%}
-
-/* ================ FINAL CTA ================ */
-.final-cta{background:var(--navy);color:#fff;padding:96px 0;text-align:center}
-.final-cta h2{color:#fff;margin-bottom:20px;max-width:800px;margin-left:auto;margin-right:auto}
-.final-cta .lede{color:rgba(255,255,255,0.85);max-width:600px;margin:0 auto 36px}
-.final-cta .phone-line{
-  margin-top:20px;font-family:'Inter',sans-serif;font-size:14px;color:rgba(255,255,255,0.7);
-}
-.final-cta .phone-line a{color:#fff;font-weight:600;border-bottom:1px solid var(--amber)}
-
-/* Branding & Design */
-#branding-work,#chaffee-metal-works{scroll-margin-top:90px}
-.branding-hero{
-  --hero-shade:linear-gradient(90deg,#0d223840,#0d223859 50%,#0d223880 76%,#0d223840);
-  padding:96px 0 112px;
-  background:var(--navy);
-  background-image:var(--hero-shade),url('images/branding-print-design-hero.jpg');
-  background-size:cover;
-  background-position:center 56%;
-  color:#fff;
-}
-.branding-hero h1{color:#fff;max-width:880px;margin:0 auto 24px;text-wrap:balance}
-.branding-hero .amber-mark{display:block}
-.branding-hero .lede{color:#edf2f7;max-width:680px;margin:0 auto 40px}
-.branding-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px}
-.branding-intro{max-width:740px;text-align:center;margin:0 auto 40px}
-.branding-intro h2{margin-bottom:14px;text-wrap:balance}
-.branding-intro .lede{color:var(--muted)}
-.branding-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.branding-feature{
-  background:#f5f7f9;border:1px solid var(--line);border-top:4px solid var(--amber);
-  border-radius:10px;padding:clamp(20px,4vw,44px);margin-bottom:56px;
-}
-.branding-feature-header{
-  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
-  align-items:center;gap:24px;margin-bottom:28px;
-}
-.branding-feature-header h3{margin-bottom:12px;font-size:clamp(25px,3.2vw,38px)}
-.branding-feature-header img{width:100%;height:auto;max-width:360px;justify-self:center}
-.branding-feature-media{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
-.branding-feature-media figure{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.branding-feature-media img{width:100%;height:clamp(170px,21vw,270px);object-fit:contain;padding:12px}
-.branding-feature-media figcaption{
-  padding:12px 16px;border-top:1px solid var(--line);color:var(--navy);
-  font:700 13px/1.4 'Inter',sans-serif;
-}
-.branding-more-heading{margin-bottom:20px}
-.branding-project,.branding-offering{background:#fff;border:1px solid var(--line);border-radius:10px}
-.branding-project{overflow:hidden}
-.branding-project>img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#eef0f2}
-.branding-project figcaption,.branding-offering{padding:24px}
-.branding-category{
-  display:block;color:var(--muted);margin-bottom:8px;
-  font:700 12px/1.4 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;
-}
-.branding-project h3,.branding-offering h3{margin-bottom:10px}
-.branding-more{margin:28px auto 0}
-.branding-offerings{background:var(--cream)}
-.branding-offering{display:flex;flex-direction:column;border-top:4px solid var(--amber)}
-.branding-offering img{margin-bottom:16px}
-.branding-offering p{margin-bottom:18px}
-.branding-offering a{margin-top:auto}
-
-@media(max-width:900px){
-  .branding-hero h1{font-size:clamp(34px,5.5vw,46px)}
-  h2{font-size:clamp(28px,4vw,38px)}
-  .section,.final-cta,.branding-hero{padding:64px 0}
-  .nav-links{display:none}
-  .nav-toggle{display:flex}
-  .nav-cta{padding:11px 16px;font-size:13px}
-  .branding-grid{gap:16px}
-  .branding-project figcaption,.branding-offering{padding:18px}
-}
-@media(max-width:740px){
-  .branding-grid{grid-template-columns:1fr}
-  .branding-feature-header,.branding-feature-media{grid-template-columns:1fr}
-  .branding-feature-header img{justify-self:start;max-width:250px}
-  .branding-feature-media img{height:clamp(185px,55vw,280px)}
-  .branding-project{max-width:480px;width:100%;margin:0 auto}
-  .branding-hero{
-    --hero-shade:linear-gradient(#0d2238a6,#0d2238bf);
-    background-position:76% center;
-  }
-}
-@media(max-width:460px){
-  .branding-hero{padding:48px 0}
-  .nav-inner{gap:12px}
-  .nav-cta{display:none}
-  .nav-toggle{margin-left:auto}
-  .btn-lg{padding:16px 22px;font-size:15px}
-  .footer-bottom{flex-wrap:wrap;gap:12px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+<html data-gain-street-release="1.3.19" lang="en-US">
+<head>
+<meta charset="utf-8"/><meta content="index,follow,max-image-preview:large" name="robots"/>
+<title>Contractor Brand Identity &amp; Logo Examples | Gain Street</title>
+<meta content="See how one identity translates to a vehicle, jacket and social profile. Explore brand guidelines, logo applications and print examples for contractors." name="description"/>
+<link href="https://gainstreetstrategy.com/branding/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Gain Street Strategy" property="og:site_name"/>
+<meta content="https://gainstreetstrategy.com/branding/" property="og:url"/>
+<meta content="Contractor Brand Identity &amp; Logo Examples | Gain Street" property="og:title"/>
+<meta content="See how one identity translates to a vehicle, jacket and social profile. Explore brand guidelines, logo applications and print examples for contractors." property="og:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" property="og:image"/>
+<meta content="1735" property="og:image:width"/>
+<meta content="907" property="og:image:height"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Contractor Brand Identity &amp; Logo Examples | Gain Street" name="twitter:title"/>
+<meta content="See how one identity translates to a vehicle, jacket and social profile. Explore brand guidelines, logo applications and print examples for contractors." name="twitter:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" name="twitter:image"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." name="twitter:image:alt"/>
+<script id="gs-page-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gainstreetstrategy.com/#organization","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/"},{"@type":"WebSite","@id":"https://gainstreetstrategy.com/#website","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/","publisher":{"@id":"https://gainstreetstrategy.com/#organization"}},{"@type":"BreadcrumbList","@id":"https://gainstreetstrategy.com/branding/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gainstreetstrategy.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://gainstreetstrategy.com/services/"},{"@type":"ListItem","position":3,"name":"Brand identity","item":"https://gainstreetstrategy.com/branding/"}]},{"@type":"CollectionPage","@id":"https://gainstreetstrategy.com/branding/#webpage","url":"https://gainstreetstrategy.com/branding/","name":"Contractor Brand Identity & Logo Examples | Gain Street","description":"See how one identity translates to a vehicle, jacket and social profile. Explore brand guidelines, logo applications and print examples for contractors.","inLanguage":"en-US","isPartOf":{"@id":"https://gainstreetstrategy.com/#website"},"breadcrumb":{"@id":"https://gainstreetstrategy.com/branding/#breadcrumbs"}}]}</script>
+<link href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgNTE4Ij4KICA8Y2lyY2xlIGN4PSIyNjAiIGN5PSIyNTkiIHI9IjI2MCIgZmlsbD0iIzFBM0E1QyIvPgogIDxnIGZpbGw9IiNmZmYiPgogICAgPHBhdGggZD0iTTQ0My45LDQzMC44Yy05OS40LDEwNi40LTI2Ni40LDEwNi45LTM2Ni4zLDIuNUMyOC41LDM4MS44LDMuNCwzMTIuMSw4LjQsMjQxLjUsMTUuMSwxNDUuOCw3NS44LDYyLjQsMTY0LjUsMjZjMjMuMi05LjUsNDcuMy0xNS42LDcyLjgtMTcuNnM0My43LS45LDYyLjYsMi4yYzExNC4zLDE4LjYsMjAxLjUsMTEyLjYsMjEwLjgsMjI4LjEsNS43LDcwLjQtMTgsMTM5LjktNjYuNywxOTJaTTI0Mi41LDE0NC4ybDQ3LjksMTE1aDcuM2wtLjgtMTE0LjdoMjcuMnMuNCwxMTQuNy40LDExNC43aDE3LjZjMCwwLC40LTExNC45LjQtMTE0LjloMjcuMmMwLDAsNDYuNSw3Mi4zLDQ4LjYsNzQuOC0uMy0zLjEsMC03NC43LDAtNzQuN2gyNy40YzAsMCwuMywxMTQuNy4zLDExNC43aDQ4LjhjLjQtMTEuMy0uMy0yMS4zLTEuNy0zMS45LTE0LjktMTA5LjgtMTA1LjEtMTk0LjctMjE1LjYtMjAzLTEyLDAtMjQuMS0uOC0zNS45LDBDMTE4LjgsMzMuNSwyNC4yLDEzNi41LDI0LDI1OS4xbDUyLjUuMmMyLjMsMCw1LjIsMCw3LjMsMCwwLDAtNi43LTQuNi0xMS40LTkuNS0xMi40LTEzLjEtMTgtMjguOC0xNy45LTQ2LjcuMi0yOC40LDE5LTU0LjYsNDcuMy01OS44LDIxLjctNCw0My4zLDIuMSw1Ny45LDE5LjItNS43LDYuOS0xMS4zLDEyLjktMTcuNywxOS43LTYuMy05LjktMTUuNC0xNC45LTI1LjYtMTUuMy0xMC4zLS40LTE5LjcsNS4xLTI1LjYsMTQuMS05LjcsMTUtOS4zLDM0LjUsMS4xLDQ4LjgsOS42LDEzLjMsMjYuNCwxNi4zLDM5LjgsNy4yczEwLjItMTAuMyw5LjEtMTcuN2wtMjYuOS0uMy0uMi0yMC45aDU1LjFjMCw5LC41LDE3LjQtLjMsMjYuMS0xLjEsMTMuNi04LjUsMjUtMTguOSwzMi42cy00LjYsMi42LTQuNiwyLjZjMCwwLDE5LjQuNCwyNS42LjIsMS41LTMuNSwyLjMtNC42LDQuNS0xMC4ybDQyLjItMTA0LjgsMjQuOS0uMlpNMjQ0LDIxNi40bC0xMy43LTM1LjhjLTIsMS43LTEzLjUsMzYuMS0xMy41LDM2LjFsMjcuMi0uNFpNNDE0LjQsMjU5LjFsLTQ0LjMtNjkuNHY2OS40YzAsMCw0NC4zLDAsNDQuMywwWk0yNjAuMywyNTlsLTYuNy0xOC4xaC00Ni4zcy02LjcsMTguMy02LjcsMTguM2w1OS43LS4yWk0xMDUuMywzNjMuOWM5LjktMy45LDE0LjUtMTEuOCwxNi4yLTIxLjdzLTEuNy0xNS42LTcuOC0yMWMtMTQuMS0xMi4zLTM2LTEzLjgtMzIuNS0yNC40czIxLjEtNC42LDI5LjEuNWw4LjUtMTYuNmMtMTYuNS0xMi00My43LTEzLjQtNTUuMSw1LjZzLTMsMjguMiwxMCwzNS4xbDIwLjEsMTAuNmMzLjMsMS43LDUuMiw2LDQuMiw5LjEtMi4yLDYuOS0xMyw3LjktMTguMSw2cy0xMS4xLTUuMy0xNy4yLTkuMmMtMy44LDUuMi03LjIsMTAuOC0xMC41LDE3LjQsMTUsMTIuMiwzNC41LDE1LjgsNTMsOC41Wk0zMjkuMiwzMjlsLS4zLTE4LjctMjkuOS0uMi40LTE4LjFoMzAuNmMwLDAsMC0xOCwwLTE4bC01MiwuMnY5MS44Yy4xLDAsNTEuOS0uMSw1MS45LS4xdi0xOC42Yy0uMSwwLTMwLjgtLjMtMzAuOC0uM3YtMTcuNnMzMC4xLS4yLDMwLjEtLjJaTTM5My45LDMyOXYtMTguNmMwLDAtMzAuMS0uNC0zMC4xLS40di0xOHMzMS4yLDAsMzEuMiwwdi0xNy44YzAsMC01Mi44LS4yLTUyLjgtLjJ2OTEuOWMwLDAsNTIuOS0uMSw1Mi45LS4xdi0xOC43Yy0uMSwwLTMxLjItLjItMzEuMi0uMnYtMTcuN3MzMC4xLS4yLDMwLjEtLjJaTTQ0NCwzNjUuNnYtNzMuM2MwLDAsMjEuNC0uMSwyMS40LS4xbC4yLTE4aC02NC4ycy4xLDE3LjYuMSwxNy42aDIxLjRjMCwuMS4yLDc0LC4yLDc0bDIwLjktLjJaTTE2OC41LDMwOS44YzAtNi4zLS4yLTExLjcsMC0xNy44bDIxLjQtLjJ2LTE3LjhjMCwwLTY0LjUsMC02NC41LDB2MTcuNmMwLDAsMjEuNy43LDIxLjcuN3Y3My4zYzAsMCwyMS40LjEsMjEuNC4xdi01NlpNMjczLjQsMzY1LjNsLTMwLjctMzcuMWMzLjUtMi41LDcuMy00LjEsMTAtNi43LDkuMy05LjEsMTEuMS0yNC4yLDQuMi0zNS40cy0xMi0xMS44LTE5LjgtMTEuOWwtMzkuMS0uMnY5MS43YzAsMCwyMC44LDAsMjAuOCwwbC44LTM0LjksMjcuNCwzNSwyNi40LS41Wk00MjAuOCw0MzAuOGMxMi43LTEyLDI0LjQtMjQuNCwzMy43LTM5LjhINjQuNmM5LjksMTUuNCwyMS40LDI4LjIsMzMuOCwzOS45LDkwLjEsODUuMSwyMzIuMiw4NS40LDMyMi40LDBaIi8+CiAgICA8cGF0aCBkPSJNMjM4LjQsMzAzYzAsNC44LTIuMSw4LjktNy4xLDEwLjRzLTcuOC45LTEyLjIuNnYtMjIuMWM0LjEtMS44LDEyLjEtMS40LDE1LjgsMS43czMuNSw1LjgsMy41LDkuNFoiLz4KICA8L2c+Cjwvc3ZnPgo=" rel="icon" type="image/svg+xml"/>
+<meta content="#faf3e6" name="theme-color"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 </style>
-<link rel="stylesheet" href="service-pages.css">
-<link rel="stylesheet" href="site-footer.css">
-<link rel="preload" as="font" href="home-montserrat.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261216">
-<script src="site.js?v=20261216" defer></script>
-<noscript><style>.gs-menu{display:none}.gs-head{position:static}.gs-bar{flex-wrap:wrap;padding:10px 0}.gs-links{position:static;display:flex;flex-wrap:wrap;box-shadow:none;padding:0;gap:8px 16px}.gs-links a{padding:6px 0}</style></noscript>
-<link rel="canonical" href="https://gainstreetstrategy.com/branding.html">
-<meta property="og:url" content="https://gainstreetstrategy.com/branding.html">
-</head>
-<body>
-<a class="gs-skip" href="#main">Skip to content</a>
-<header class="gs-head">
-  <div class="gs-bar">
-    <a class="gs-brand" href="index.html" aria-label="Gain Street Strategy home"><img src="images/gss-horizontal-logo.svg" width="215" height="43" alt="Gain Street Strategy"></a>
-    <button type="button" class="gs-menu" aria-controls="gs-links" aria-expanded="false" aria-label="Open menu">Menu<span aria-hidden="true"></span></button>
-    <nav class="gs-links" id="gs-links" aria-label="Main navigation">
-      <a href="services.html">Services</a>
-      <a href="websites.html">Websites</a>
-      <a href="branding.html" aria-current="page">Branding</a>
-      <a href="services.html#marketing">Marketing</a>
-      <a href="crm.html">CRM</a>
-      <a href="results.html">Our work</a>
-      <a href="about.html">About</a>
-      <a class="gs-login" href="https://app.gainstreet.ca/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5M3 12h12m-5-5 5 5-5 5"/></svg>CRM Login</a>
-      <a href="contact.html" class="gs-mobile-only">Contact</a>
-    </nav>
-    <a class="gs-action" href="contact.html#book-a-call">Book a call</a>
-  </div>
-</header>
-<nav class="nav" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="index.html" class="logo"><img src="images/gss-horizontal-logo.svg" alt="Gain Street Strategy"></a>
-      <ul class="nav-links">
-        <li class="nav-dropdown">
-          <a href="services.html" class="nav-dropdown-trigger active">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
-          <ul class="nav-dropdown-menu">
-            <li><a href="services.html">Services Overview</a></li>
-            <li><a href="branding.html" class="active" aria-current="page">Branding &amp; Design</a></li>
-            <li><a href="websites.html">Websites</a></li>
-            <li><a href="crm.html">CRM</a></li>
-          </ul>
-        </li>
-        <li><a href="results.html">Results</a></li>
-        <li><a href="about.html">About</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <a href="contact.html" class="btn nav-cta">Get in touch</a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <ul class="mobile-menu-links">
-        <li class="mobile-dropdown open">
-          <button type="button" class="mobile-dropdown-trigger">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
-          <ul class="mobile-dropdown-menu">
-            <li><a href="services.html">Services Overview</a></li>
-            <li><a href="branding.html" class="active" aria-current="page">Branding &amp; Design</a></li>
-            <li><a href="websites.html">Websites</a></li>
-            <li><a href="crm.html">CRM</a></li>
-          </ul>
-        </li>
-        <li><a href="results.html">Results</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <a href="contact.html" class="btn mobile-menu-cta">Get in touch</a>
-    </div>
-  </nav>
-
-<main id="main" tabindex="-1" class="service-page">
-  <section class="branding-hero" aria-labelledby="branding-heading">
-    <div class="container center">
-      <span class="eyebrow">Branding &amp; Design</span>
-      <h1 id="branding-heading">Make your company <span class="amber-mark">easy to recognize.</span></h1>
-      <p class="lede">Give your trucks, job signs and proposals a consistent look so customers remember your roofing or construction company when it’s time to choose a contractor.</p>
-      <div class="branding-actions">
-        <a href="#branding-work" class="btn btn-lg">See design examples <span aria-hidden="true">↓</span></a>
-        <a href="contact.html#book-a-call" class="link-secondary">Book a free design call <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <nav class="service-jump" aria-label="Branding and design">
-    <div class="container">
-      <a href="#branding-work">Client examples</a>
-      <a href="#branding-offerings">Design services</a>
-      <a href="services.html#project-print">Print projects</a>
-      <a href="services.html#marketing">Marketing</a>
-    </div>
-  </nav>
-
-  <section class="section branding-work" id="branding-work" aria-labelledby="branding-work-title">
-    <div class="container">
-      <div class="branding-intro">
-        <span class="eyebrow">Selected work</span>
-        <h2 id="branding-work-title">One logo on a van, a jacket and a phone.</h2>
-      </div>
-      <article class="branding-feature" id="chaffee-metal-works" aria-labelledby="chaffee-project-title">
-        <div class="branding-feature-header">
-          <div>
-            <span class="branding-category">Featured project · Brand identity</span>
-            <h3 id="chaffee-project-title">Chaffee Metal Works</h3>
-            <p>We designed the logo and brand guidelines for Chaffee’s sheet metal division. These concepts show how the same mark can work on the side of a van and still be recognizable on a jacket or profile photo.</p>
-          </div>
-          <img src="images/branding/chaffee-metal-works-logo.png" width="760" height="219" loading="lazy" decoding="async" alt="Chaffee Metal Works wordmark in blue, grey, and red">
-        </div>
-        <div class="branding-feature-media">
-          <figure>
-            <img src="images/branding/chaffee-metal-works-van.jpg" width="1050" height="700" loading="lazy" decoding="async" alt="Charcoal cargo van with white Chaffee Metal Works lettering and a blue lower stripe">
-            <figcaption>Vehicle graphics concept</figcaption>
-          </figure>
-          <figure>
-            <img src="images/branding/chaffee-metal-works-jacket.jpg" width="844" height="900" loading="lazy" decoding="async" alt="Dark shop jacket with the Chaffee Metal Works logo on the chest">
-            <figcaption>Shop workwear concept</figcaption>
-          </figure>
-          <figure>
-            <img src="images/branding/chaffee-metal-works-social.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Proposed Chaffee Metal Works social profile with six branded posts about sheet-metal fabrication">
-            <figcaption>Social feed concept</figcaption>
-          </figure>
-        </div>
-      </article>
-      <h3 class="branding-more-heading">More designs for contractors</h3>
-      <div class="branding-grid">
-        <figure class="branding-project">
-          <img src="images/branding/sellax-booklets.jpg" width="960" height="960" loading="lazy" decoding="async" alt="Open Sellax Roofing booklets showing the RoofCare prevention plan and service details">
-          <figcaption>
-            <span class="branding-category">Sales materials</span>
-            <h3>Sellax Roofing</h3>
-            <p>RoofCare booklets give the sales team a clear way to explain the maintenance plan and what customers can expect.</p>
-          </figcaption>
-        </figure>
-        <figure class="branding-project">
-          <img src="images/work-sample-02.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Laing service van mockup with red and black graphics on the side and rear">
-          <figcaption>
-            <span class="branding-category">Vehicle graphics</span>
-            <h3>Laing</h3>
-            <p>Bold lettering and a simple red-and-black layout make the company name easy to spot from the side or back of the van.</p>
-          </figcaption>
-        </figure>
-        <figure class="branding-project">
-          <img src="images/branding/carefree-social.jpg" width="960" height="960" loading="lazy" decoding="async" alt="Carefree Gutter Guard’s social profile in a phone mockup, with blue highlight covers and branded posts">
-          <figcaption>
-            <span class="branding-category">Digital design</span>
-            <h3>Carefree Gutter Guard</h3>
-            <p>Matching highlight covers group related posts so visitors can find the gutter protection information they need.</p>
-          </figcaption>
-        </figure>
-      </div>
-      <a href="results.html#work-samples" class="link-amber branding-more">See more of our work <span aria-hidden="true">→</span></a>
-    </div>
-  </section>
-
-  <section class="section branding-offerings" id="branding-offerings" aria-labelledby="branding-offerings-title">
-    <div class="container">
-      <div class="branding-intro">
-        <span class="eyebrow">What we can design</span>
-        <h2 id="branding-offerings-title">What should we design first?</h2>
-        <p class="lede">Start with a new identity or bring your current logo and one piece you want to improve.</p>
-      </div>
-      <div class="branding-grid">
-        <article class="branding-offering">
-          <img src="images/service-icons/brand.png" alt="" width="56" height="56" loading="lazy">
-          <h3>Brand identity</h3>
-          <p>Give your team, printer and sign shop the same logo files, colors and type choices to work from.</p>
-          <a href="services.html#project-brand" class="link-amber">Explore identity projects <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="branding-offering">
-          <img src="images/service-icons/print.png" alt="" width="56" height="56" loading="lazy">
-          <h3>Sales &amp; print design</h3>
-          <p>Help a property manager compare your services with a clear proposal, capabilities sheet or maintenance brochure.</p>
-          <a href="services.html#project-print" class="link-amber">Explore print projects <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="branding-offering">
-          <img src="images/service-icons/content.png" alt="" width="56" height="56" loading="lazy">
-          <h3>Digital graphics</h3>
-          <p>Turn job photos into social posts and ads that look like they came from the same company as your trucks and proposals.</p>
-          <a href="services.html#project-content" class="link-amber">Explore content projects <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="final-cta" aria-labelledby="branding-call-title">
-    <div class="container">
-      <h2 id="branding-call-title">What will your customer see first?</h2>
-      <p class="lede">Show us a truck, proposal or post you want to improve. In 30 minutes, we’ll talk through who needs to see it and which design files your team will need.</p>
-      <a href="contact.html#book-a-call" class="btn btn-lg">Book a free 30-minute call <span aria-hidden="true">→</span></a>
-      <div class="phone-line">Or call <a href="tel:+12502582247">250-258-2247</a></div>
-    </div>
-  </section>
-</main>
-
-<footer class="gss-footer" id="site-footer">
-  <div class="footer-container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-badge"><img src="images/gss-logo-round-white.svg" width="88" height="88" loading="lazy" alt="Gain Street Strategy"></div>
-        <p class="footer-tagline">The marketing team built for the trades.<br>Serving contractors across Canada and the United States.</p>
-      </div>
-      <div>
-        <h5>Pages</h5>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Our work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5><a href="services.html">Services</a></h5>
-        <ul>
-          <li><a href="branding.html">Branding &amp; Design</a></li>
-          <li><a href="websites.html">Websites</a></li>
-          <li><a href="services.html#marketing">Marketing</a></li>
-          <li><a href="crm.html">CRM</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Contact</h5>
-        <ul>
-          <li><a href="tel:+12502582247">+1 250-258-2247</a></li>
-          <li><a href="mailto:info@gainstreetstrategy.com">info@gainstreetstrategy.com</a></li>
-          <li>Kelowna, BC</li>
-        </ul>
-        <div class="social-icons">
-          <a href="https://www.facebook.com/gainstreetstrategy/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-          <a href="https://www.instagram.com/gain.street/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="https://www.linkedin.com/company/gain-street-strategy/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© 2026 Gain Street Strategy<br>Built and managed by Gain Street Strategy</div>
-      <div class="footer-legal"><a href="mailto:info@gainstreetstrategy.com?subject=Privacy%20and%20terms%20question">Privacy and terms questions</a></div>
-    </div>
-  </div>
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=/wp-includes/blocks/post-content/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-group-theme-inline-css">
+:where(.wp-block-group.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=/wp-includes/blocks/group/theme.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-0fb7e453783ae7ba.css" id="wp-block-library-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-38e54e0fbc5eb241.css" id="global-styles-inline-css" rel="stylesheet"/>
+<style id="core-block-supports-inline-css">
+.wp-container-core-navigation-is-layout-ad4f97b6{justify-content:flex-end;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link href="/wp-content/themes/gainstreet-native/assets/site.css?ver=1.0.0" id="gainstreet-native-css" media="all" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-f941517a10b54e69.css" id="gs-studio-navigation" rel="stylesheet"/><link href="/wp-content/plugins/gain-street-studio-road/public/site-6421491903c5aaa9.css" id="gs-release-style" rel="stylesheet"/></head>
+<body class="wp-singular page-template-default page page-id-344 wp-embed-responsive wp-theme-gainstreet-native">
+<div data-gs-version="1.3.18" id="gs-trail" role="banner" tabindex="-1">
+<div class="gsn-wrap">
+<a class="gsn-skip" href="#main">Skip to main content</a> <a aria-label="Gain Street home" class="gsn-logo" href="/"><img alt="Gain Street" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a> <button aria-controls="gsn-main" aria-expanded="false" id="gsn-toggle" type="button"><span aria-hidden="true" class="gsn-bars"></span><span class="gsn-toggle-text">Menu</span></button>
+<nav aria-label="Main" id="gsn-main">
+<details class="gsn-group" data-current="">
+<summary>Services<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/services/">All services<span aria-hidden="true"> →</span></a><p>Choose a service or bring your website and follow-up together.</p></div>
+<div class="gsn-col">
+<strong>Web &amp; leads</strong>
+<a class="gsn-link" href="/websites.html">Websites</a><a class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing website + CRM</a> </div>
+<div class="gsn-col">
+<strong>Get found</strong>
+<a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Search &amp; SEO</a><a class="gsn-link" href="/graphic-design/">Graphic design</a> </div>
+<div class="gsn-col">
+<strong>Brand &amp; tools</strong>
+<a aria-current="page" class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Industries<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="4">
+<div class="gsn-intro"><a class="gsn-hub" href="/industries/">All 14 industries<span aria-hidden="true"> →</span></a><p>See how an inquiry becomes a next step in your line of work.</p></div>
+<div class="gsn-col">
+<strong>Homes &amp; buildings</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a> </div>
+<div class="gsn-col">
+<strong>Trades &amp; industry</strong>
+<a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a> </div>
+<div class="gsn-col">
+<strong>Training &amp; advice</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a> </div>
+<div class="gsn-col">
+<strong>Specialists</strong>
+<a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Our work<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/results.html">View our work<span aria-hidden="true"> →</span></a><p>Explore client projects and try a sample lead journey.</p></div>
+<div class="gsn-col">
+<strong>Portfolio</strong>
+<a class="gsn-link" href="/#examples">Selected projects</a><a class="gsn-link" href="/results.html#clients">Client logos</a><a class="gsn-link" href="/roofing-websites-and-crm/#work">Roofing websites</a><a class="gsn-link" href="/results.html#work-samples">Print &amp; graphics</a> </div>
+<div class="gsn-col">
+<strong>Design</strong>
+<a class="gsn-link" href="/branding-design.html">Branding &amp; design</a><a class="gsn-link" href="/branding/#chaffee-metal-works">Chaffee Metal Works</a><a class="gsn-link" href="/results.html#client-booklets">Client booklets</a> </div>
+<div class="gsn-col">
+<strong>Interactive demos</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#quote-story">Follow a roof quote</a><a class="gsn-link" href="/roofing-websites-and-crm/#crm-tour">See the CRM</a><a class="gsn-link" href="/website-calculators/">Calculator examples</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Resources<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/resources/">The field guide<span aria-hidden="true"> →</span></a><p>Find practical answers about websites, marketing and follow-up.</p></div>
+<div class="gsn-col">
+<strong>Articles &amp; answers</strong>
+<a class="gsn-link" href="/resources/#find">Browse by topic</a><a class="gsn-link" href="/resources/#roofing-website-cost">What does a site cost?</a><a class="gsn-link" href="/resources/#roofing-estimate-request-form">What goes on a quote form?</a> </div>
+<div class="gsn-col">
+<strong>Planning tools</strong>
+<a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/websites.html#website-styles">Website styles</a> </div>
+<div class="gsn-col">
+<strong>Getting started</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#process">How setup works</a><a class="gsn-link" href="/roofing-websites-and-crm/#questions">Package questions</a><a class="gsn-link" href="/#build-package">Compare options</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Company<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/about.html">About Gain Street<span aria-hidden="true"> →</span></a><p>Meet the team behind your website and marketing.</p></div>
+<div class="gsn-col">
+<strong>Get in touch</strong>
+<a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/contact.html#book-a-call">Book a call</a><a class="gsn-link" href="/#about">Our approach</a> </div>
+<div class="gsn-col">
+<strong>Plan a project</strong>
+<a class="gsn-link" href="/website-questionnaire.html">Website brief</a><a class="gsn-link" href="/websites.html#website-prep">First ten pages</a><a class="gsn-link" href="/#build-package">Website &amp; CRM plans</a> </div>
+<div class="gsn-col">
+<strong>Pumpkin Sooper</strong>
+<a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy policy</a> </div>
+</div>
+</details>
+</nav>
+<a class="gsn-cta" href="/roofing-websites-and-crm/#get-started"><span>Compare plans</span><span>Plans</span><svg aria-hidden="true" fill="none" viewbox="0 0 22 22"><path d="M4 18 18 4M5 4h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></svg></a>
+</div>
+</div>
+<nav aria-label="Breadcrumb" class="gs-crumb"><ol><li><a class="gsn-link" href="/">Home</a></li><li><a class="gsn-link" href="/services/">Services</a></li><li><span aria-current="page">Brand identity</span></li></ol></nav> <script id="gs-studio-navigation-js" src="/wp-content/plugins/gain-street-studio-road/public/site-020ac95c0f03f156.js"></script>
+<a class="skip-link screen-reader-text" href="#main" id="wp-skip-link">Skip to content</a><div class="wp-site-blocks">
+<main class="wp-block-group is-layout-flow wp-block-group-is-layout-flow" id="main"><div class="entry-content wp-block-post-content is-layout-flow wp-block-post-content-is-layout-flow">
+<div data-edition="branding" id="gain-edition">
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-b26eaa0adb0e74b6.css" rel="stylesheet"/>
+<a class="hidden-jump" href="#gs-content">Skip to details</a>
+<div class="bar"><div class="barrow wrap"><a aria-label="Gain Street homepage" href="/"><img alt="Gain Street" class="wordmark" decoding="async" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a>
+<nav aria-label="Related pages" class="menulinks" id="gs-links"><a href="/websites.html">Websites</a><a href="/crm.html">CRM</a><a href="/marketing.html">Marketing</a><a href="/results.html">Work</a></nav>
+<a class="back" href="/services/#service-finder">All services <img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/></a></div></div>
+<div id="gs-content">
+<section aria-labelledby="branding-heading" class="wrap scene" id="top"><div><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Branding &amp; design</p>
+<h1 id="branding-heading">Make your company <i>easy to recognize.</i></h1><p class="intro">See how a logo, colors and type make your company recognizable on a phone, a service van and a printed proposal.</p><p class="gsn-adjacent"><a href="/branding-design.html">Explore design projects</a> or <a href="/graphic-design/#hourly">estimate design hours</a>.</p><div class="actions"><a class="btn" href="#branding-work">Explore the work <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="#branding-offerings">See design services <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div>
+<p class="fine">Gain Street portfolio · Applications marked as concepts show how the identity could be used.</p></div><figure class="showcase vehicle"><img alt="Charcoal cargo van with white Chaffee Metal Works lettering and a blue lower stripe" class="" decoding="async" fetchpriority="high" height="700" src="/wp-content/plugins/gain-street-studio-road/art/chaffee-metal-works-van-a1c8420755.jpg" width="1050"/><figcaption>Chaffee Metal Works · Vehicle graphics concept</figcaption></figure></section><div class="strip"><nav aria-label="Explore sections" class="wrap stops"><a href="#branding-work">Client examples</a><a href="#branding-offerings">Design services</a><a href="/services/#project-print">Print projects</a><a href="/marketing.html">Marketing</a></nav></div><section class="section wrap" id="branding-work"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Featured identity</p>
+<h2 id="branding-work-title">One logo on a van, a jacket <i>and a phone.</i></h2></div>
+<article id="chaffee-metal-works"><div class="split"><div class="stack"><h3 id="chaffee-project-title">Chaffee Metal Works</h3>
+<p class="bodycopy">Gain Street designed the logo and brand guidelines for Chaffee’s sheet metal division. The full wordmark has room to breathe on a vehicle. The smaller applications put the recognizable mark first.</p></div>
+<div class="logo-sample"><img alt="Chaffee Metal Works wordmark in blue, grey, and red" class="" decoding="async" height="219" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/chaffee-metal-works-logo-18cba3d69d.png" width="760"/></div></div>
+<div class="project"><figure class="picture"><img alt="Charcoal cargo van with white Chaffee Metal Works lettering and a blue lower stripe" class="" decoding="async" height="700" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/chaffee-metal-works-van-a1c8420755.jpg" width="1050"/><figcaption>Vehicle graphics concept</figcaption></figure><figure class="picture"><img alt="Dark shop jacket with the Chaffee Metal Works logo on the chest" class="" decoding="async" height="900" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/chaffee-metal-works-jacket-d3ce946a4d.jpg" width="844"/><figcaption>Workwear concept</figcaption></figure><figure class="picture"><img alt="Proposed Chaffee Metal Works social profile with six branded posts about sheet-metal fabrication" class="" decoding="async" height="960" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/chaffee-metal-works-social-df5861153b.jpg" width="640"/><figcaption>Social profile concept</figcaption></figure></div></article></section><section class="wrap section divide"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Selected work</p><h2>More designs for <i>contractors.</i></h2></div><div class="gallery"><article><img alt="Open Sellax Roofing booklets showing the RoofCare prevention plan and service details" class="" decoding="async" height="960" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/roofing-booklets-aabd24aae3.jpg" width="960"/><div><h3>Sellax Roofing</h3><p class="bodycopy">A RoofCare booklet gives the sales team a way to walk building owners through a maintenance plan.</p></div></article><article><img alt="Laing service van mockup with red and black graphics on the side and rear" class="" decoding="async" height="1200" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/print-example-2cfe4c6345.webp" width="1200"/><div><h3>Laing</h3><p class="bodycopy">The red and black van graphics concept keeps the company name legible from the side and the back.</p></div></article><article><img alt="Carefree Gutter Guard’s social profile in a phone mockup, with blue highlight covers and branded posts" class="" decoding="async" height="960" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/gutter-guard-campaign-96c7ef2c53.jpg" width="960"/><div><h3>Carefree Gutter Guard</h3><p class="bodycopy">Matching highlight covers group posts so a homeowner can find the right gutter protection topic.</p></div></article></div><div class="actions"><a class="btn" href="/results.html#work-samples">More work <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/branding-design.html">Branding and Design <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></section><section class="wrap section divide" id="branding-offerings"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Design services</p><h2 id="branding-offerings-title">What should we <i>design first?</i></h2><p class="lead">Start with a new identity, or bring one piece of your current brand that needs work.</p></div><div class="gallery numbered"><article><h3>Brand identity</h3><p class="bodycopy">Give the sign shop, uniform supplier and web team the same logo files, colours and type choices.</p><a class="linkline" href="/services/#project-brand">Identity projects <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Sales &amp; print</h3><p class="bodycopy">Help a building owner compare services with a capabilities sheet, proposal or maintenance brochure.</p><a class="linkline" href="/services/#project-print">Print projects <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Digital graphics</h3><p class="bodycopy">Turn a set of job photos into social posts and ads that look like they belong to your company.</p><a class="linkline" href="/services/#project-content">Digital projects <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article></div></section><section class="dark"><div class="wrap section spread"><div><h2 id="branding-call-title">What will your customer <i>see first?</i></h2>
+<p class="lead">Design time is US$50 per hour. You set the limit. Printing and production are separate.</p></div><div class="actions"><a class="btn" href="/graphic-design/">Explore design options <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/services/hourly-graphic-design/">Review design hours <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/contact.html#book-a-call">Contact information <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></div></section>
+</div>
+<footer id="site-footer"><div class="wrap footrow"><a aria-label="Gain Street homepage" href="/"><img alt="Gain Street" class="wordmark" decoding="async" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a><div class="footlinks"><a href="/websites.html">Websites</a><a href="/crm.html">CRM</a><a href="/marketing.html">Marketing</a><a href="/roofing-websites-and-crm/#get-started">Compare plans</a></div><span>Gain Street Strategy</span></div></footer>
+</div>
+</div></main>
+</div>
+<footer aria-label="Gain Street site directory" id="gs-directory">
+<div class="gsn-inside">
+<div class="gsn-frontline">
+<div><span class="gsn-town">Kelowna, British Columbia</span><p>Gain Street <em>Strategy</em></p></div>
+<a class="gsn-build" href="/#build-package">Compare plans ↗</a> </div>
+<nav aria-label="All pages" class="gsn-index">
+<div><strong>Services</strong>
+<a class="gsn-link" href="/services/">All services</a><a class="gsn-link" href="/websites.html">Managed websites</a><a class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Local SEO</a><a aria-current="page" class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/graphic-design/">Graphic design</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a></div>
+<div><strong>Industries</strong>
+<a class="gsn-link" href="/industries/">All 14 industries</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a><a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a></div>
+<div><strong>More industries</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a><a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a></div>
+<div><strong>Explore</strong>
+<a class="gsn-link" href="/results.html">Our work</a><a class="gsn-link" href="/resources/">The field guide</a><a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/about.html">About Gain Street</a><a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/">Home</a></div>
+</nav>
+<div class="gsn-utils"><span>Pumpkin Sooper</span><a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy</a></div>
+<div class="gsn-base">
+<span>© 2026 Gain Street Strategy</span>
+<a class="gsn-link" href="/contact.html#review-privacy">Privacy &amp; service terms</a> <a class="gsn-top" href="#main">Back to top ↑</a>
+</div>
+</div>
 </footer>
-
-</body>
+<script id="gainstreet-native-js" src="/wp-content/themes/gainstreet-native/assets/site.js?ver=1.0.0"></script>
+<script id="gs-journey" src="/wp-content/plugins/gain-street-studio-road/public/site-43acf2dcafe7bf71.js"></script></body>
 </html>

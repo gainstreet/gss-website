@@ -1,0 +1,44 @@
+/* Launch-only layout additions. */
+#gs-top:empty{display:none!important}
+.gsn-projection.gsn-hero img.gsn-capture{object-fit:cover!important;object-position:0 0!important}
+#gsn-main .gsn-link,#gs-directory .gsn-link{overflow-wrap:anywhere}
+#gs-directory .gsn-utils{flex-wrap:wrap;row-gap:14px}
+body:has(#gs-trail) #gsn-cover .gsn-paper a{color:inherit;overflow-wrap:anywhere;text-underline-offset:4px}
+#gsn-cover .gsn-paper p{max-width:100%}
+#main .gs-visit{font:500 clamp(16px,1.22vw,20px)/1.6 "Montserrat",Arial,sans-serif;text-align:left;max-width:100%}
+#main .gs-visit h2,#main .gs-visit h3{font:800 clamp(28px,3.2vw,54px)/1.15 "Montserrat",Arial,sans-serif;letter-spacing:-.045em;text-wrap:balance;color:inherit;margin:0 0 14px}
+#main .gs-visit p{max-width:75ch;font-size:inherit;line-height:1.6;margin:0 0 1em;color:inherit}
+#main .gs-visit a:not(.gsn-link){color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#main .gs-booking{background:white;border-radius:16px;overflow:hidden;margin-top:24px;border:1px solid #e8dfcf}
+#main .gs-booking iframe{display:block!important;width:100%!important;height:805px!important;max-width:100%;border:0}
+#main .gs-note{margin:32px 0 0;display:flex;flex-wrap:wrap;gap:12px 44px;align-items:center;justify-content:space-between}
+#main .gs-note h3{font-size:clamp(22px,2vw,35px)}
+#main .gs-note p{max-width:45ch;margin:0}
+#main :is(#book-a-call,#send-a-message,#review-privacy,#website-calendar,#message-link),#gss-roofing-funnel :is(#get-started,.gsm-card){scroll-margin-top:100px}
+#main .gs-visit details,#gss-roofing-funnel .gsm-fees details{color:inherit;min-width:0;background:none;margin:0;padding:0;border:0}
+#main .gs-visit summary,#gss-roofing-funnel .gsm-fees summary{color:inherit;cursor:pointer;font:750 clamp(16px,1.25vw,21px)/1.45 "Montserrat",Arial,sans-serif;min-height:44px;padding:10px 0;list-style:inside disclosure-closed}
+#main .gs-visit details[open] summary,#gss-roofing-funnel .gsm-fees details[open] summary{list-style:inside disclosure-open}
+#main .gs-visit summary::after,#gss-roofing-funnel .gsm-fees summary::after{content:none}
+#main .gs-visit summary:focus-visible,#gss-roofing-funnel .gsm-fees summary:focus-visible,#gss-roofing-funnel .gs-plan-call:focus-visible{outline:3px solid #bf5a00;outline-offset:5px;box-shadow:0 0 0 6px #fff}
+#main #gss-roofing-funnel .gs-plan-call{box-sizing:border-box;text-align:center;text-decoration:none!important;min-height:50px;margin-top:auto}
+#main #gss-roofing-funnel .gsm-fees{margin:22px 0 14px;padding:12px 0;gap:12px 36px}
+#main #gss-roofing-funnel .gsm-caveat a{font-weight:700;text-decoration:underline;color:inherit}
+#main .gsm-card ul{flex:1}
+@media(max-width:700px){
+ #main .gs-booking{margin:18px -10px 0}
+ #main .gs-booking iframe{height:960px!important}
+ #main #gss-roofing-funnel #get-started .gsm-card{padding:22px 20px}
+ #main #gss-roofing-funnel .gsm-compare>p{margin-top:9px}
+ #main #gss-roofing-funnel .gsm-fees{gap:2px;margin:15px 0}
+ #main #gss-roofing-funnel .gsm-timing{font-size:16px;line-height:1.5;margin-top:18px}
+ #main .gsm-hero-copy .gsm-post{margin-bottom:10px}
+ #main .gsm-hero-copy .gsm-label{margin-bottom:13px}
+ #main .gsm-hero-copy .gsm-explain{line-height:1.32}
+ #main #gss-roofing-funnel .gsm-pair>p{font-size:16px;margin-top:10px}
+ #main #gss-roofing-funnel .gsm-pair{margin-bottom:22px}
+ #main #gss-roofing-funnel .gsm-stage{gap:15px}
+ #main #gss-roofing-funnel .gsm-story{padding-block:42px}
+ #main .gsm-hero-copy .gsm-outside{font-size:13px;line-height:1.37}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}#main .gs-plan-call{transform:none!important;transition:none!important}}
+

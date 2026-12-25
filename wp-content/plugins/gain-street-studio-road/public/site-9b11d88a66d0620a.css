@@ -1,0 +1,106 @@
+/* Service guide. Typography and colours match the Studio Road masthead. */
+body.gsv-page{--ink:#112f4b;--blue:#073555;--ink2:#284961;--paper:#faf3e6;--gold:#ffb703;--line:#1537513d;color:var(--ink);background:var(--paper);margin:0;font:490 17px/1.62 var(--gsn-sans);-webkit-font-smoothing:antialiased}
+.gsv-page #main,.gsv-page #main *{box-sizing:border-box;min-width:0}
+.gsv-page #main{overflow-wrap:anywhere}
+.gsv-page #main:focus{outline:none}
+.gsv-page #main :is(a,button,input){scroll-margin-block:12px}
+.gsv-page #main :is(a,button,input):focus-visible{outline:3px solid #006293;outline-offset:4px}
+.gsv-page #main .gsv-prep :is(a,button,input):focus-visible{outline-color:#ffd15d}
+.gsv-page #main a{color:inherit}
+.gsv-page .gs-crumb li{overflow-wrap:anywhere;max-width:100%}
+.gsv-page .gs-crumb li+li:before{flex-shrink:0}
+.gsv-page #main [hidden]{display:none!important}
+.gsv-width{width:min(89%,1336px);margin:auto}
+.gsv-hero,.gsv-section-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr);gap:clamp(2rem,6vw,106px);padding:clamp(3.3rem,6.4vw,110px) 0}
+.gsv-hero{align-items:center;padding-top:clamp(2.4rem,4.5vw,80px);padding-bottom:clamp(3.2rem,5.8vw,96px)}
+.gsv-page #main :is(h1,h2,h3,p,figure,dl,dt,dd){margin:0}
+.gsv-page #main :is(h1,h2,h3){text-wrap:balance}
+.gsv-page #main h1,.gsv-page #main h2{font:665 clamp(2.6rem,4.85vw,5.2rem)/1.045 var(--gsn-serif);letter-spacing:-.05em}
+.gsv-page #main h1{margin:16px 0 20px}
+.gsv-page #main h2{font-size:clamp(2.1rem,3.5vw,3.7rem);margin-bottom:20px}
+.gsv-page #main h3{font-weight:760;font-size:1.23rem;line-height:1.32;letter-spacing:-.027em;margin-bottom:10px}
+.gsv-page #main .gsv-section,.gsv-page #main .gsv-overline,.gsv-type,.gsv-label{font:760 .78rem/1.35 var(--gsn-sans);letter-spacing:.09em;text-transform:uppercase}
+.gsv-page #main .gsv-section,.gsv-page #main .gsv-overline,.gsv-label span{display:inline-flex;align-items:center;gap:12px}
+.gsv-page #main .gsv-section{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;min-height:44px}
+.gsv-page #main .gsv-section:before,.gsv-page #main .gsv-overline:before,.gsv-label i{content:'';flex:none;width:21px;height:21px;background:repeating-conic-gradient(var(--gold) 0deg 13deg,transparent 13deg 30deg);border-radius:50%;position:relative;display:inline-block}
+.gsv-page #main .gsv-overline{margin-bottom:18px}
+.gsv-deck{font-size:clamp(1.125rem,1.5vw,1.36rem);letter-spacing:-.016em;max-width:45ch;line-height:1.52;color:var(--ink2)}
+.gsv-cost{padding:20px 0 2px;border-top:1px solid var(--line);margin-top:28px;display:grid;gap:5px}
+.gsv-type,.gsv-note{color:#385269}
+.gsv-cost strong{font-size:clamp(1.45rem,2.2vw,2.2rem);letter-spacing:-.05em;line-height:1.2;font-weight:780}
+.gsv-cost .gsv-pending{font-size:clamp(1.2rem,1.55vw,1.45rem);letter-spacing:-.025em}
+.gsv-cap{font-weight:620;font-size:.96rem}
+.gsv-note{font-size:.88rem;line-height:1.5}
+.gsv-actions{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:26px}
+.gsv-page #main :is(a.gsv-button,a.gsv-link,button){min-height:48px;font:720 .96rem/1.35 var(--gsn-sans);display:inline-flex;justify-content:center;align-items:center;gap:12px;cursor:pointer;text-align:left;padding:0;background:none;border:0;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.gsv-page #main :is(a.gsv-button,#gsv-save){font-weight:760;background:var(--gold);color:var(--ink);text-decoration:none;border:2px solid var(--gold);border-radius:99px;padding:13px 23px}
+.gsv-page #main :is(a.gsv-button,#gsv-save):hover{background:#ffce50;border-color:#ffce50}
+.gsv-page #main :is(a.gsv-link,button#gsv-reset):hover{text-decoration-thickness:2px}
+.gsv-page #main :is(a.gsv-button,a.gsv-link,button) span{font-size:1.25rem;line-height:1}
+.gsv-page #main .gsv-sample{color:white;background:var(--ink);border-radius:21px;padding:clamp(18px,2.05vw,34px);box-shadow:0 8px 0 var(--gold);position:relative;isolation:isolate;overflow:hidden}
+.gsv-sample:before{content:'';z-index:-1;position:absolute;inset:0;background:repeating-linear-gradient(125deg,#ffffff0a 0 1px,transparent 1px 10px)}
+.gsv-paper{background:#fffcf5;border-radius:10px;padding:clamp(20px,2.15vw,36px);color:var(--ink)}
+.gsv-label{display:flex;align-items:center;justify-content:space-between;gap:12px;letter-spacing:.08em;margin-bottom:15px}
+.gsv-label svg{width:43px;height:43px;flex:none}
+.gsv-paper p{font:640 clamp(1.55rem,2.2vw,2.15rem)/1.16 var(--gsn-serif);letter-spacing:-.035em;text-wrap:balance}
+.gsv-page #main .gsv-paper dl{margin-top:22px}
+.gsv-paper dl div{border-top:1px solid var(--line);display:grid;grid-template-columns:31% minmax(0,1fr);gap:12px;padding:13px 0;align-items:baseline;font-size:.94rem;line-height:1.45}
+.gsv-paper dl div:last-child{padding-bottom:0}
+.gsv-paper dt{font-weight:735;font-size:.86rem}
+.gsv-sample figcaption{font:520 clamp(.93rem,1.09vw,1.04rem)/1.55 var(--gsn-sans);color:#fffaf0;margin:22px 4px 0}
+.gsv-section-grid{border-top:1px solid var(--line);grid-template-columns:.86fr 1.08fr;align-items:start}
+.gsv-intro{max-width:48ch}
+.gsv-intro a{margin-top:16px}
+.gsv-page #main .gsv-brief p+p{margin-top:14px}
+.gsv-side{margin-top:26px;padding-left:22px;border-left:4px solid var(--gold);color:var(--ink2);font-size:.96rem}
+.gsv-prep{background:var(--ink);color:#fffaf0}
+.gsv-page #main .gsv-prep .gsv-note{color:#d8e5ef;margin-top:14px}
+.gsv-list fieldset{border:0;margin:0 0 10px;padding:0}
+.gsv-list legend{font-weight:720;font-size:1.1rem;line-height:1.4;padding:0 0 15px}
+.gsv-list label{display:flex;gap:15px;min-height:54px;cursor:pointer;align-items:flex-start;padding:16px 0;line-height:1.45;border-top:1px solid #fff5}
+.gsv-list label:last-child{border-bottom:1px solid #fff5}
+.gsv-list input{accent-color:var(--gold);margin:2px 0 0;flex:0 0 22px;width:22px;height:22px;cursor:pointer}
+.gsv-page #main .gsv-counter{min-height:1.6em;font-size:.91rem;color:#ffda76;font-weight:700;margin-bottom:26px}
+.gsv-page #main #gsv-reset{color:#fffaf0}
+.gsv-heading{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.gsv-page #main .gsv-heading h2{margin-bottom:0}
+.gsv-related{padding-block:clamp(40px,5.6vw,96px)}
+.gsv-pair{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin:32px auto}
+.gsv-pair a{display:flex;flex-direction:column;gap:10px;padding:23px 0;border-top:2px solid var(--ink);text-decoration:none}
+.gsv-pair a span{display:flex;justify-content:space-between;gap:16px;line-height:1.25;font-size:clamp(1.15rem,1.5vw,1.45rem);font-weight:765;letter-spacing:-.03em}
+.gsv-pair a small{font-size:.99rem;line-height:1.6}
+.gsv-pair a:hover span{text-decoration:underline;text-underline-offset:5px}
+@media (min-width:901px) and (max-width:1110px){.gsv-hero{gap:3.7vw}.gsv-paper dl div{display:block}.gsv-paper dt{margin-bottom:4px}}
+@media (max-width:900px){
+ .gsv-width{width:min(88%,680px)}
+ .gsv-hero,.gsv-section-grid{grid-template-columns:minmax(0,1fr);gap:2.4rem}
+ .gsv-page #main h1{font-size:clamp(2.45rem,7.15vw,4rem)}
+ .gsv-intro{max-width:unset}
+ .gsv-pair{gap:5vw}
+ .gsv-actions{margin-top:20px}
+}
+@media(max-width:620px){
+ .gsv-page{font-size:16px}
+ .gsv-width{width:89%}
+ .gsv-hero{padding-top:20px;gap:28px;padding-bottom:52px}
+ .gsv-page #main h1{margin:10px 0 16px;font-size:clamp(2.04rem,9.6vw,3.1rem);line-height:1.08}
+ .gsv-deck{font-size:1.06rem}
+ .gsv-page #main .gsv-section,.gsv-type,.gsv-label{font-size:.73rem;letter-spacing:.07em}
+ .gsv-cost{margin-top:20px;padding-top:17px}
+ .gsv-page #main .gsv-sample{padding:14px;border-radius:15px}
+ .gsv-page #main .gsv-paper{padding:18px}
+ .gsv-label svg{width:31px;height:31px}
+ .gsv-paper dl div{display:block;padding:11px 0}
+ .gsv-page #main .gsv-paper dt{margin-bottom:4px}
+ .gsv-sample figcaption{margin:17px 6px 6px}
+ .gsv-pair{grid-template-columns:minmax(0,1fr);gap:0;margin:18px 0}
+ .gsv-heading{gap:8px}
+ .gsv-section-grid{padding:42px 0;gap:25px}
+ .gsv-page #main :is(a.gsv-button,#gsv-save){padding:12px 19px}
+ .gsv-page #main .gsv-actions{gap:4px 17px}
+ .gsv-page #main .gsv-related .gsv-actions{display:grid}
+ .gsv-page #main .gsv-side{padding-left:14px}
+}
+@media(max-width:380px){.gsv-page #main .gsv-actions{display:grid}.gsv-label i{display:none}.gsv-label{gap:6px}}
+@media(prefers-reduced-motion:no-preference){.gsv-page #main :is(.gsv-button,#gsv-save){transition:background-color .16s ease,border-color .16s ease}}
+@media print{.gsv-page #gs-trail,.gsv-page #gs-directory,.gsv-page .gs-crumb,.gsv-page .gsv-related,.gsv-page #main .gsv-actions{display:none!important}.gsv-page .gsv-width{width:100%}.gsv-page,.gsv-page .gsv-prep,.gsv-page #main .gsv-sample,.gsv-page .gsv-sample figcaption,.gsv-page #main .gsv-prep .gsv-note,.gsv-page #main .gsv-counter{color:#112f4b;background:white;box-shadow:none}.gsv-page #main .gsv-hero,.gsv-page #main .gsv-section-grid{display:block;padding:12pt 0}.gsv-page #main :is(.gsv-list,.gsv-brief,.gsv-sample){break-inside:avoid;margin:14pt 0}}

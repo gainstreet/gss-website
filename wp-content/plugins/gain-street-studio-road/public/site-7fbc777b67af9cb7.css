@@ -1,0 +1,212 @@
+/* One responsive offer, shared by both entry pages. */
+:is(#main,#gss-roofing-funnel) :is(.gsm-hero-copy,.gsm-story,.gsm-plans){--gsm-ink:#112f4b;--gsm-gold:#ffb703;--gsm-paper:#fbf5e8;--gsm-type:RoadSans,Montserrat,Arial,sans-serif;--gsm-book:RoadBook,Lora,Georgia,serif;box-sizing:border-box;font:500 16px/1.55 var(--gsm-type);color:var(--gsm-ink);letter-spacing:-.012em;text-align:left}
+:is(#main,#gss-roofing-funnel) :is(.gsm-hero-copy,.gsm-story,.gsm-plans) *{box-sizing:border-box}
+:is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans,.gsm-hero-copy) :is(h1,h2,h3,p,ul,li,figure){margin:0;padding:0}
+:is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans) :is(button,a){font-family:var(--gsm-type);pointer-events:auto;cursor:pointer;min-height:44px;touch-action:manipulation;transition:color .15s ease,background .15s ease,box-shadow .15s ease,transform .15s ease}
+:is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans,.gsm-hero-copy) :is(button,a):focus-visible{outline:3px solid white!important;outline-offset:2px!important;box-shadow:0 0 0 7px #0762a4!important}
+:is(#main,#gss-roofing-funnel) .gsm-label{font:830 13px/1.2 var(--gsm-type);text-transform:uppercase;letter-spacing:.13em;display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.gsm-label:before{content:"";display:block;width:1.8em;height:5px;background:#ffb703}
+.gsm-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+:is(#main,#gss-roofing-funnel) .gsm-hero-copy{width:94%;max-width:675px;--gsm-size:clamp(23px,3.16vw,60px);pointer-events:auto}
+:is(#main,#gss-roofing-funnel) .gsm-hero-copy .gsm-label{margin-bottom:clamp(22px,2.1vw,40px)}
+:is(#main,#gss-roofing-funnel) .gsm-hero-copy .gsm-post{display:block;position:relative;transform:rotate(-3deg);transform-origin:4% 50%;margin:0 0 clamp(9px,1.2vw,22px);line-height:1}
+:is(#main,#gss-roofing-funnel) .gsm-word{display:block;width:100%}
+:is(#main,#gss-roofing-funnel) .gsm-word img.sites{display:block;width:100%;position:static;max-width:100%;height:auto;transform:none;margin:0;filter:none}
+:is(#main,#gss-roofing-funnel) .gsm-band{display:table;position:relative;top:-.035em;left:4%;font:860 var(--gsm-size)/1.13 var(--gsm-type);letter-spacing:-.051em;white-space:nowrap;transform:rotate(-1.5deg);padding:.16em .5em .2em;background:var(--gsm-gold);clip-path:polygon(0% 3%,99% 0%,98.6% 18%,100% 27%,99.1% 42%,100% 51%,98.7% 67%,99.8% 78%,98.6% 88%,99.5% 99%,0 100%,1.3% 80%,0 66%,.9% 49%,0 31%,1.2% 19%)}
+:is(#main,#gss-roofing-funnel) .gsm-hero-copy .gsm-explain{width:92%;font:510 clamp(18px,1.49vw,25px)/1.43 var(--gsm-book);letter-spacing:-.025em;text-wrap:pretty}
+:is(#main,#gss-roofing-funnel) .gsm-price{display:flex;align-items:center;flex-wrap:wrap;gap:5px 8px;font-size:clamp(14px,1.12vw,18px);font-weight:700;margin:20px 0 0}
+:is(#main,#gss-roofing-funnel) .gsm-price b{font:860 clamp(31px,2.69vw,51px)/1.15 var(--gsm-type);letter-spacing:-.055em}
+:is(#main,#gss-roofing-funnel) .gsm-price strong{background:var(--gsm-ink);color:white;padding:6px 10px;font-size:clamp(12px,.92vw,16px);border-radius:5px;letter-spacing:0;line-height:1.3}
+:is(#main,#gss-roofing-funnel) .gsm-sub{color:#46596b;font:600 clamp(12.5px,.92vw,15px)/1.47 var(--gsm-type);max-width:93%;margin-top:5px}
+:is(#main,#gss-roofing-funnel) .gsm-benefit{font:540 clamp(15px,1.08vw,19px)/1.52 var(--gsm-type);width:92%;margin:12px 0 18px;text-wrap:pretty}
+:is(#main,#gss-roofing-funnel) .gsm-benefit strong{font-weight:800}
+:is(#main,#gss-roofing-funnel) .gsm-primary{display:inline-flex;gap:14px;align-items:center;background:#ffb703;font:790 clamp(15px,1.18vw,20px)/1.25 var(--gsm-type);letter-spacing:-.026em;text-decoration:none;padding:14px 22px;min-height:52px;border-radius:40px;pointer-events:auto;color:#102f4b;transition:transform .18s,background .18s}
+:is(#main,#gss-roofing-funnel) .gsm-primary span{font-size:1.3em}
+:is(#main,#gss-roofing-funnel) .gsm-primary:hover{background:#ffd053;transform:translateY(-2px)}
+:is(#main,#gss-roofing-funnel) .gsm-outside{margin-top:11px}
+:is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans) .gsm-in{width:min(89%,1350px);margin-inline:auto}
+:is(#main,#gss-roofing-funnel) .gsm-story{position:relative;background:#102f4b;color:white;padding:clamp(44px,5vw,84px) 0 clamp(36px,4vw,64px)}
+:is(#main,#gss-roofing-funnel) :is(.gsm-pair,.gsm-compare){display:grid;grid-template-columns:1.16fr .84fr;gap:5%;align-items:end;margin-bottom:clamp(28px,3.1vw,55px)}
+:is(#main,#gss-roofing-funnel) :is(.gsm-pair,.gsm-compare) h2{font:820 clamp(35px,3.32vw,65px)/1.08 var(--gsm-type);letter-spacing:-.055em;color:inherit;text-wrap:balance}
+:is(#main,#gss-roofing-funnel) .gsm-pair em{display:block;font:italic 570 1.02em/1.15 var(--gsm-book);color:#ffc533;letter-spacing:-.052em}
+:is(#main,#gss-roofing-funnel) :is(.gsm-pair,.gsm-compare)>p{font:470 clamp(17px,1.4vw,23px)/1.5 var(--gsm-book);letter-spacing:-.015em;text-wrap:pretty;color:inherit}
+:is(#main,#gss-roofing-funnel) .gsm-stage{display:grid;grid-template-columns:minmax(210px,24%) 1fr;gap:6%;align-items:center}
+.gsm-handset,.gsm-pane{min-width:0;position:relative}
+#gss-roofing-funnel .gsm-picture{display:block;width:100%;padding:0;line-height:0;background:white;border-radius:13px;overflow:hidden;border:0;box-shadow:0 15px 38px #02152638;cursor:zoom-in}
+#gss-roofing-funnel .gsm-picture img,#gss-roofing-funnel .gsm-picture picture{display:block;width:100%;max-width:none;height:auto;object-fit:contain}
+#gss-roofing-funnel .gsm-picture:hover{box-shadow:0 0 0 3px #ffbf17,0 18px 46px #0512214a}
+#gss-roofing-funnel .gsm-phone{width:min(95%,263px);margin:auto;border-radius:28px;border:7px solid #071b2f;outline:1px solid #4e687d}
+#gss-roofing-funnel .gsm-phone-note{margin:19px auto 0;width:min(95%,263px)}
+#gss-roofing-funnel .gsm-phone-note b,#gss-roofing-funnel .gsm-controls h3{color:white;font:780 clamp(17px,1.29vw,23px)/1.3 var(--gsm-type);letter-spacing:-.04em}
+#gss-roofing-funnel .gsm-phone-note p{margin:7px 0 0;color:#e7eef2;font-size:14px;line-height:1.48}
+#gss-roofing-funnel .gsm-controls,#gss-roofing-funnel .gsm-screens figcaption,#gss-roofing-funnel .gsm-legend{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+#gss-roofing-funnel .gsm-controls{margin-bottom:17px}
+#gss-roofing-funnel .gsm-switch{display:flex;padding:3px;gap:4px;border-radius:32px;background:#08233a;border:1px solid #577084}
+#gss-roofing-funnel .gsm-switch button,#gss-roofing-funnel .gsm-top button{padding:10px 16px;color:white;line-height:1.16;font-weight:720;font-size:14px;background:transparent;border-radius:26px;border:0}
+#gss-roofing-funnel .gsm-switch button[aria-pressed=true]{background:#ffbd1d;color:#112f4b}
+#gss-roofing-funnel .gsm-switch button[aria-pressed=false]:hover{background:#284968}
+#gss-roofing-funnel .gsm-screens figure{display:block;color:white;background:transparent;border:0}
+#gss-roofing-funnel .gsm-screens figcaption{padding:17px 0 0;align-items:start;font:500 clamp(15px,1.12vw,19px)/1.55 var(--gsm-type);color:#f7f8f9;letter-spacing:-.01em;margin:0}
+#gss-roofing-funnel .gsm-screens figcaption>span{flex:1;max-width:66ch}
+#gss-roofing-funnel .gsm-enlarge,#gss-roofing-funnel #gsm-next{font-size:15px;padding:0 4px;border:none;background:none;color:#ffce4d;font-weight:750;line-height:1.25}
+#gss-roofing-funnel .gsm-enlarge{display:inline-flex;align-items:center;gap:5px;color:#fff;font-size:14px}
+#gss-roofing-funnel :is(.gsm-enlarge,#gsm-next):hover{text-decoration:underline;text-underline-offset:4px}
+#gss-roofing-funnel .gsm-legend{border-top:1px solid #425d77;margin-top:30px;padding-top:21px;color:#d3dee8;font:500 13px/1.5 var(--gsm-type)}
+#gss-roofing-funnel #gsm-zoom{color:white;background:#112f4b;padding:12px 16px 7px;border-radius:17px;border:1px solid #8795a3;margin:auto;width:min(96vw,1430px);max-width:96vw;max-height:94dvh;box-shadow:0 17px 60px #0b17282e}
+#gss-roofing-funnel #gsm-zoom::backdrop{background:#061726cf}
+#gss-roofing-funnel .gsm-top{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+#gss-roofing-funnel .gsm-top h3{flex:1;font:750 17px/1.25 var(--gsm-type);color:white}
+#gss-roofing-funnel .gsm-top button{border:1px solid #b3c0cf}
+#gss-roofing-funnel .gsm-top #gsm-close{color:#112f4b;background:#ffc02b;border-color:#ffc02b}
+#gss-roofing-funnel #gsm-zoom-viewport{overflow:auto;max-height:calc(92dvh - 135px);overscroll-behavior:contain;display:block;background:#0e273f}
+#gss-roofing-funnel #gsm-zoom-viewport img{display:block;margin:auto;width:auto;max-width:100%;height:auto;max-height:calc(92dvh - 135px)}
+#gss-roofing-funnel #gsm-zoom-viewport[data-expanded] img{max-width:none;max-height:none}
+#gss-roofing-funnel .gsm-bottom{font-size:13px;padding:5px;text-align:center}
+
+#gss-roofing-funnel .gsm-plans{padding:clamp(46px,5.25vw,84px) 0 clamp(42px,5vw,82px);background:#fbf5e8}
+#gss-roofing-funnel .gsm-deck{display:grid;gap:clamp(14px,1.35vw,25px);grid-template-columns:1.12fr 1fr 1fr;align-items:stretch}
+#gss-roofing-funnel .gsm-card{display:flex;flex-direction:column;border:1px solid #a6b1b6;border-radius:20px;background:#fffcf5;color:#112f4b;padding:clamp(20px,2vw,34px);position:relative;min-width:0}
+#gss-roofing-funnel .gsm-card.is-current{box-shadow:0 0 0 3px #efac0c;border-color:#efac0c}
+#gss-roofing-funnel .gsm-card.gsm-bundle{background:#112f4b;color:white}
+#gss-roofing-funnel .gsm-card .gsm-ribbon{font:800 clamp(12px,.95vw,15px)/1.32 var(--gsm-type);letter-spacing:.042em;text-transform:uppercase;color:#42596e;min-height:2.5em}
+#gss-roofing-funnel .gsm-bundle .gsm-ribbon{color:#ffca42}
+#gss-roofing-funnel .gsm-card h3{font:810 clamp(24px,2.1vw,36px)/1.13 var(--gsm-type);color:inherit;letter-spacing:-.043em;min-height:2.28em;text-wrap:balance}
+#gss-roofing-funnel .gsm-amount{font-size:15px;font-weight:680;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;line-height:1.2;margin:14px 0}
+#gss-roofing-funnel .gsm-amount strong{font:830 clamp(34px,2.9vw,50px)/1.14 var(--gsm-type);letter-spacing:-.046em;color:inherit}
+#gss-roofing-funnel .gsm-suit{font:510 clamp(17px,1.29vw,21px)/1.43 var(--gsm-book);text-wrap:pretty}
+#gss-roofing-funnel .gsm-card ul{list-style:none;border-top:1px solid #d7d9d3;margin:17px 0;padding:17px 0 0;flex:1}
+#gss-roofing-funnel .gsm-bundle ul{border-top-color:#4c677e}
+#gss-roofing-funnel .gsm-card li{line-height:1.52;font-size:clamp(15px,1.09vw,17px);letter-spacing:-.012em;padding-left:1.5em;margin-bottom:12px;position:relative;text-wrap:pretty}
+#gss-roofing-funnel .gsm-card li:before{content:"";width:.61em;height:.33em;border-left:2px solid #13685a;border-bottom:2px solid #13685a;position:absolute;left:0;top:.43em;transform:rotate(-45deg)}
+#gss-roofing-funnel .gsm-bundle li:before{border-color:#ffbd21}
+#gss-roofing-funnel .gsm-card .gsm-math{color:#ffdb7c;font-weight:660;font-size:14px;margin-bottom:16px}
+#gss-roofing-funnel .gsm-card :is(button,.gs-plan-call){display:flex;align-items:center;justify-content:center;gap:12px;width:100%;background:#112f4b;color:white;border-radius:32px;border:0;padding:14px 13px;font:760 clamp(15px,1.1vw,18px)/1.3 var(--gsm-type)}
+#gss-roofing-funnel .gsm-card :is(button,.gs-plan-call) span+span{font-size:1.24em}
+#gss-roofing-funnel .gsm-bundle :is(button,.gs-plan-call){color:#112f4b;background:#ffbb15}
+#gss-roofing-funnel .gsm-card :is(button,.gs-plan-call):hover{transform:translateY(-2px);box-shadow:0 5px 10px #00152b20}
+#gss-roofing-funnel .gsm-fees{border-block:1px solid #c7c7b9;margin:38px 0 20px;padding:30px 0;display:grid;grid-template-columns:1fr 1fr;gap:6%}
+#gss-roofing-funnel .gsm-fees h3{font:780 21px/1.3 var(--gsm-type);margin-bottom:10px}
+#gss-roofing-funnel .gsm-fees p{font-size:15px;margin-top:7px;line-height:1.57}
+#gss-roofing-funnel .gsm-plans .gsm-caveat{color:#435970;font-size:14px}
+#gss-roofing-funnel .gsm-review #gs-review-title{margin-bottom:14px}
+#gss-roofing-funnel .gsm-review .gs-estimate{position:static;align-self:start}
+#gss-roofing-funnel .gsm-review :is(#gs-domain-choice,#gs-contract,#gs-meter){margin-top:16px}
+#gss-roofing-funnel .gsm-review :is(.gs-domain,.gs-plain){font-size:15px;line-height:1.55}
+#gss-roofing-funnel .gsm-review .gs-action{font-size:16px;white-space:normal;min-height:50px}
+#gss-roofing-funnel .gsm-cta-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+:is(#main,#gss-roofing-funnel) :is(#quote-story,#crm-tour,#website-detail,#gs-options,#get-started,[data-gs-plan],#gs-review-title,#gs-process){scroll-margin-top:calc(var(--nav,90px) + 25px)!important}
+:is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans) [hidden]{display:none!important}
+@media(max-width:1100px){
+ #gss-roofing-funnel .gsm-plans .gsm-in,#gss-roofing-funnel .gsm-story .gsm-in{width:92%}
+ #gss-roofing-funnel .gsm-stage{gap:4%}
+ #gss-roofing-funnel .gsm-card{padding:19px}
+ #gss-roofing-funnel .gsm-card .gsm-ribbon{min-height:3em}
+ #gss-roofing-funnel .gsm-card li{font-size:14.5px}
+ #gss-roofing-funnel .gsm-controls{gap:12px}
+ #gss-roofing-funnel .gsm-controls h3{font-size:16px}
+ #gss-roofing-funnel .gsm-switch button{font-size:13px;padding:8px 11px}
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy{width:100%}
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy :is(.gsm-benefit,.gsm-sub,.gsm-explain){width:96%}
+}
+@media(max-width:930px){
+ #gss-roofing-funnel .gsm-deck{grid-template-columns:1fr 1fr;gap:18px}
+ #gss-roofing-funnel .gsm-bundle{grid-column:1/-1}
+ #gss-roofing-funnel .gsm-card{padding:26px}
+ #gss-roofing-funnel .gsm-bundle ul{display:grid;grid-template-columns:1fr 1fr;gap:4px 27px}
+ #gss-roofing-funnel .gsm-card h3,#gss-roofing-funnel .gsm-card .gsm-ribbon{min-height:0;margin-bottom:10px}
+ #gss-roofing-funnel .gsm-card li{font-size:15px}
+ #gss-roofing-funnel .gsm-card :is(button,.gs-plan-call){max-width:340px}
+ #gss-roofing-funnel .gsm-controls{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:760px){
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy{--gsm-size:clamp(23px,7.18vw,44px);margin:auto}
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy .gsm-post{width:92%;margin-bottom:16px}
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy .gsm-label{font-size:12px;margin-bottom:22px}
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy :is(.gsm-explain,.gsm-sub,.gsm-benefit){width:100%;max-width:100%}
+ :is(#main,#gss-roofing-funnel) .gsm-hero-copy .gsm-explain{font-size:clamp(17px,3.8vw,20px);line-height:1.35}
+ :is(#main,#gss-roofing-funnel) .gsm-price{margin:12px 0 0;gap:4px 6px}
+ :is(#main,#gss-roofing-funnel) .gsm-benefit{margin:10px 0 14px;line-height:1.42;font-size:15px}
+ :is(#main,#gss-roofing-funnel) .gsm-primary{padding:11px 18px;min-height:48px}
+ :is(#main,#gss-roofing-funnel) .gsm-outside{margin-top:8px}
+ :is(#main,#gss-roofing-funnel) :is(.gsm-pair,.gsm-compare){display:block}
+ :is(#main,#gss-roofing-funnel) :is(.gsm-pair,.gsm-compare)>p{margin-top:15px}
+}
+@media(max-width:700px){
+ #gss-roofing-funnel .gsm-plans .gsm-in,#gss-roofing-funnel .gsm-story .gsm-in{width:89.5%;max-width:500px}
+ #gss-roofing-funnel :is(.gsm-stage,.gsm-deck,.gsm-fees){grid-template-columns:100%;gap:24px}
+ #gss-roofing-funnel .gsm-handset{display:grid;grid-template-columns:42% 1fr;gap:6%;align-items:center}
+ #gss-roofing-funnel .gsm-phone{width:100%;border-radius:18px;border-width:4px}
+ #gss-roofing-funnel .gsm-phone-note{width:100%;margin:0}
+ #gss-roofing-funnel .gsm-phone-note p{font-size:14px;line-height:1.45}
+ #gss-roofing-funnel .gsm-controls{margin:8px 0 14px}
+ #gss-roofing-funnel .gsm-controls h3{font-size:19px}
+ #gss-roofing-funnel .gsm-switch{max-width:100%;width:100%}
+ #gss-roofing-funnel .gsm-switch button{flex:1;white-space:nowrap;font-size:clamp(12px,3.45vw,15px);padding-inline:7px}
+ #gss-roofing-funnel .gsm-switch button+button{flex:1.4}
+ #gss-roofing-funnel .gsm-screens figcaption{gap:8px}
+ #gss-roofing-funnel .gsm-screens figcaption>span{flex:1 1 100%}
+ #gss-roofing-funnel .gsm-pane{display:grid;grid-template-columns:1fr;position:relative}
+ #gss-roofing-funnel .gsm-pane #gsm-next{position:absolute;right:0;bottom:0}
+ #gss-roofing-funnel .gsm-legend{margin-top:23px;gap:7px}
+ #gss-roofing-funnel #gsm-zoom{padding:9px}
+ #gss-roofing-funnel .gsm-top h3{font-size:14px}
+ #gss-roofing-funnel .gsm-top button{font-size:13px;padding:7px 10px;white-space:nowrap}
+ #gss-roofing-funnel .gsm-card{padding:24px}
+ #gss-roofing-funnel .gsm-card h3{font-size:clamp(24px,6.5vw,30px)}
+ #gss-roofing-funnel .gsm-bundle ul{display:block}
+ #gss-roofing-funnel .gsm-card :is(button,.gs-plan-call){max-width:100%}
+ #gss-roofing-funnel .gsm-fees{margin-top:29px;padding:23px 0}
+ #gss-roofing-funnel .gsm-review .gs-estimate{padding:19px}
+ #gss-roofing-funnel .gsm-review .gs-line{font-size:15px;line-height:1.3;gap:10px}
+ #gss-roofing-funnel .gsm-review .gs-line strong{white-space:nowrap}
+}
+@media(max-width:385px){
+ :is(#main,#gss-roofing-funnel) .gsm-price b{font-size:27px}
+ :is(#main,#gss-roofing-funnel) .gsm-price strong{font-size:11.5px;padding:6px}
+ #gss-roofing-funnel .gsm-card{padding:20px}
+ #gss-roofing-funnel .gsm-card :is(button,.gs-plan-call){font-size:14px}
+ #gss-roofing-funnel .gsm-review #gs-pay{font-size:14px;line-height:1.28}
+ #gss-roofing-funnel .gsm-enlarge,#gss-roofing-funnel #gsm-next{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+ :is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans,.gsm-hero-copy) :is(button,a){animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ :is(#main,#gss-roofing-funnel) :is(.gsm-story,.gsm-plans,.gsm-hero-copy) :is(button,a):hover{transform:none!important}
+}
+
+#gss-roofing-funnel .gsm-timing{margin-top:30px;font:510 clamp(17px,1.3vw,21px)/1.55 var(--gsm-book);color:#112f4b;max-width:78ch}
+#gss-roofing-funnel .gsm-timing strong{font-weight:740}
+
+/* Printed portfolio treatments stay in the portfolio. */
+#gss-roofing-funnel #quote-story .gsm-screens figure{rotate:none;translate:none;box-shadow:none;transition:none}
+#gss-roofing-funnel #quote-story .gsm-screens figure::before{display:none;content:none}
+#gss-roofing-funnel #quote-story .gsm-screens img{aspect-ratio:2040/1088;object-fit:contain;box-shadow:none;max-width:100%;height:auto;background:white}
+#gss-roofing-funnel #quote-story .gsm-switch button,#gss-roofing-funnel #quote-story .gsm-top button{text-align:center}
+#gss-roofing-funnel #quote-story .gsm-label,#gss-roofing-funnel .gsm-plans .gsm-label{margin-bottom:13px}
+#gss-roofing-funnel #get-started .gsm-amount{margin:13px 0 11px}
+#gss-roofing-funnel #get-started .gsm-fees p{margin-top:8px}
+#gss-roofing-funnel #get-started .gsm-fees h3{margin-bottom:9px}
+#gss-roofing-funnel #get-started .gsm-pick{background:#ece3d2;display:flex;gap:4px;padding:5px;border-radius:15px;margin-bottom:20px}
+#gss-roofing-funnel #get-started .gsm-pick[hidden]{display:none!important}
+#gss-roofing-funnel #get-started .gsm-pick button{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;min-height:65px;gap:4px;background:transparent;border:1px solid transparent;border-radius:11px;font:690 clamp(13px,3.5vw,16px)/1.18 var(--gsm-type);color:#112f4b;text-align:center;padding:8px 5px}
+#gss-roofing-funnel #get-started .gsm-pick button strong{font:830 19px/1 var(--gsm-type);letter-spacing:-.02em}
+#gss-roofing-funnel #get-started .gsm-pick button[aria-pressed=true]{background:#112f4b;color:white}
+#gss-roofing-funnel #get-started .gsm-pick button[aria-pressed=true] strong{color:#ffd05e}
+#gss-roofing-funnel #get-started .gsm-card[hidden]{display:none!important}
+#gss-roofing-funnel #gsm-zoom-viewport img{aspect-ratio:auto}
+#gss-roofing-funnel .gsm-screens .gsm-enlarge{margin-top:-7px}
+#main #services #gss-roofing-funnel :is(#quote-story,#crm-tour,#website-detail,#gs-options,#get-started,[data-gs-plan],#gs-review-title,#gs-process),#gss-roofing-funnel :is(#quote-story,#crm-tour,#website-detail,#gs-options,#get-started,[data-gs-plan],#gs-review-title,#gs-process){scroll-margin-top:18px!important}
+@media(max-width:700px){
+ #gss-roofing-funnel #quote-story .gsm-screens img{aspect-ratio:772/920}
+ #gss-roofing-funnel #get-started .gsm-compare{margin-bottom:18px}
+ #gss-roofing-funnel #get-started .gsm-amount{margin:8px 0}
+ #gss-roofing-funnel #get-started .gsm-card .gsm-ribbon{margin-bottom:10px}
+ #gss-roofing-funnel #get-started .gsm-suit{font-size:16px}
+ #gss-roofing-funnel #get-started .gsm-card li{font-size:14.5px;line-height:1.45;margin-bottom:10px}
+ #gss-roofing-funnel #get-started .gsm-card ul{margin:14px 0 4px;padding-top:14px}
+ #gss-roofing-funnel #get-started .gsm-card .gsm-math{margin:2px 0 14px}
+ #gss-roofing-funnel .gsm-screens .gsm-enlarge{margin:0}
+}
+
+/* Allow the pricing label to clear the sticky header after a deep link. */
+#main #services #gss-roofing-funnel #get-started #gs-options,#gss-roofing-funnel #get-started #gs-options{scroll-margin-top:42px!important}
+#gss-roofing-funnel #get-started .gsm-pick button{transition:none!important}

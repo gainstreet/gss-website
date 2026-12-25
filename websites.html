@@ -1,646 +1,303 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roofing Websites for $97/month | Gain Street Strategy</title>
-<meta name="description" content="We build your roofing website and handle everything for $97/month. See our work for Texas Roof Repair and book a free 30-minute call.">
-<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<meta property="og:title" content="Roofing Websites for $97/month | Gain Street Strategy">
-<meta property="og:description" content="We build your roofing website and handle everything for $97/month. Book a free 30-minute call.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://gainstreetstrategy.com/images/texas-roof-repair-desktop.jpg">
-<meta property="og:image:alt" content="The Texas Roof Repair website by Gain Street Strategy">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="home-montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="home-lora.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-<style>
-/* =====================================================
-   GAIN STREET STRATEGY — BRAND TOKENS
-   Matches the "what we do" Canva reference file.
-   Swap these in GHL theme settings or color picker.
-   ===================================================== */
-:root{
-  --navy:    #1A3A5C;   /* primary dark */
-  --amber:   #FFB703;   /* accent (highlights, NOT buttons) */
-  --red:     #AA0033;   /* deep red — BUTTONS ONLY */
-  --red-dark:#8a0029;   /* button hover */
-  --cream:   #FAEEDA;   /* warm off-white accent bg */
-  --text:    #333333;
-  --muted:   #6B7280;
-  --line:    #E5E7EB;
-  --bg:      #FFFFFF;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Lora',Georgia,serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.55;
-  font-size:17px;
-  -webkit-font-smoothing:antialiased;
-}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-
-/* ================ TYPOGRAPHY ================ */
-h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-0.01em;line-height:1.1;color:var(--navy)}
-h1{font-size:clamp(40px,5.5vw,64px);font-weight:900;line-height:1.05}
-h2{font-size:clamp(30px,3.6vw,44px)}
-h3{font-size:clamp(22px,2.2vw,28px);font-weight:700}
-h4{font-size:18px;font-weight:700}
-p{font-size:17px;font-family:'Lora',Georgia,serif}
-.lede{font-size:20px;color:var(--text);line-height:1.5;font-family:'Lora',Georgia,serif}
-
-/* ================ LAYOUT UTILITIES ================ */
-.container{max-width:1200px;margin:0 auto;padding:0 24px}
-.section{padding:96px 0}
-.section-sm{padding:64px 0}
-.section-tight{padding:48px 0}
-.center{text-align:center}
-.eyebrow{
-  display:inline-block;
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--navy);background:var(--amber);
-  padding:6px 14px;border-radius:4px;margin-bottom:20px;
-}
-.eyebrow.on-dark{color:var(--navy);background:var(--amber)}
-.eyebrow.subtle{background:transparent;color:var(--muted);padding:0;margin-bottom:12px}
-.amber-mark{color:var(--amber)}
-.amber-underline{
-  background:linear-gradient(transparent 65%,var(--amber) 65%);
-  padding:0 4px;
-}
-
-/* ================ BUTTONS (deep red only) ================ */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  background:var(--red);color:#fff;
-  padding:16px 28px;border-radius:6px;border:none;
-  font-family:'Inter',sans-serif;font-weight:700;font-size:16px;
-  cursor:pointer;transition:.15s;letter-spacing:0.01em;
-}
-.btn:hover{background:var(--red-dark);transform:translateY(-1px)}
-.btn-lg{padding:20px 36px;font-size:17px}
-.btn-block{width:100%}
-.btn-arrow::after{content:"→";font-weight:700}
-.chk{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:18px;height:18px;border-radius:50%;border:1.5px solid #fff;
-  font-size:11px;font-weight:900;flex-shrink:0;
-}
-.link-secondary{
-  display:inline-flex;align-items:center;gap:6px;
-  color:#fff;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-}
-.link-amber{
-  color:var(--navy);font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-  display:flex;align-items:center;gap:6px;
-  width:fit-content;
-}
-
-/* ================ NAV ================ */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:var(--bg);border-bottom:1px solid var(--line);
-}
-.nav-inner{
-  max-width:1200px;margin:0 auto;padding:18px 24px;
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-}
-.logo{
-  display:flex;align-items:center;gap:10px;
-  font-family:'Montserrat',sans-serif;font-weight:800;font-size:22px;
-  color:var(--navy);letter-spacing:-0.01em;line-height:1;
-}
-.logo img{height:36px;width:auto;display:block}
-.logo .gain{color:var(--amber)}
-.logo .street{color:var(--navy)}
-.logo .dot{color:var(--amber)}
-.nav-links{display:flex;align-items:center;gap:32px;list-style:none;margin-left:auto;margin-right:32px}
-.nav-links a{font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text);transition:.15s}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom:2px solid var(--amber);padding-bottom:4px}
-.nav-cta{padding:12px 22px;font-size:14px;white-space:nowrap;flex-shrink:0}
-
-/* ---- Services dropdown ---- */
-.nav-dropdown{position:relative}
-.nav-dropdown-trigger{display:inline-flex;align-items:center;gap:5px;cursor:default}
-.nav-dropdown-trigger svg{width:11px;height:11px;transition:.15s;flex-shrink:0}
-.nav-dropdown:hover .nav-dropdown-trigger svg{transform:rotate(180deg)}
-.nav-dropdown-menu{
-  position:absolute;top:100%;left:50%;transform:translateX(-50%);
-  background:#fff;border:1px solid var(--line);border-radius:8px;
-  box-shadow:0 16px 36px rgba(20,30,45,0.14);
-  min-width:200px;padding:8px;list-style:none;
-  opacity:0;visibility:hidden;pointer-events:none;
-  transition:opacity .15s;
-  z-index:60;
-}
-.nav-dropdown:hover .nav-dropdown-menu,
-.nav-dropdown:focus-within .nav-dropdown-menu{opacity:1;visibility:visible;pointer-events:auto}
-.nav-dropdown-menu li{padding:0}
-.nav-dropdown-menu a{
-  display:block;padding:10px 14px;border-radius:6px;font-size:14px;font-weight:600;color:var(--text);
-  border:none;box-shadow:none;outline:none;
-}
-.nav-dropdown-menu a:hover{background:var(--cream);color:var(--navy)}
-.nav-dropdown-menu a:focus-visible{outline:2px solid var(--navy);outline-offset:-2px}
-.nav-dropdown-menu a.active{color:var(--navy);background:var(--cream)}
-
-/* ---- Mobile menu ---- */
-.nav-toggle{
-  display:none;flex-direction:column;justify-content:center;gap:5px;
-  width:36px;height:36px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0;
-}
-.nav-toggle span{display:block;width:100%;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
-.nav-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav-toggle.active span:nth-child(2){opacity:0}
-.nav-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{
-  display:none;position:absolute;top:100%;left:0;right:0;
-  background:#fff;border-top:1px solid var(--line);
-  padding:8px 24px 24px;max-height:80vh;overflow-y:auto;
-  box-shadow:0 16px 32px rgba(20,30,45,0.1);
-}
-.mobile-menu.active{display:block}
-.mobile-menu-links{list-style:none;display:flex;flex-direction:column}
-.mobile-menu-links>li{border-bottom:1px solid var(--line)}
-.mobile-menu-links>li:last-child{border-bottom:none}
-.mobile-menu-links>li>a,
-.mobile-dropdown-trigger{
-  display:flex;align-items:center;justify-content:space-between;width:100%;
-  padding:16px 4px;font-family:'Inter',sans-serif;font-weight:600;font-size:17px;color:var(--navy);
-  background:none;border:none;text-align:left;cursor:pointer;
-}
-.mobile-dropdown-trigger svg{width:14px;height:14px;transition:.2s;flex-shrink:0;color:var(--muted)}
-.mobile-dropdown.open .mobile-dropdown-trigger svg{transform:rotate(180deg)}
-.mobile-dropdown-menu{list-style:none;max-height:0;overflow:hidden;transition:max-height .25s ease}
-.mobile-dropdown.open .mobile-dropdown-menu{max-height:320px}
-.mobile-dropdown-menu li{padding-left:12px}
-.mobile-dropdown-menu a{display:block;padding:12px 8px;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text)}
-.mobile-dropdown-menu a.active{color:var(--navy)}
-.mobile-menu-cta{margin-top:20px;width:100%}
-
-/* Roofing website offer */
-@font-face{font-family:Montserrat;src:url('home-montserrat.woff2') format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:Lora;src:url('home-lora.woff2') format('woff2');font-weight:400 700;font-display:swap}
-main{--body-ink:#384d63;--deep:#102c48;--body-font:'Lora',Georgia,serif;--label-font:'Montserrat',Arial,sans-serif;color:var(--body-ink)}
-main :where(section,details,figure)[id]{scroll-margin-top:calc(100px - var(--gs-top,0px))}
-main :focus-visible{outline:3px solid var(--navy);outline-offset:5px}
-main :where(.website-hero,.website-prep) :focus-visible{outline-color:var(--amber)}
-main h1,main h2,main h3{font-family:var(--label-font);letter-spacing:-.035em;text-wrap:balance}
-main h2{font-size:clamp(1.85rem,3.15vw,2.7rem);line-height:1.1}
-main h3{font-size:clamp(1.15rem,1.5vw,1.38rem);line-height:1.22}
-main p{font-family:var(--body-font);line-height:1.6;text-wrap:pretty}
-main .section{padding:clamp(54px,6.5vw,90px) 0}
-main .btn{font:750 1rem/1.4 var(--label-font);padding:17px 24px;text-align:center}
-main .link-amber,main .link-secondary{font:700 .9rem/1.45 var(--label-font);max-width:100%;padding:4px 0}
-main .link-amber:hover,main .link-secondary:hover{border-color:currentColor}
-.website-label{display:flex;align-items:center;gap:12px;font:800 .75rem/1.5 var(--label-font);letter-spacing:.13em;text-transform:uppercase;color:var(--navy);margin-bottom:17px}
-.website-label::before{content:'';display:block;width:32px;height:3px;background:var(--amber);flex:none}
-.website-hero,.website-prep{background:var(--deep);color:white}
-.website-hero{background:radial-gradient(ellipse at 83% 40%,#27547c 0%,#193c60 35%,#102c48 76%);border-bottom:5px solid var(--amber);padding:clamp(52px,5.8vw,86px) 0}
-.website-hero .website-label,.website-prep .website-label{color:var(--amber)}
-.website-hero h1,.website-prep h2{color:#fff}
-.website-hero h1{font-size:clamp(2.1rem,4vw,3rem);line-height:1.06;letter-spacing:-.04em;font-weight:850}
-.website-price{display:block;color:var(--amber);font-size:1.12em;font-weight:900;line-height:1.12;margin-top:.08em;white-space:nowrap}
-.website-hero .lede,.website-prep .lede{font-size:clamp(1.08rem,1.5vw,1.24rem);line-height:1.55;color:#f2f7fd;max-width:48ch;margin-top:22px}
-.website-hero-grid,.website-prep-grid,.website-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);align-items:center;gap:clamp(35px,4vw,62px)}
-.website-actions{display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap;margin-top:28px}
-.website-actions .link-secondary{font-size:.87rem}
-.website-hero figure{max-width:650px;width:100%;justify-self:center}
-.website-hero figcaption{margin-top:26px;text-align:center}
-.website-hero figcaption a{color:#fff;font:600 .85rem/1.5 var(--label-font);text-decoration:underline;text-underline-offset:5px;text-decoration-color:#bfcee1}
-.website-hero figcaption a:hover{text-decoration-color:var(--amber)}
-
-/* The device frames follow the original screenshot dimensions. */
-.website-devices{position:relative;padding:0 13% 7% 4.5%;filter:drop-shadow(0 19px 16px #06172d55)}
-.website-laptop{position:relative;border:1px solid #92a7bb;background:#121820;border-radius:3.2% / 5%;padding:1.5% 1.2% 1.7%;box-shadow:0 0 0 2px #040914}
-.website-laptop img{display:block;width:100%;height:auto;border-radius:2px}
-.website-laptop::before{content:'';position:absolute;bottom:-4.5%;left:-5%;width:110%;height:5%;border-radius:1.5% 1.5% 4% 4% / 14% 14% 90% 90%;background:linear-gradient(#e9edf1,#bfcbd5 38%,#909dab 55%,#495e75)}
-.website-laptop::after{content:'';position:absolute;bottom:-1.6%;left:42%;width:16%;height:2%;border-radius:0 0 8px 8px;background:linear-gradient(#677b8f,#b9c4ce)}
-.website-phone{position:absolute;right:0;bottom:0;width:23%;padding:.88%;border:1px solid #d9e5ec;border-radius:15% / 8%;background:#0e141b;box-shadow:0 0 0 2px #101923,0 10px 18px #111e3159}
-.website-phone img{width:100%;height:auto;border-radius:12% / 6%;display:block}
-.website-story{align-items:start;gap:clamp(42px,7vw,108px)}
-.website-story h2{max-width:18ch;text-wrap:pretty}
-.website-story .lede,.website-head p{font-size:1.12rem;color:var(--body-ink);margin-top:16px}
-.website-story .link-amber{margin-top:18px}
-.website-steps{list-style:none;counter-reset:milestone}
-.website-steps li{position:relative;padding:19px 0 21px 54px;border-top:1px solid #ced8e2;counter-increment:milestone}
-.website-steps li:first-child{padding-top:0;border-top:none}
-.website-steps li:last-child{padding-bottom:0}
-.website-steps li::before{content:counter(milestone,decimal-leading-zero);position:absolute;left:0;color:var(--navy);font:800 1rem/1.5 var(--label-font);border-bottom:3px solid var(--amber)}
-.website-steps p{margin-top:6px;font-size:1rem}
-.website-gallery{background:#f9f3e8}
-.website-head{max-width:790px}
-.website-styles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,26px);margin:32px 0 20px}
-.website-style{display:block;font:750 1rem/1.4 var(--label-font);color:var(--navy)}
-.website-style img{width:100%;height:auto;border:1px solid #16375920;border-radius:5px;box-shadow:0 6px 12px #1637590d;transition:transform .18s}
-.website-style span{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:12px 0}
-.website-style span::after{content:'↗';font-size:1.25rem}
-.website-style:hover span{text-decoration:underline;text-underline-offset:4px}
-.website-style:hover img{transform:translateY(-3px)}
-main .website-note{font:500 .87rem/1.65 var(--label-font);color:#485d72}
-.website-viewer{position:fixed;inset:0;margin:auto;width:min(840px,94vw);max-width:94vw;max-height:90vh;max-height:90dvh;padding:0;border:none;border-radius:8px;overflow:auto;background:#fff}
-.website-viewer::backdrop{background:#051528d9}
-.website-viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;background:#fff;padding:10px 20px;border-bottom:1px solid var(--line)}
-.website-viewer-bar button{padding:10px 15px;font:700 .9rem/1.4 var(--label-font);color:white;background:var(--navy);border:0;border-radius:4px;cursor:pointer}
-.website-viewer img{display:block;width:100%;height:auto}
-html:has(.website-viewer[open]){overflow:hidden}
-.website-prep{background:var(--deep);padding:clamp(50px,5vw,76px) 0}
-.website-prep-grid{grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);gap:clamp(44px,6vw,82px)}
-main .website-prep .website-note{color:#fff;margin-top:15px}
-.website-checklist{border-left:1px solid #a9c8df69;padding-left:clamp(30px,4vw,62px)}
-.website-checklist h3{color:#fff;margin-bottom:15px}
-.website-checklist ul{list-style:none;display:grid;gap:14px}
-.website-checklist li{position:relative;padding-left:28px}
-.website-checklist li::before{position:absolute;left:0;content:'✓';color:var(--amber);font:800 1.1rem/1.5 var(--label-font)}
-.website-options .website-head{margin-bottom:28px}
-.website-option{border-top:1px solid #ccd8e4}
-.website-option:last-child{border-bottom:1px solid #ccd8e4}
-.website-option summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 4px;color:var(--navy);font:750 1.15rem/1.4 var(--label-font);cursor:pointer;list-style:none}
-.website-option summary::-webkit-details-marker{display:none}
-.website-option summary::after{content:'+';flex:none;font:500 1.5rem/1 var(--label-font)}
-.website-option[open] summary::after{content:'−'}
-.website-option summary:hover{background:#f7f9fb}
-.website-option-body{padding:4px 4px 30px}
-.website-option-body>p{max-width:850px}
-.website-option-body>h3{margin:22px 0 14px}
-.website-option-body .link-amber{margin-top:16px}
-.website-option-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:24px;margin:22px 0}
-.website-option-grid article{padding-left:17px;border-left:3px solid var(--amber)}
-.website-option-grid h3{font-size:1.1rem;margin:0 0 7px}
-.website-option-grid p,.website-inclusions{font-size:1rem}
-.website-option-grid img{display:block;margin-bottom:12px}
-.website-inclusions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 32px;padding-left:20px;margin:0 0 20px}
-.website-inclusions li::marker{color:var(--navy)}
-.website-example{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px}
-.website-example .website-devices{max-width:540px;margin:16px 0}
-.website-options .website-end{margin-top:32px;display:flex;align-items:center;gap:18px 32px;flex-wrap:wrap}
-.website-end p{font:700 1.1rem/1.5 var(--label-font);color:var(--navy)}
-
-@media(max-width:900px){
-  .nav-links{display:none}
-  .nav-toggle{display:flex}
-  .nav-cta{padding:11px 16px;font-size:13px}
-  .website-hero-grid,.website-prep-grid{grid-template-columns:1fr;gap:38px}
-  .website-hero-grid>div,.website-prep-grid>div{max-width:680px;width:100%;margin:auto}
-  .website-hero h1{font-size:clamp(2rem,6.5vw,3.25rem);max-width:21ch}
-  .website-hero .lede{max-width:58ch}
-  .website-hero figure{max-width:550px}
-  .website-checklist{padding:24px 0 0;border-left:none;border-top:1px solid #a9c8df69}
-}
-@media(max-width:740px){
-  .website-story,.website-example,.website-inclusions{grid-template-columns:1fr;gap:28px}
-  .website-inclusions{gap:10px}
-  .website-story h2{max-width:23ch}
-  .website-styles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
-  .website-gallery .website-note{font-size:.8rem}
-  .website-hero{padding:46px 0 38px}
-  .website-steps li{padding-left:46px}
-}
-@media(max-width:460px){
-  .nav-inner{gap:12px}
-  .nav-cta{display:none}
-  .nav-toggle{margin-left:auto}
-  main .container{padding-inline:20px}
-  main .btn{padding:16px 12px;font-size:.94rem;width:100%}
-  .website-hero h1{font-size:clamp(1.7rem,8vw,2.3rem)}
-  .website-hero .lede,.website-prep .lede,.website-head p,.website-story .lede{font-size:1.03rem}
-  .website-actions{justify-content:center;margin-top:23px}
-  .website-hero figcaption{margin-top:18px}
-  .website-hero figcaption a{font-size:.8rem}
-  .website-label{font-size:.68rem;gap:9px}
-  .website-label::before{width:22px}
-  .website-option summary{font-size:1.04rem}
-  .website-viewer-bar{padding:10px 14px}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  main .btn,main .website-style img{transition:none;transform:none}
-}
+<html data-gain-street-release="1.3.19" lang="en-US">
+<head>
+<meta charset="utf-8"/><meta content="index,follow,max-image-preview:large" name="robots"/>
+<title>Custom WordPress Websites for Contractors | Gain Street</title>
+<meta content="Compare four contractor website styles. Get up to ten custom WordPress pages for US$147 a month. See real work and plan your inquiry form." name="description"/>
+<link href="https://gainstreetstrategy.com/websites.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Gain Street Strategy" property="og:site_name"/>
+<meta content="https://gainstreetstrategy.com/websites.html" property="og:url"/>
+<meta content="Custom WordPress Websites for Contractors | Gain Street" property="og:title"/>
+<meta content="Compare four contractor website styles. Get up to ten custom WordPress pages for US$147 a month. See real work and plan your inquiry form." property="og:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" property="og:image"/>
+<meta content="1735" property="og:image:width"/>
+<meta content="907" property="og:image:height"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Custom WordPress Websites for Contractors | Gain Street" name="twitter:title"/>
+<meta content="Compare four contractor website styles. Get up to ten custom WordPress pages for US$147 a month. See real work and plan your inquiry form." name="twitter:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" name="twitter:image"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." name="twitter:image:alt"/>
+<script id="gs-page-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gainstreetstrategy.com/#organization","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/"},{"@type":"WebSite","@id":"https://gainstreetstrategy.com/#website","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/","publisher":{"@id":"https://gainstreetstrategy.com/#organization"}},{"@type":"Service","@id":"https://gainstreetstrategy.com/websites.html#service","name":"Custom WordPress Websites for Contractors","serviceType":"Custom WordPress Websites for Contractors","url":"https://gainstreetstrategy.com/websites.html","provider":{"@id":"https://gainstreetstrategy.com/#organization"}},{"@type":"BreadcrumbList","@id":"https://gainstreetstrategy.com/websites.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gainstreetstrategy.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://gainstreetstrategy.com/services/"},{"@type":"ListItem","position":3,"name":"Managed websites","item":"https://gainstreetstrategy.com/websites.html"}]},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/websites.html#webpage","url":"https://gainstreetstrategy.com/websites.html","name":"Custom WordPress Websites for Contractors | Gain Street","description":"Compare four contractor website styles. Get up to ten custom WordPress pages for US$147 a month. See real work and plan your inquiry form.","inLanguage":"en-US","isPartOf":{"@id":"https://gainstreetstrategy.com/#website"},"mainEntity":{"@id":"https://gainstreetstrategy.com/websites.html#service"},"breadcrumb":{"@id":"https://gainstreetstrategy.com/websites.html#breadcrumbs"}}]}</script>
+<link href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgNTE4Ij4KICA8Y2lyY2xlIGN4PSIyNjAiIGN5PSIyNTkiIHI9IjI2MCIgZmlsbD0iIzFBM0E1QyIvPgogIDxnIGZpbGw9IiNmZmYiPgogICAgPHBhdGggZD0iTTQ0My45LDQzMC44Yy05OS40LDEwNi40LTI2Ni40LDEwNi45LTM2Ni4zLDIuNUMyOC41LDM4MS44LDMuNCwzMTIuMSw4LjQsMjQxLjUsMTUuMSwxNDUuOCw3NS44LDYyLjQsMTY0LjUsMjZjMjMuMi05LjUsNDcuMy0xNS42LDcyLjgtMTcuNnM0My43LS45LDYyLjYsMi4yYzExNC4zLDE4LjYsMjAxLjUsMTEyLjYsMjEwLjgsMjI4LjEsNS43LDcwLjQtMTgsMTM5LjktNjYuNywxOTJaTTI0Mi41LDE0NC4ybDQ3LjksMTE1aDcuM2wtLjgtMTE0LjdoMjcuMnMuNCwxMTQuNy40LDExNC43aDE3LjZjMCwwLC40LTExNC45LjQtMTE0LjloMjcuMmMwLDAsNDYuNSw3Mi4zLDQ4LjYsNzQuOC0uMy0zLjEsMC03NC43LDAtNzQuN2gyNy40YzAsMCwuMywxMTQuNy4zLDExNC43aDQ4LjhjLjQtMTEuMy0uMy0yMS4zLTEuNy0zMS45LTE0LjktMTA5LjgtMTA1LjEtMTk0LjctMjE1LjYtMjAzLTEyLDAtMjQuMS0uOC0zNS45LDBDMTE4LjgsMzMuNSwyNC4yLDEzNi41LDI0LDI1OS4xbDUyLjUuMmMyLjMsMCw1LjIsMCw3LjMsMCwwLDAtNi43LTQuNi0xMS40LTkuNS0xMi40LTEzLjEtMTgtMjguOC0xNy45LTQ2LjcuMi0yOC40LDE5LTU0LjYsNDcuMy01OS44LDIxLjctNCw0My4zLDIuMSw1Ny45LDE5LjItNS43LDYuOS0xMS4zLDEyLjktMTcuNywxOS43LTYuMy05LjktMTUuNC0xNC45LTI1LjYtMTUuMy0xMC4zLS40LTE5LjcsNS4xLTI1LjYsMTQuMS05LjcsMTUtOS4zLDM0LjUsMS4xLDQ4LjgsOS42LDEzLjMsMjYuNCwxNi4zLDM5LjgsNy4yczEwLjItMTAuMyw5LjEtMTcuN2wtMjYuOS0uMy0uMi0yMC45aDU1LjFjMCw5LC41LDE3LjQtLjMsMjYuMS0xLjEsMTMuNi04LjUsMjUtMTguOSwzMi42cy00LjYsMi42LTQuNiwyLjZjMCwwLDE5LjQuNCwyNS42LjIsMS41LTMuNSwyLjMtNC42LDQuNS0xMC4ybDQyLjItMTA0LjgsMjQuOS0uMlpNMjQ0LDIxNi40bC0xMy43LTM1LjhjLTIsMS43LTEzLjUsMzYuMS0xMy41LDM2LjFsMjcuMi0uNFpNNDE0LjQsMjU5LjFsLTQ0LjMtNjkuNHY2OS40YzAsMCw0NC4zLDAsNDQuMywwWk0yNjAuMywyNTlsLTYuNy0xOC4xaC00Ni4zcy02LjcsMTguMy02LjcsMTguM2w1OS43LS4yWk0xMDUuMywzNjMuOWM5LjktMy45LDE0LjUtMTEuOCwxNi4yLTIxLjdzLTEuNy0xNS42LTcuOC0yMWMtMTQuMS0xMi4zLTM2LTEzLjgtMzIuNS0yNC40czIxLjEtNC42LDI5LjEuNWw4LjUtMTYuNmMtMTYuNS0xMi00My43LTEzLjQtNTUuMSw1LjZzLTMsMjguMiwxMCwzNS4xbDIwLjEsMTAuNmMzLjMsMS43LDUuMiw2LDQuMiw5LjEtMi4yLDYuOS0xMyw3LjktMTguMSw2cy0xMS4xLTUuMy0xNy4yLTkuMmMtMy44LDUuMi03LjIsMTAuOC0xMC41LDE3LjQsMTUsMTIuMiwzNC41LDE1LjgsNTMsOC41Wk0zMjkuMiwzMjlsLS4zLTE4LjctMjkuOS0uMi40LTE4LjFoMzAuNmMwLDAsMC0xOCwwLTE4bC01MiwuMnY5MS44Yy4xLDAsNTEuOS0uMSw1MS45LS4xdi0xOC42Yy0uMSwwLTMwLjgtLjMtMzAuOC0uM3YtMTcuNnMzMC4xLS4yLDMwLjEtLjJaTTM5My45LDMyOXYtMTguNmMwLDAtMzAuMS0uNC0zMC4xLS40di0xOHMzMS4yLDAsMzEuMiwwdi0xNy44YzAsMC01Mi44LS4yLTUyLjgtLjJ2OTEuOWMwLDAsNTIuOS0uMSw1Mi45LS4xdi0xOC43Yy0uMSwwLTMxLjItLjItMzEuMi0uMnYtMTcuN3MzMC4xLS4yLDMwLjEtLjJaTTQ0NCwzNjUuNnYtNzMuM2MwLDAsMjEuNC0uMSwyMS40LS4xbC4yLTE4aC02NC4ycy4xLDE3LjYuMSwxNy42aDIxLjRjMCwuMS4yLDc0LC4yLDc0bDIwLjktLjJaTTE2OC41LDMwOS44YzAtNi4zLS4yLTExLjcsMC0xNy44bDIxLjQtLjJ2LTE3LjhjMCwwLTY0LjUsMC02NC41LDB2MTcuNmMwLDAsMjEuNy43LDIxLjcuN3Y3My4zYzAsMCwyMS40LjEsMjEuNC4xdi01NlpNMjczLjQsMzY1LjNsLTMwLjctMzcuMWMzLjUtMi41LDcuMy00LjEsMTAtNi43LDkuMy05LjEsMTEuMS0yNC4yLDQuMi0zNS40cy0xMi0xMS44LTE5LjgtMTEuOWwtMzkuMS0uMnY5MS43YzAsMCwyMC44LDAsMjAuOCwwbC44LTM0LjksMjcuNCwzNSwyNi40LS41Wk00MjAuOCw0MzAuOGMxMi43LTEyLDI0LjQtMjQuNCwzMy43LTM5LjhINjQuNmM5LjksMTUuNCwyMS40LDI4LjIsMzMuOCwzOS45LDkwLjEsODUuMSwyMzIuMiw4NS40LDMyMi40LDBaIi8+CiAgICA8cGF0aCBkPSJNMjM4LjQsMzAzYzAsNC44LTIuMSw4LjktNy4xLDEwLjRzLTcuOC45LTEyLjIuNnYtMjIuMWM0LjEtMS44LDEyLjEtMS40LDE1LjgsMS43czMuNSw1LjgsMy41LDkuNFoiLz4KICA8L2c+Cjwvc3ZnPgo=" rel="icon" type="image/svg+xml"/>
+<meta content="#faf3e6" name="theme-color"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 </style>
-<link rel="stylesheet" href="site-footer.css">
-<link rel="preload" as="font" href="home-montserrat.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261216">
-<script src="site.js?v=20261216" defer></script>
-<noscript><style>.gs-menu{display:none}.gs-head{position:static}.gs-bar{flex-wrap:wrap;padding:10px 0}.gs-links{position:static;display:flex;flex-wrap:wrap;box-shadow:none;padding:0;gap:8px 16px}.gs-links a{padding:6px 0}</style></noscript>
-<link rel="canonical" href="https://gainstreetstrategy.com/websites.html">
-<meta property="og:url" content="https://gainstreetstrategy.com/websites.html">
-</head>
-<body>
-<a class="gs-skip" href="#main">Skip to content</a>
-<header class="gs-head">
-  <div class="gs-bar">
-    <a class="gs-brand" href="index.html" aria-label="Gain Street Strategy home"><img src="images/gss-horizontal-logo.svg" width="215" height="43" alt="Gain Street Strategy"></a>
-    <button type="button" class="gs-menu" aria-controls="gs-links" aria-expanded="false" aria-label="Open menu">Menu<span aria-hidden="true"></span></button>
-    <nav class="gs-links" id="gs-links" aria-label="Main navigation">
-      <a href="services.html">Services</a>
-      <a href="websites.html" aria-current="page">Websites</a>
-      <a href="branding.html">Branding</a>
-      <a href="services.html#marketing">Marketing</a>
-      <a href="crm.html">CRM</a>
-      <a href="results.html">Our work</a>
-      <a href="about.html">About</a>
-      <a class="gs-login" href="https://app.gainstreet.ca/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5M3 12h12m-5-5 5 5-5 5"/></svg>CRM Login</a>
-      <a href="contact.html" class="gs-mobile-only">Contact</a>
-    </nav>
-    <a class="gs-action" href="contact.html?from=websites#book-a-call">Book a call</a>
-  </div>
-</header>
-
-<section id="websites-page">
-
-  <!-- Site nav repeats -->
-
-
-  <main id="main" tabindex="-1">
-    <section class="website-hero" aria-labelledby="website-heading">
-      <div class="container website-hero-grid">
-        <div>
-          <p class="website-label">For roofing contractors</p>
-          <h1 id="website-heading">We build your roofing website and handle everything for <span class="website-price">$97/month.</span></h1>
-          <p class="lede">Show homeowners and property managers your best work. Give them a way to request a quote from their phone.</p>
-          <div class="website-actions">
-            <a class="btn" href="contact.html?from=websites#book-a-call">Book a free 30-minute call <span aria-hidden="true">→</span></a>
-            <a class="link-secondary" href="#website-styles">See design ideas <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <figure id="website-example">
-          <div class="website-devices">
-            <div class="website-laptop">
-              <img src="images/texas-roof-repair-desktop.jpg" width="1200" height="740" alt="Texas Roof Repair’s website with a project gallery link and a Request a Roof Assessment button" fetchpriority="high">
-            </div>
-            <div class="website-phone">
-              <img src="images/texas-roof-repair-mobile.jpg" width="390" height="760" alt="The same assessment request on a phone" decoding="async">
-            </div>
-          </div>
-          <figcaption><a href="https://texasroofrepair.com/" target="_blank" rel="noopener">See our work for Texas Roof Repair <span aria-hidden="true">↗</span></a></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="website-process-heading">
-      <div class="container website-story">
-        <div>
-          <p class="website-label">How it works</p>
-          <h2 id="website-process-heading">What kind of roofing work do you want more of?</h2>
-          <p class="lede">Want more flat roof repairs? We can show a property manager a similar repair your crew completed nearby, then give them a direct way to report their leak.</p>
-          <a class="link-amber" href="results.html#more-websites">See more client websites <span aria-hidden="true">→</span></a>
-        </div>
-        <ol class="website-steps">
-          <li>
-            <h3>Tell us about your best jobs.</h3>
-            <p>We’ll talk through your services, the areas you cover and the projects you’re proud of.</p>
-          </li>
-          <li>
-            <h3>See your site before it goes live.</h3>
-            <p>We design and build the site. You review it on your phone or computer and tell us what you’d change.</p>
-          </li>
-          <li>
-            <h3>Leave the website to us.</h3>
-            <p>We check the forms and links, launch the site with your approval and keep it running for you.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section website-gallery" id="website-styles" aria-labelledby="website-styles-heading">
-      <div class="container">
-        <div class="website-head">
-          <p class="website-label">Design ideas</p>
-          <h2 id="website-styles-heading">Which look fits your crew?</h2>
-          <p>See how four different homepages tell the story of the same fictional roofing company. Pick a design to see the full page.</p>
-        </div>
-        <div class="website-styles">
-          <a class="website-style" href="images/website-style-bold-full.webp">
-            <img src="images/website-style-bold.webp" width="700" height="875" loading="lazy" decoding="async" alt="Northline concept with large black lettering, red accents and a crew on a roof">
-            <span>Bold</span>
-          </a>
-          <a class="website-style" href="images/website-style-modern-full.webp">
-            <img src="images/website-style-modern.webp" width="700" height="875" loading="lazy" decoding="async" alt="Northline concept with a lakeside project photo and gold highlights">
-            <span>Modern</span>
-          </a>
-          <a class="website-style" href="images/website-style-classic-full.webp">
-            <img src="images/website-style-classic.webp" width="700" height="875" loading="lazy" decoding="async" alt="Northline concept with traditional lettering and a warm cream background">
-            <span>Classic</span>
-          </a>
-          <a class="website-style" href="images/website-style-simple-full.webp">
-            <img src="images/website-style-simple.webp" width="700" height="875" loading="lazy" decoding="async" alt="Northline concept with a clean white layout and a single roof detail">
-            <span>Simple</span>
-          </a>
-        </div>
-        <p class="website-note">Northline and its project counts, reviews and ratings are examples for these designs.</p>
-        <dialog class="website-viewer" id="website-viewer" aria-labelledby="website-viewer-title">
-          <form method="dialog" class="website-viewer-bar">
-            <h3 id="website-viewer-title">Design preview</h3>
-            <button type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
-          </form>
-          <img width="942" height="1415" src="images/website-style-bold-full.webp" loading="lazy" alt="">
-        </dialog>
-      </div>
-    </section>
-
-    <section class="website-prep" id="website-prep" aria-labelledby="website-prep-heading">
-      <div class="container website-prep-grid">
-        <div>
-          <p class="website-label">Your free 30-minute call</p>
-          <h2 id="website-prep-heading">Let’s plan your roofing website.</h2>
-          <p class="lede">We’ll look at what a customer needs to see before they call you and how we’d build your site around that decision.</p>
-          <div class="website-actions">
-            <a class="btn" href="contact.html?from=websites#book-a-call">Book a free 30-minute call <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="website-note">We build and manage your roofing website for $97/month.</p>
-        </div>
-        <div class="website-checklist">
-          <h3>Helpful things to bring</h3>
-          <ul>
-            <li>Your website address, if you have one.</li>
-            <li>A photo of a project you’d like to do again.</li>
-            <li>The services and locations you want to feature.</li>
-            <li>Any logos or website examples you’d like us to see.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section website-options" aria-labelledby="website-options-heading">
-      <div class="container">
-        <div class="website-head">
-          <p class="website-label">More from Gain Street</p>
-          <h2 id="website-options-heading">Other website services and examples</h2>
-          <p>We also offer one-time projects, support for existing sites and CRM connections. Each is available separately from the $97/month roofing website.</p>
-        </div>
-
-        <details id="website-builds" class="website-option">
-          <summary>One-time projects and site sizes</summary>
-          <div class="website-option-body">
-            <p>For a one-time website project, we plan the pages with you and prepare a proposal based on the scope.</p>
-            <div class="website-option-grid">
-              <article>
-                <img src="images/service-icons/website-compact.svg" width="42" height="42" alt="" loading="lazy">
-                <h3>Compact · 5 pages</h3>
-                <p>Your core services, company information and a simple way to get in touch.</p>
-              </article>
-              <article>
-                <img src="images/service-icons/website-midsize.svg" width="42" height="42" alt="" loading="lazy">
-                <h3>Mid-size · 10 or 15 pages</h3>
-                <p>Individual service pages, project examples and the areas you serve.</p>
-              </article>
-              <article>
-                <img src="images/service-icons/website-expanded.svg" width="42" height="42" alt="" loading="lazy">
-                <h3>Expanded · 20 or 25 pages</h3>
-                <p>More services, multiple locations and a larger portfolio of completed work.</p>
-              </article>
-            </div>
-            <h3>What one-time projects include</h3>
-            <ul class="website-inclusions">
-              <li>Website planning and professional copywriting for every page.</li>
-              <li>Custom page design and up to 15 professional stock images as needed.</li>
-              <li>Up to three distinct inquiry or contact forms.</li>
-              <li>Yoast SEO on WordPress and Google Analytics setup with tracking code.</li>
-              <li>Testing on major browsers and devices.</li>
-              <li>The first year of website hosting.</li>
-            </ul>
-            <p class="website-note">Each service, project or location page counts separately. We’ll confirm the page list, custom features and price in your proposal.</p>
-            <a href="services.html#project-websites" class="link-amber">Explore one-time website projects <span aria-hidden="true">→</span></a>
-          </div>
-        </details>
-        <details id="after-launch" class="website-option">
-          <summary>Support for a site you already have</summary>
-          <div class="website-option-body">
-            <p>Already have a site you want to keep? These support plans cover one compatible site of up to 15 pages. Standard hosting is included for eligible brochure sites.</p>
-            <div class="website-option-grid">
-              <article><h3>Website Care Essentials</h3><p>Routine software updates, scheduled backups and uptime monitoring.</p></article>
-              <article><h3>Website Care Managed</h3><p>Everything in Essentials plus up to 30 minutes of text and image edits each month.</p></article>
-            </div>
-            <a class="link-amber" href="services.html#monthly-website">Compare existing-site support plans <span aria-hidden="true">→</span></a>
-          </div>
-        </details>
-        <details id="website-crm" class="website-option">
-          <summary>Connect your forms to Gain Street CRM</summary>
-          <div class="website-option-body">
-            <p>Connect a compatible form to Gain Street CRM so the office can see who needs a call back. CRM setup and support are separate services.</p>
-            <div class="website-option-grid">
-              <article><img src="images/service-icons/website.png" width="40" height="40" loading="lazy" alt=""><h3>Capture inquiries</h3><p>Send website form submissions into your sales pipeline.</p></article>
-              <article><img src="images/service-icons/workflow.png" width="40" height="40" loading="lazy" alt=""><h3>Assign follow-ups</h3><p>Give each request an owner and set a reminder for the next call or email.</p></article>
-              <article><img src="images/service-icons/crm.png" width="40" height="40" loading="lazy" alt=""><h3>Track quotes</h3><p>See which estimates have gone out and which still need attention.</p></article>
-            </div>
-            <a class="link-amber" href="crm.html">Explore Gain Street CRM <span aria-hidden="true">→</span></a>
-          </div>
-        </details>
-        <details class="website-option" id="centerpoint-example">
-          <summary>Another client example · Centerpoint Connect</summary>
-          <div class="website-option-body website-example">
-            <div>
-              <p>Centerpoint Connect makes software for commercial roofing teams. On desktop and mobile, visitors can take a self-guided tour or book a live demo.</p>
-              <a class="link-amber" href="https://centerpointconnect.com/" target="_blank" rel="noopener">Visit Centerpoint Connect <span aria-hidden="true">↗</span></a>
-            </div>
-            <figure class="website-devices">
-              <div class="website-laptop"><img src="images/centerpoint-connect-desktop.jpg" width="1440" height="710" loading="lazy" decoding="async" alt="Centerpoint Connect desktop homepage with a live demo button and tour link"></div>
-              <div class="website-phone"><img src="images/centerpoint-connect-mobile.jpg" width="390" height="746" loading="lazy" decoding="async" alt="Centerpoint Connect mobile homepage with stacked demo and tour links"></div>
-            </figure>
-          </div>
-        </details>
-        <div class="website-end">
-          <p>Ready to talk about your roofing website?</p>
-          <a href="contact.html?from=websites#book-a-call" class="link-amber">Book a free 30-minute call <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <script>
-  (function () {
-    function showLinkedService() {
-      var item = document.getElementById(location.hash.slice(1));
-      if (item && item.matches('details.website-option') && !item.open) {
-        item.open = true;
-        item.scrollIntoView({block: 'start', behavior: 'instant'});
-      }
-    }
-    showLinkedService();
-    window.addEventListener('hashchange', showLinkedService);
-
-    var viewer = document.getElementById('website-viewer');
-    if (!viewer || typeof viewer.showModal !== 'function') return;
-    var preview = viewer.querySelector('img');
-    document.querySelectorAll('.website-style').forEach(function (link) {
-      link.setAttribute('aria-haspopup', 'dialog');
-      link.addEventListener('click', function (event) {
-        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
-        event.preventDefault();
-        document.getElementById('website-viewer-title').textContent = link.querySelector('span').textContent + ' design';
-        preview.alt = link.querySelector('img').alt;
-        preview.src = link.href;
-        viewer.showModal();
-        viewer.scrollTop = 0;
-      });
-    });
-    viewer.addEventListener('click', function (event) {
-      if (event.target !== viewer) return;
-      var rect = viewer.getBoundingClientRect();
-      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
-    });
-  })();
-  </script>
-
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-40d5726d6c4c3cca.css" id="wp-block-heading-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-e6562c740df6676f.css" id="wp-block-button-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-8cc1cd7fb5e0deba.css" id="wp-block-buttons-inline-css" rel="stylesheet"/>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-group-theme-inline-css">
+:where(.wp-block-group.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=/wp-includes/blocks/group/theme.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=/wp-includes/blocks/list/style.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-03c064cdcd036168.css" id="wp-block-image-inline-css" rel="stylesheet"/>
+<style id="wp-block-image-theme-inline-css">
+:root :where(.wp-block-image figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme :root :where(.wp-block-image figcaption){color:hsla(0,0%,100%,.65)}.wp-block-image{margin:0 0 1em}
+/*# sourceURL=/wp-includes/blocks/image/theme.min.css */
+</style>
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=/wp-includes/blocks/post-content/style.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-0fb7e453783ae7ba.css" id="wp-block-library-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-38e54e0fbc5eb241.css" id="global-styles-inline-css" rel="stylesheet"/>
+<style id="core-block-supports-inline-css">
+.wp-container-core-navigation-is-layout-ad4f97b6{justify-content:flex-end;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link href="/wp-content/themes/gainstreet-native/assets/site.css?ver=1.0.0" id="gainstreet-native-css" media="all" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-f941517a10b54e69.css" id="gs-studio-navigation" rel="stylesheet"/><link href="/wp-content/plugins/gain-street-studio-road/public/site-d517331ca2c608ff.css" id="gs-work-layout" rel="stylesheet"/><link href="/wp-content/plugins/gain-street-studio-road/public/site-6421491903c5aaa9.css" id="gs-release-style" rel="stylesheet"/></head>
+<body class="wp-singular page-template-default page page-id-75 wp-embed-responsive wp-theme-gainstreet-native">
+<div data-gs-version="1.3.18" id="gs-trail" role="banner" tabindex="-1">
+<div class="gsn-wrap">
+<a class="gsn-skip" href="#main">Skip to main content</a> <a aria-label="Gain Street home" class="gsn-logo" href="/"><img alt="Gain Street" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a> <button aria-controls="gsn-main" aria-expanded="false" id="gsn-toggle" type="button"><span aria-hidden="true" class="gsn-bars"></span><span class="gsn-toggle-text">Menu</span></button>
+<nav aria-label="Main" id="gsn-main">
+<details class="gsn-group" data-current="">
+<summary>Services<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/services/">All services<span aria-hidden="true"> →</span></a><p>Choose a service or bring your website and follow-up together.</p></div>
+<div class="gsn-col">
+<strong>Web &amp; leads</strong>
+<a aria-current="page" class="gsn-link" href="/websites.html">Websites</a><a class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing website + CRM</a> </div>
+<div class="gsn-col">
+<strong>Get found</strong>
+<a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Search &amp; SEO</a><a class="gsn-link" href="/graphic-design/">Graphic design</a> </div>
+<div class="gsn-col">
+<strong>Brand &amp; tools</strong>
+<a class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Industries<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="4">
+<div class="gsn-intro"><a class="gsn-hub" href="/industries/">All 14 industries<span aria-hidden="true"> →</span></a><p>See how an inquiry becomes a next step in your line of work.</p></div>
+<div class="gsn-col">
+<strong>Homes &amp; buildings</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a> </div>
+<div class="gsn-col">
+<strong>Trades &amp; industry</strong>
+<a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a> </div>
+<div class="gsn-col">
+<strong>Training &amp; advice</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a> </div>
+<div class="gsn-col">
+<strong>Specialists</strong>
+<a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Our work<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/results.html">View our work<span aria-hidden="true"> →</span></a><p>Explore client projects and try a sample lead journey.</p></div>
+<div class="gsn-col">
+<strong>Portfolio</strong>
+<a class="gsn-link" href="/#examples">Selected projects</a><a class="gsn-link" href="/results.html#clients">Client logos</a><a class="gsn-link" href="/roofing-websites-and-crm/#work">Roofing websites</a><a class="gsn-link" href="/results.html#work-samples">Print &amp; graphics</a> </div>
+<div class="gsn-col">
+<strong>Design</strong>
+<a class="gsn-link" href="/branding-design.html">Branding &amp; design</a><a class="gsn-link" href="/branding/#chaffee-metal-works">Chaffee Metal Works</a><a class="gsn-link" href="/results.html#client-booklets">Client booklets</a> </div>
+<div class="gsn-col">
+<strong>Interactive demos</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#quote-story">Follow a roof quote</a><a class="gsn-link" href="/roofing-websites-and-crm/#crm-tour">See the CRM</a><a class="gsn-link" href="/website-calculators/">Calculator examples</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Resources<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/resources/">The field guide<span aria-hidden="true"> →</span></a><p>Find practical answers about websites, marketing and follow-up.</p></div>
+<div class="gsn-col">
+<strong>Articles &amp; answers</strong>
+<a class="gsn-link" href="/resources/#find">Browse by topic</a><a class="gsn-link" href="/resources/#roofing-website-cost">What does a site cost?</a><a class="gsn-link" href="/resources/#roofing-estimate-request-form">What goes on a quote form?</a> </div>
+<div class="gsn-col">
+<strong>Planning tools</strong>
+<a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/websites.html#website-styles">Website styles</a> </div>
+<div class="gsn-col">
+<strong>Getting started</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#process">How setup works</a><a class="gsn-link" href="/roofing-websites-and-crm/#questions">Package questions</a><a class="gsn-link" href="/#build-package">Compare options</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Company<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/about.html">About Gain Street<span aria-hidden="true"> →</span></a><p>Meet the team behind your website and marketing.</p></div>
+<div class="gsn-col">
+<strong>Get in touch</strong>
+<a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/contact.html#book-a-call">Book a call</a><a class="gsn-link" href="/#about">Our approach</a> </div>
+<div class="gsn-col">
+<strong>Plan a project</strong>
+<a class="gsn-link" href="/website-questionnaire.html">Website brief</a><a class="gsn-link" href="/websites.html#website-prep">First ten pages</a><a class="gsn-link" href="/#build-package">Website &amp; CRM plans</a> </div>
+<div class="gsn-col">
+<strong>Pumpkin Sooper</strong>
+<a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy policy</a> </div>
+</div>
+</details>
+</nav>
+<a class="gsn-cta" href="/#build-package"><span>Compare plans</span><span>Plans</span><svg aria-hidden="true" fill="none" viewbox="0 0 22 22"><path d="M4 18 18 4M5 4h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></svg></a>
+</div>
+</div>
+<nav aria-label="Breadcrumb" class="gs-crumb"><ol><li><a class="gsn-link" href="/">Home</a></li><li><a class="gsn-link" href="/services/">Services</a></li><li><span aria-current="page">Managed websites</span></li></ol></nav> <script id="gs-studio-navigation-js" src="/wp-content/plugins/gain-street-studio-road/public/site-020ac95c0f03f156.js"></script>
+<a class="skip-link screen-reader-text" href="#main" id="wp-skip-link">Skip to content</a><div class="wp-site-blocks">
+<main class="wp-block-group is-layout-flow wp-block-group-is-layout-flow" id="main"><div class="entry-content wp-block-post-content is-layout-flow wp-block-post-content-is-layout-flow">
+<section aria-labelledby="gsn-cover-title" data-edition="site" id="gsn-cover">
+<div class="gsn-stage">
+<div class="gsn-type">
+<p class="gsn-label">Managed WordPress websites</p>
+<h1 id="gsn-cover-title">Make it easy to <em>ask for a quote.</em></h1>
+<p class="gsn-lead">Give a visitor the right service, a project nearby and a clear way to reach your crew. Start with up to ten custom pages in the managed website and CRM package.</p>
+<div class="gsn-actions"><a class="gsn-link" href="/websites.html#website-styles">Compare website styles</a><a class="gsn-link" href="/websites.html#pricing">See plans and terms</a></div>
+</div>
+<figure class="gsn-object gsn-sellax">
+<img alt="Earlier Sellax Roofing homepage with its service navigation." decoding="async" fetchpriority="high" height="904" src="/wp-content/plugins/gain-street-studio-road/art/portfolio-sellax-ecba380ee5.jpg" width="1905"/>
+<figcaption>Sellax Roofing · Earlier website design</figcaption> </figure>
+</div>
 </section>
-
-<footer class="gss-footer" id="site-footer">
-  <div class="footer-container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-badge"><img src="images/gss-logo-round-white.svg" width="88" height="88" loading="lazy" alt="Gain Street Strategy"></div>
-        <p class="footer-tagline">The marketing team built for the trades.<br>Serving contractors across Canada and the United States.</p>
-      </div>
-      <div>
-        <h5>Pages</h5>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Our work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5><a href="services.html">Services</a></h5>
-        <ul>
-          <li><a href="branding.html">Branding &amp; Design</a></li>
-          <li><a href="websites.html">Websites</a></li>
-          <li><a href="services.html#marketing">Marketing</a></li>
-          <li><a href="crm.html">CRM</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Contact</h5>
-        <ul>
-          <li><a href="tel:+12502582247">+1 250-258-2247</a></li>
-          <li><a href="mailto:info@gainstreetstrategy.com">info@gainstreetstrategy.com</a></li>
-          <li>Kelowna, BC</li>
-        </ul>
-        <div class="social-icons">
-          <a href="https://www.facebook.com/gainstreetstrategy/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-          <a href="https://www.instagram.com/gain.street/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="https://www.linkedin.com/company/gain-street-strategy/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© 2026 Gain Street Strategy<br>Built and managed by Gain Street Strategy</div>
-      <div class="footer-legal"><a href="mailto:info@gainstreetstrategy.com?subject=Privacy%20and%20terms%20question">Privacy and terms questions</a></div>
-    </div>
-  </div>
+<section class="wp-block-group section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group container split solution-content is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="kicker wp-block-paragraph">Website Build and Management</p>
+<h2 class="wp-block-heading">Built for your business.<br/>Ready for what’s next.</h2>
+<p class="intro wp-block-paragraph">Give customers a clear picture of what you do and a straightforward way to get in touch. We bring your website build and ongoing management together, so keeping it current is part of the plan.</p>
+</div>
+<div class="wp-block-group feature-list overview-features is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group feature-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Website build</h3>
+<p class="wp-block-paragraph">A responsive website shaped around your business, services, and the people you want to reach.</p>
+</div>
+</div>
+<div class="wp-block-group feature-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Ongoing management</h3>
+<p class="wp-block-paragraph">Keep your site current with agreed updates, maintenance, and support.</p>
+</div>
+</div>
+<div class="wp-block-group feature-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">A clear path to inquiry</h3>
+<p class="wp-block-paragraph">Useful service pages, straightforward navigation, and an intake path connected to your agreed workflow.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div data-existing="75" id="gs-supplement">
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-e7631131cd3aba51.css" rel="stylesheet"/>
+<section class="wrap section split" id="managed-website"><div class="stack"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Website options · Review</p><h2>Which pages should <i>you start with?</i></h2><p class="lead">List the jobs you want to win. Give each service a page when the customer needs different information to make a decision.</p><div class="actions"><a class="btn" href="#website-styles">See website styles <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="#pricing">See the package <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></div><div class="add-plan"><h3>Website + managed CRM</h3>
+<p><b>US$197 a month.</b> No annual commitment. Up to 10 custom website pages included. No build fee.</p>
+<p>One quote form and one managed lead pipeline. Our target is a first website draft in hours after completed intake. You review it and confirm the domain connection before launch.</p>
+<div class="actions"><a class="btn" href="/roofing-websites-and-crm/#get-started">Compare plans <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div><p class="fine">Domain registration, renewals and metered usage cost extra.</p></div></section><section class="section wrap divide" id="website-styles"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Design examples</p><h2 id="website-styles-heading">Four looks for <i>the same roofer.</i></h2><p class="lead">Choose a design to see the complete page. Northline, its ratings, reviews and project counts are fictional examples.</p></div><div class="add-gallery"><figure><a href="/wp-content/plugins/gain-street-studio-road/art/website-style-bold-full-fc1000875a.webp"><img alt="Northline concept with large black lettering, red accents and a crew on a roof" class="" decoding="async" height="875" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-style-bold-68ecb38ce5.webp" width="700"/><span>Open Bold <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></span></a><figcaption>Put one strong project photo and the estimate request front and center.</figcaption></figure><figure><a href="/wp-content/plugins/gain-street-studio-road/art/website-style-modern-full-cc9e3bf902.webp"><img alt="Northline concept with a lakeside project photo and gold highlights" class="" decoding="async" height="875" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-style-modern-5463f8802d.webp" width="700"/><span>Open Modern <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></span></a><figcaption>Pair a local scene with a clean list of residential services.</figcaption></figure><figure><a href="/wp-content/plugins/gain-street-studio-road/art/website-style-classic-full-dbb904cd8e.webp"><img alt="Northline concept with traditional lettering and a warm cream background" class="" decoding="async" height="875" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-style-classic-b69ef5c477.webp" width="700"/><span>Open Classic <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></span></a><figcaption>Make the phone number and familiar service categories easy to spot.</figcaption></figure><figure><a href="/wp-content/plugins/gain-street-studio-road/art/website-style-simple-full-555506be01.webp"><img alt="Northline concept with a clean white layout and a single roof detail" class="" decoding="async" height="875" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-style-simple-ac7f261827.webp" width="700"/><span>Open Simple <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></span></a><figcaption>Leave space for the main message and one clear action.</figcaption></figure></div></section><section class="wrap section split" id="website-prep"><div class="stack"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Before your first review</p><h2>Bring one job you’d <i>like to repeat.</i></h2><p class="lead">Tell us the service, town and customer concern. One photo you have permission to use and a short description help us show the kind of work you want. You can supply the rest later.</p><div class="actions"><a class="btn" href="/website-questionnaire.html">View the planning questions <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/results.html#client-websites">See a portfolio example <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></div><div class="callout stack"><h3>A ten-page example</h3><p>Home, repair, replacement, commercial roofing, service area, project gallery, about, common questions, contact and request a quote.</p><p class="fine">Both Website and the bundle include up to ten custom pages. Extra pages require separate approval. No additional page price is offered here.</p></div></section><section class="wrap section divide"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Other ways to work together</p><h2>Already have a <i>website plan?</i></h2></div><div class="add-trio"><article id="website-builds"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> One-time projects</p><h3>Choose a site size.</h3><p>A compact five-page site covers core services. A 10- or 15-page project can separate services and project examples. A 20- or 25-page project can cover multiple locations. Confirm copy, images, forms, technical SEO, analytics and device testing in the project scope.</p><div class="actions"><a class="btn" href="/services/#project-websites">Website projects <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></article><article id="after-launch"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Existing websites</p><h3>Keep your current site.</h3><p>For a compatible site with up to 15 pages, Essentials covers routine updates, scheduled backups and uptime checks. Managed adds up to 30 minutes of text and image edits per month. Confirm hosting eligibility and pricing separately.</p><div class="actions"><a class="btn" href="/services/#monthly-website">Site care <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></article><article id="website-crm"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Connected forms</p><h3>Give every inquiry an owner.</h3><p>Connect an approved form to the lead pipeline. Keep the source and the next callback with the request. CRM access and setup are separate for standalone website projects.</p><div class="actions"><a class="btn" href="/crm.html#gain-street-crm">How a lead moves <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></article></div><p class="callout"><b>New domain costs</b> · Already own a domain? We’ll help connect it. Need a new one? Domain registration and renewal are billed separately. You’ll see the cost before you buy. You remain the registrant. We need your approval to make changes or purchases.</p></section><div class="dark"><div class="wrap add-note"><p><strong>Website only</strong> · US$147/month. Up to 10 custom WordPress pages. No build fee. Connect your form to an approved destination and handle replies in your existing system. Confirm hosting, revisions and support with us before you choose Website alone.</p><a class="btn" href="/roofing-websites-and-crm/#get-started">Return to package <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></div>
+</div>
+<section class="gsn-panelbox" id="pricing">
+<div class="gsn-chapter">
+<div>
+<p class="gsn-label">The managed package</p>
+<h2>Your website and follow-up together.</h2>
+<p>US$197 a month. No annual commitment. Up to 10 custom website pages included. No build fee.</p>
+<div class="gsn-actions"><a class="gsn-link" href="/roofing-websites-and-crm/#get-started">See the full package</a><a class="gsn-link" href="/crm.html#connected-workspace">Compare CRM options</a></div>
+</div>
+<dl>
+<div><dt>A site that fits your services</dt><dd>WordPress hosting, one quote form and a managed CRM pipeline. One consolidated revision of up to 45 minutes is included.</dd></div><div><dt>Before you approve</dt><dd>You remain the domain registrant. New domain registration, renewal, messaging usage and applicable taxes are separate. We confirm the cost first.</dd></div><div><dt>Outside the bundle</dt><dd>Pages beyond ten need separate approval. Website alone is US$147 a month, with no build fee. You can explore the site examples without starting a subscription.</dd></div> </dl>
+</div>
+</section>
+<section class="wp-block-group section portfolio-section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group container is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group portfolio-heading is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="kicker wp-block-paragraph">Selected client work</p>
+<h2 class="wp-block-heading">See it in practice.</h2>
+</div>
+<p class="wp-block-paragraph">Website snapshots and improvements from the Gain Street portfolio.</p>
+</div>
+<div class="wp-block-group work-grid work-grid-website is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group work-card is-layout-flow wp-block-group-is-layout-flow">
+<figure class="wp-block-image size-full"><a href="/wp-content/plugins/gain-street-studio-road/art/tidewater-roofing-website-65fb4859a8.jpg"><img alt="Tidewater Roofing website portfolio snapshot" decoding="async" height="904" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/tidewater-roofing-website-65fb4859a8.jpg" width="1905"/></a></figure>
+<div class="wp-block-group work-caption is-layout-flow wp-block-group-is-layout-flow">
+<p class="work-client wp-block-paragraph">Tidewater Roofing</p>
+<h3 class="wp-block-heading">Website improvements</h3>
+<p class="wp-block-paragraph">Website refinements for Tidewater’s roofing business, including service-page presentation and navigation.</p>
+<p class="work-view wp-block-paragraph"><a aria-label="View full image of the Tidewater Roofing website, opens in a new tab" href="/wp-content/plugins/gain-street-studio-road/art/tidewater-roofing-website-65fb4859a8.jpg" rel="noopener noreferrer" target="_blank">View full image</a></p>
+</div>
+</div>
+<div class="wp-block-group work-card is-layout-flow wp-block-group-is-layout-flow">
+<figure class="wp-block-image size-full"><a href="/wp-content/plugins/gain-street-studio-road/art/texas-roof-repair-desktop-ffe60f09ae.jpg"><img alt="Texas Roof Repair website portfolio snapshot" decoding="async" height="740" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/texas-roof-repair-desktop-ffe60f09ae.jpg" width="1200"/></a></figure>
+<div class="wp-block-group work-caption is-layout-flow wp-block-group-is-layout-flow">
+<p class="work-client wp-block-paragraph">Texas Roof Repair</p>
+<h3 class="wp-block-heading">Roofing website</h3>
+<p class="wp-block-paragraph">A contractor website presenting residential, commercial, repair, and maintenance services.</p>
+<p class="work-view wp-block-paragraph"><a aria-label="View full image of the Texas Roof Repair website, opens in a new tab" href="/wp-content/plugins/gain-street-studio-road/art/texas-roof-repair-desktop-ffe60f09ae.jpg" rel="noopener noreferrer" target="_blank">View full image</a></p>
+</div>
+</div>
+<div class="wp-block-group work-card is-layout-flow wp-block-group-is-layout-flow">
+<figure class="wp-block-image size-full"><a href="/wp-content/plugins/gain-street-studio-road/art/rapid-website-22fb7965a3.webp"><img alt="Rapid Roof Care website portfolio snapshot" decoding="async" height="600" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/rapid-website-22fb7965a3.webp" width="800"/></a></figure>
+<div class="wp-block-group work-caption is-layout-flow wp-block-group-is-layout-flow">
+<p class="work-client wp-block-paragraph">Rapid Roof Care</p>
+<h3 class="wp-block-heading">Roof-care platform website</h3>
+<p class="wp-block-paragraph">A website introducing the Rapid Roof Care licensing and business platform.</p>
+<p class="work-view wp-block-paragraph"><a aria-label="View full image of the Rapid Roof Care website, opens in a new tab" href="/wp-content/plugins/gain-street-studio-road/art/rapid-website-22fb7965a3.webp" rel="noopener noreferrer" target="_blank">View full image</a></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="gsn-panelbox" id="estimate">
+<div class="gsn-chapter">
+<div>
+<p class="gsn-label">Before we talk</p>
+<h2>Outline your first ten pages.</h2>
+<p>Choose your top service, a location and an example of work you have permission to show.</p>
+<div class="gsn-actions"><a class="gsn-link" href="/website-questionnaire.html">Open the website brief</a><a class="gsn-link" href="/websites.html#website-styles">Browse website styles</a></div>
+</div>
+<dl>
+<div><dt>What to prepare</dt><dd>Your company name, the service you want to promote, where you work and who should receive an inquiry.</dd></div><div><dt>Keep private details out</dt><dd>Use approved public materials. Keep customer records, passwords, payment details and access codes out of a project brief.</dd></div><div><dt>Ask about this service</dt><dd>Compare all three plans, then book a call to discuss your options.</dd></div> </dl>
+</div>
+</section>
+</div></main>
+</div>
+<footer aria-label="Gain Street site directory" id="gs-directory">
+<div class="gsn-inside">
+<div class="gsn-frontline">
+<div><span class="gsn-town">Kelowna, British Columbia</span><p>Gain Street <em>Strategy</em></p></div>
+<a class="gsn-build" href="/#build-package">Compare plans ↗</a> </div>
+<nav aria-label="All pages" class="gsn-index">
+<div><strong>Services</strong>
+<a class="gsn-link" href="/services/">All services</a><a aria-current="page" class="gsn-link" href="/websites.html">Managed websites</a><a class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Local SEO</a><a class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/graphic-design/">Graphic design</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a></div>
+<div><strong>Industries</strong>
+<a class="gsn-link" href="/industries/">All 14 industries</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a><a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a></div>
+<div><strong>More industries</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a><a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a></div>
+<div><strong>Explore</strong>
+<a class="gsn-link" href="/results.html">Our work</a><a class="gsn-link" href="/resources/">The field guide</a><a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/about.html">About Gain Street</a><a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/">Home</a></div>
+</nav>
+<div class="gsn-utils"><span>Pumpkin Sooper</span><a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy</a></div>
+<div class="gsn-base">
+<span>© 2026 Gain Street Strategy</span>
+<a class="gsn-link" href="/contact.html#review-privacy">Privacy &amp; service terms</a> <a class="gsn-top" href="#main">Back to top ↑</a>
+</div>
+</div>
 </footer>
-
-</body>
+<script id="gainstreet-native-js" src="/wp-content/themes/gainstreet-native/assets/site.js?ver=1.0.0"></script>
+<script id="gs-journey" src="/wp-content/plugins/gain-street-studio-road/public/site-43acf2dcafe7bf71.js"></script></body>
 </html>

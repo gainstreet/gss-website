@@ -1,933 +1,300 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CRM for Roofing &amp; Construction Teams | Gain Street Strategy</title>
-<meta name="description" content="Track roofing inquiries, assign follow-ups and see which quotes need a call. Explore Gain Street CRM setup and monthly support or book a free 30-minute demo.">
-<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<meta property="og:title" content="CRM for Roofing &amp; Construction Teams | Gain Street Strategy">
-<meta property="og:description" content="CRM setup and ongoing support built for roofing and construction crews.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://gainstreetstrategy.com/images/services-line-image.webp">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-<style>
-/* =====================================================
-   GAIN STREET STRATEGY — BRAND TOKENS
-   Matches the "what we do" Canva reference file.
-   Swap these in GHL theme settings or color picker.
-   ===================================================== */
-:root{
-  --navy:    #1A3A5C;   /* primary dark */
-  --amber:   #FFB703;   /* accent (highlights, NOT buttons) */
-  --red:     #AA0033;   /* deep red — BUTTONS ONLY */
-  --red-dark:#8a0029;   /* button hover */
-  --cream:   #FAEEDA;   /* warm off-white accent bg */
-  --text:    #333333;
-  --muted:   #6B7280;
-  --line:    #E5E7EB;
-  --bg:      #FFFFFF;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Lora',Georgia,serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.55;
-  font-size:17px;
-  -webkit-font-smoothing:antialiased;
-}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-
-/* ================ TYPOGRAPHY ================ */
-h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-0.01em;line-height:1.1;color:var(--navy)}
-h1{font-size:clamp(40px,5.5vw,64px);font-weight:900;line-height:1.05}
-h2{font-size:clamp(30px,3.6vw,44px)}
-h3{font-size:clamp(22px,2.2vw,28px);font-weight:700}
-h4{font-size:18px;font-weight:700}
-p{font-size:17px;font-family:'Lora',Georgia,serif}
-.lede{font-size:20px;color:var(--text);line-height:1.5;font-family:'Lora',Georgia,serif}
-
-/* ================ LAYOUT UTILITIES ================ */
-.container{max-width:1200px;margin:0 auto;padding:0 24px}
-.section{padding:96px 0}
-.section-sm{padding:64px 0}
-.section-tight{padding:48px 0}
-#social-planning{scroll-margin-top:48px}
-.center{text-align:center}
-.eyebrow{
-  display:inline-block;
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--navy);background:var(--amber);
-  padding:6px 14px;border-radius:4px;margin-bottom:20px;
-}
-.eyebrow.on-dark{color:var(--navy);background:var(--amber)}
-.eyebrow.subtle{background:transparent;color:var(--muted);padding:0;margin-bottom:12px}
-.amber-mark{color:var(--amber)}
-.amber-underline{
-  background:linear-gradient(transparent 65%,var(--amber) 65%);
-  padding:0 4px;
-}
-
-/* ================ BUTTONS (deep red only) ================ */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  background:var(--red);color:#fff;
-  padding:16px 28px;border-radius:6px;border:none;
-  font-family:'Inter',sans-serif;font-weight:700;font-size:16px;
-  cursor:pointer;transition:.15s;letter-spacing:0.01em;
-}
-.btn:hover{background:var(--red-dark);transform:translateY(-1px)}
-.btn-lg{padding:20px 36px;font-size:17px}
-.btn-arrow::after{content:"→";font-weight:700}
-.chk{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:18px;height:18px;border-radius:50%;border:1.5px solid #fff;
-  font-size:11px;font-weight:900;flex-shrink:0;
-}
-.link-secondary{
-  display:inline-flex;align-items:center;gap:6px;
-  color:#fff;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-}
-.link-amber{
-  color:var(--navy);font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-  display:flex;align-items:center;gap:6px;
-  width:fit-content;
-}
-
-/* ================ NAV ================ */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:var(--bg);border-bottom:1px solid var(--line);
-}
-.nav-inner{
-  max-width:1200px;margin:0 auto;padding:18px 24px;
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-}
-.logo{
-  display:flex;align-items:center;gap:10px;
-  font-family:'Montserrat',sans-serif;font-weight:800;font-size:22px;
-  color:var(--navy);letter-spacing:-0.01em;line-height:1;
-}
-.logo img{height:36px;width:auto;display:block}
-.logo .gain{color:var(--amber)}
-.logo .street{color:var(--navy)}
-.logo .dot{color:var(--amber)}
-.nav-links{display:flex;align-items:center;gap:32px;list-style:none;margin-left:auto;margin-right:32px}
-.nav-links a{font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text);transition:.15s}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom:2px solid var(--amber);padding-bottom:4px}
-.nav-cta{padding:12px 22px;font-size:14px;white-space:nowrap;flex-shrink:0}
-
-/* ---- Services dropdown ---- */
-.nav-dropdown{position:relative}
-.nav-dropdown-trigger{display:inline-flex;align-items:center;gap:5px;cursor:default}
-.nav-dropdown-trigger svg{width:11px;height:11px;transition:.15s;flex-shrink:0}
-.nav-dropdown:hover .nav-dropdown-trigger svg{transform:rotate(180deg)}
-.nav-dropdown-menu{
-  position:absolute;top:100%;left:50%;transform:translateX(-50%);
-  background:#fff;border:1px solid var(--line);border-radius:8px;
-  box-shadow:0 16px 36px rgba(20,30,45,0.14);
-  min-width:200px;padding:8px;list-style:none;
-  opacity:0;visibility:hidden;pointer-events:none;
-  transition:opacity .15s;
-  z-index:60;
-}
-.nav-dropdown:hover .nav-dropdown-menu,
-.nav-dropdown:focus-within .nav-dropdown-menu{opacity:1;visibility:visible;pointer-events:auto}
-.nav-dropdown-menu li{padding:0}
-.nav-dropdown-menu a{
-  display:block;padding:10px 14px;border-radius:6px;font-size:14px;font-weight:600;color:var(--text);
-  border:none;box-shadow:none;outline:none;
-}
-.nav-dropdown-menu a:hover{background:var(--cream);color:var(--navy)}
-.nav-dropdown-menu a:focus-visible{outline:2px solid var(--navy);outline-offset:-2px}
-.nav-dropdown-menu a.active{color:var(--navy);background:var(--cream)}
-
-/* ---- Mobile menu ---- */
-.nav-toggle{
-  display:none;flex-direction:column;justify-content:center;gap:5px;
-  width:36px;height:36px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0;
-}
-.nav-toggle span{display:block;width:100%;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
-.nav-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav-toggle.active span:nth-child(2){opacity:0}
-.nav-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{
-  display:none;position:absolute;top:100%;left:0;right:0;
-  background:#fff;border-top:1px solid var(--line);
-  padding:8px 24px 24px;max-height:80vh;overflow-y:auto;
-  box-shadow:0 16px 32px rgba(20,30,45,0.1);
-}
-.mobile-menu.active{display:block}
-.mobile-menu-links{list-style:none;display:flex;flex-direction:column}
-.mobile-menu-links>li{border-bottom:1px solid var(--line)}
-.mobile-menu-links>li:last-child{border-bottom:none}
-.mobile-menu-links>li>a,
-.mobile-dropdown-trigger{
-  display:flex;align-items:center;justify-content:space-between;width:100%;
-  padding:16px 4px;font-family:'Inter',sans-serif;font-weight:600;font-size:17px;color:var(--navy);
-  background:none;border:none;text-align:left;cursor:pointer;
-}
-.mobile-dropdown-trigger svg{width:14px;height:14px;transition:.2s;flex-shrink:0;color:var(--muted)}
-.mobile-dropdown.open .mobile-dropdown-trigger svg{transform:rotate(180deg)}
-.mobile-dropdown-menu{list-style:none;max-height:0;overflow:hidden;transition:max-height .25s ease}
-.mobile-dropdown.open .mobile-dropdown-menu{max-height:320px}
-.mobile-dropdown-menu li{padding-left:12px}
-.mobile-dropdown-menu a{display:block;padding:12px 8px;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text)}
-.mobile-dropdown-menu a.active{color:var(--navy)}
-.mobile-menu-cta{margin-top:20px;width:100%}
-
-/* ================ HERO (dark) ================ */
-.hero-dark{
-  background:
-    radial-gradient(circle at 15% 20%,rgba(255,183,3,0.14),transparent 45%),
-    radial-gradient(circle at 88% 78%,rgba(170,0,51,0.14),transparent 45%),
-    var(--navy);
-  color:#fff;
-  padding:96px 0 112px;
-  position:relative;overflow:hidden;
-}
-.hero-dark .container{position:relative;z-index:1}
-.hero-watermark{
-  position:absolute;top:50%;right:-100px;transform:translateY(-50%);
-  width:440px;height:440px;opacity:0.05;pointer-events:none;z-index:0;
-}
-.hero-dark h1{color:#fff;max-width:880px;margin:0 auto 24px}
-.hero-dark .lede{color:rgba(255,255,255,0.85);max-width:680px;margin:0 auto 40px}
-.hero-dark .hero-actions{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap}
-
-/* light hero variant for contact */
-.hero-light{
-  background:var(--cream);
-  padding:80px 0 64px;
-}
-.hero-light h1{margin-bottom:16px}
-.hero-light .lede{max-width:640px;color:var(--text)}
-
-/* ================ INTRO STRIP ================ */
-.intro-strip{background:#e8e8e8;overflow:hidden}
-.intro-strip-inner{
-  display:flex;align-items:center;gap:48px;
-  padding:0;
-}
-.intro-strip-img{
-  flex-shrink:0;width:44%;max-width:520px;height:auto;
-  margin-left:-24px;
-}
-.intro-strip-text{
-  flex:1;color:#3E5C7A;font-family:'Inter',sans-serif;
-  font-size:17px;font-weight:600;line-height:1.5;
-}
-
-/* ================ SOCIAL PROOF BAR ================ */
-.proof-bar{background:#e8e8e8;padding:32px 0 16px;border-bottom:1px solid var(--line)}
-.proof-bar-inner{
-  display:flex;flex-direction:column;align-items:center;gap:24px;
-  text-align:center;
-}
-.proof-label{
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
-  color:var(--navy);
-}
-.proof-logos{
-  display:grid;grid-template-columns:repeat(8,minmax(0,130px));
-  column-gap:16px;
-  justify-content:space-between;justify-items:center;align-items:center;
-  width:100%;
-}
-.proof-logo{
-  font-weight:700;color:var(--navy);font-size:17px;letter-spacing:-0.01em;
-  opacity:0.7;
-}
-.proof-logo-img{
-  height:auto;width:130px;object-fit:contain;
-  filter:grayscale(100%);opacity:0.6;
-}
-
-/* ================ PROBLEM SECTION ================ */
-.problem-section{background:var(--cream)}
-.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
-.problem-card{
-  background:#fff;padding:36px 32px;border-radius:8px;
-  border-top:4px solid var(--amber);
-}
-.problem-card .num{
-  font-family:'Inter',sans-serif;font-weight:800;color:var(--amber);font-size:16px;letter-spacing:0.12em;margin-bottom:12px;
-  display:block;
-}
-.problem-card h3{margin-bottom:12px}
-.problem-card p{color:var(--text);font-size:15px}
-
-/* ================ SERVICES OVERVIEW (3 cards) ================ */
-.services-overview{background:#fff}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.service-card{
-  background:#fff;padding:36px 32px;border-radius:8px;
-  border:1.5px solid var(--line);transition:.2s;
-  display:flex;flex-direction:column;
-}
-.service-card:hover{border-color:var(--amber);transform:translateY(-4px);box-shadow:0 12px 32px rgba(26,58,92,0.08)}
-.service-card .icon-box{
-  width:56px;height:56px;border-radius:8px;background:var(--navy);
-  display:flex;align-items:center;justify-content:center;
-  margin-bottom:20px;color:var(--amber);
-}
-.service-card .icon-box svg{width:26px;height:26px}
-.service-card .kicker{
-  font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;color:var(--amber);
-  text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px;display:block;
-}
-.service-card h3{margin-bottom:12px}
-.service-card p{flex:1;margin-bottom:20px;color:var(--text);font-size:15px}
-.service-card .link-amber{margin-top:auto}
-
-/* ================ CRM SPOTLIGHT ================ */
-.crm-spotlight{background:var(--amber);color:var(--navy);padding:96px 0;position:relative;overflow:hidden}
-.crm-spotlight::before{
-  content:"";
-  position:absolute;inset:0;
-  background:url('images/icons-background-crm.svg') repeat;
-  background-size:260px auto;
-  filter:brightness(0) invert(1);opacity:0.15;pointer-events:none;z-index:0;
-}
-.crm-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
-.crm-grid .eyebrow{background:var(--navy);color:var(--amber)}
-.crm-grid h2{color:#fff;font-size:clamp(34px,4vw,48px);margin-bottom:20px}
-.crm-grid p{color:var(--navy);font-size:18px;margin-bottom:24px;max-width:520px}
-.crm-grid .crm-cta{
-  color:var(--navy);font-family:'Lora',Georgia,serif;font-weight:700;font-size:16px;
-  border-bottom:2px solid #fff;padding-bottom:2px;
-  display:inline-flex;gap:8px;align-items:center;
-}
-.crm-mock{
-  background:#fff;border-radius:12px;padding:24px;
-  box-shadow:0 24px 48px rgba(26,58,92,0.16);
-}
-.crm-mock-logo{display:flex;justify-content:center;margin-bottom:16px}
-.crm-mock-logo img{height:28px;width:auto}
-.crm-mock-header{
-  display:flex;align-items:center;justify-content:space-between;
-  padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px;
-}
-.crm-mock-header strong{color:var(--navy);font-size:14px}
-.crm-mock-header .pill{
-  font-size:11px;font-weight:700;background:var(--cream);color:var(--navy);
-  padding:4px 8px;border-radius:4px;
-}
-.crm-pipeline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.crm-col{background:#F5F6F8;border-radius:6px;padding:12px;min-height:140px}
-.crm-col-label{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px}
-.crm-deal{
-  background:#fff;border:1px solid var(--line);border-radius:4px;
-  padding:8px;margin-bottom:6px;font-size:11px;color:var(--text);
-}
-.crm-deal strong{color:var(--navy);display:block;font-size:12px;margin-bottom:2px}
-.crm-deal .amt{color:var(--amber);font-weight:700;background:var(--navy);padding:2px 6px;border-radius:3px;font-size:10px;display:inline-block;margin-top:4px}
-
-/* ================ CRM FUNNEL GRAPHIC ================ */
-.funnel{display:flex;flex-direction:column;align-items:center;gap:4px}
-.funnel-step{
-  width:100%;display:flex;align-items:center;gap:14px;
-  background:#F5F6F8;border:1px solid var(--line);border-radius:8px;
-  padding:14px 18px;
-}
-.funnel-step-2{width:92%}
-.funnel-step-3{width:84%}
-.funnel-step-4{width:76%}
-.funnel-step-final{width:68%;background:var(--navy);border-color:var(--navy)}
-.funnel-step-final .funnel-text strong{color:#fff}
-.funnel-step-final .funnel-text span{color:rgba(255,255,255,0.7)}
-.funnel-icon{
-  width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--amber);
-  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex-shrink:0;
-}
-.funnel-step-final .funnel-icon{background:var(--amber);color:var(--navy)}
-.funnel-text{display:flex;flex-direction:column;gap:2px;text-align:left}
-.funnel-text strong{font-size:14px;color:var(--navy);font-family:'Inter',sans-serif}
-.funnel-text span{font-size:12px;color:var(--muted)}
-.funnel-arrow{color:var(--muted);font-size:13px;line-height:1;padding:2px 0}
-
-/* ================ CRM CHECKLIST (standout style) ================ */
-.crm-checklist-detailed{list-style:none;margin:24px 0;display:grid;gap:10px}
-.crm-checklist-detailed li{
-  display:flex;align-items:center;gap:10px;
-  color:var(--navy);font-size:16px;
-}
-.crm-checklist-detailed .chk-round{
-  width:24px;height:24px;border-radius:50%;flex-shrink:0;
-  background:var(--navy);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-size:13px;font-weight:900;
-  box-shadow:0 2px 6px rgba(26,58,92,0.25);
-}
-
-/* ================ TESTIMONIALS ================ */
-.testimonials{background:#F5F6F8;padding:96px 0}
-.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.testimonial-card{
-  background:#fff;padding:32px;border-radius:8px;
-  border:1px solid var(--line);
-  display:flex;flex-direction:column;gap:20px;
-}
-.stars{color:var(--amber);font-size:18px;letter-spacing:2px}
-.testimonial-card blockquote{
-  font-size:13.5px;color:var(--text);line-height:1.6;flex:1;
-}
-.testimonial-author{
-  display:flex;align-items:center;gap:12px;
-  padding-top:20px;border-top:1px solid var(--line);
-}
-.author-logo{
-  width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:14px;flex-shrink:0;
-  overflow:hidden;
-}
-.author-logo img{width:100%;height:100%;object-fit:cover;display:block}
-.author-meta strong{display:block;font-family:'Inter',sans-serif;font-size:14px;color:var(--navy);font-weight:700}
-.author-meta span{font-size:13px;color:var(--muted)}
-
-/* ================ FINAL CTA ================ */
-.final-cta{background:var(--navy);color:#fff;padding:96px 0;text-align:center}
-.final-cta h2{color:#fff;margin-bottom:20px;max-width:800px;margin-left:auto;margin-right:auto}
-.final-cta .lede{color:rgba(255,255,255,0.85);max-width:600px;margin:0 auto 36px}
-.final-cta .phone-line{
-  margin-top:20px;font-family:'Inter',sans-serif;font-size:14px;color:rgba(255,255,255,0.7);
-}
-.final-cta .phone-line a{color:#fff;font-weight:600;border-bottom:1px solid var(--amber)}
-
-/* ================ SERVICES PAGE — BUCKETS (shared) ================ */
-.bucket{padding:80px 0;border-bottom:1px solid var(--line)}
-.bucket:nth-child(even){background:var(--cream)}
-.bucket-head{max-width:700px;margin-bottom:40px}
-.bucket-num{
-  display:inline-block;
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;
-  letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--navy);background:var(--amber);
-  padding:6px 14px;border-radius:4px;margin-bottom:16px;
-}
-.bucket-head h2{margin-bottom:16px;max-width:420px}
-.bucket-head p{font-size:18px;line-height:1.6;color:var(--text);max-width:480px}
-.bucket-services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.bucket-service{
-  background:#fff;padding:44px 28px;border-radius:8px;
-  border:1px solid var(--line);
-}
-.bucket-service .b-icon{
-  width:44px;height:44px;margin-bottom:18px;color:var(--amber);
-}
-.bucket-service .b-icon svg{width:100%;height:100%;stroke-width:1.25}
-.bucket-service h4{
-  color:var(--navy);font-size:18px;font-weight:700;margin-bottom:14px;
-  padding-bottom:14px;border-bottom:1px solid var(--line);
-}
-.bucket-service p{font-size:15px;color:var(--text);line-height:1.55;max-width:250px}
-
-/* ================ RESPONSIVE ================ */
-@media(max-width:900px){
-  h1{font-size:36px}
-  h2{font-size:28px}
-  .section{padding:64px 0}
-  .nav-links{display:none}
-  .nav-toggle{display:flex}
-  .nav-cta{padding:11px 16px;font-size:13px}
-  .problem-grid,.services-grid,.testimonial-grid,.bucket-services,.diff-grid,.results-grid,.work-grid{grid-template-columns:1fr}
-  .crm-grid,.bucket-head,.story-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
-  .crm-spotlight,.testimonials,.story,.differentiators,.final-cta{padding:64px 0}
-  .form-row.two-col{grid-template-columns:1fr}
-  .intro-strip-inner{flex-direction:column;padding:32px 0}
-  .intro-strip-img{width:80%;margin-left:0}
-}
-
-/* CRM page */
-#gain-street-crm,#social-planning,#connected-workspace,#crm-capabilities{scroll-margin-top:90px}
-.hero-dark.crm-page-hero{
-  background-color:var(--navy);
-  background-image:linear-gradient(90deg,#0d223833,#0d223884 50%,#0d223833),url('images/crm-roofing-office-hero.jpg');
-  background-size:cover;background-position:center;
-}
-.crm-page-hero h1{text-wrap:balance}
-.crm-page-intro{max-width:740px;margin:0 auto 36px;text-align:center}
-.crm-page-intro h2{margin-bottom:14px;text-wrap:balance}
-.crm-page-intro .lede{color:var(--muted)}
-.crm-page-grid{display:grid;gap:24px}
-.crm-page-three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.crm-page-two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.crm-page-card{
-  display:flex;flex-direction:column;border:1px solid var(--line);border-top:4px solid var(--amber);
-  border-radius:10px;padding:26px;background:#fff;
-}
-.crm-page-card h3{margin-bottom:12px}
-.crm-page-card p{margin-bottom:18px}
-.crm-page-card .link-amber,.crm-page-example{margin-top:auto}
-.crm-page-example{
-  display:grid;gap:4px;padding:12px 14px;border-radius:6px;background:#f5f7f9;
-  font:500 13px/1.5 'Inter',sans-serif;
-}
-.crm-page-example strong{color:var(--navy)}
-.crm-page-stages{list-style:none}
-.crm-page-stages .crm-page-card{padding:28px}
-.crm-page-stage-number{display:block;color:var(--amber);font:800 20px/1.2 'Inter',sans-serif;margin-bottom:16px}
-.crm-page-outcome{
-  display:flex;align-items:center;gap:14px;margin-top:20px;padding:16px 20px;
-  border-radius:8px;background:var(--navy);color:#fff;
-}
-.crm-page-outcome .crm-page-step{
-  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;flex:none;
-  background:var(--amber);color:var(--navy);font:800 13px/1 'Inter',sans-serif;
-}
-.crm-page-outcome strong{font:700 15px/1.4 'Inter',sans-serif}
-.crm-page-outcome p{font-size:15px;margin-top:2px}
-.crm-page-note{margin-top:16px;text-align:center;color:var(--muted);font:500 13px/1.5 'Inter',sans-serif}
-.crm-page-marketing{background:var(--cream)}
-.crm-page-capabilities{background:#f5f7f9}
-.crm-page-capabilities-grid{grid-template-columns:repeat(4,minmax(0,1fr));text-align:center}
-.crm-page-capability-icon{
-  display:grid;place-items:center;width:76px;height:76px;margin:0 auto 12px;
-  border-radius:50%;background:var(--amber);
-}
-.crm-page-capabilities-grid h3{font-size:20px;min-height:2.2em;margin-bottom:12px;text-wrap:balance}
-.crm-page-capabilities-grid p{font-size:16px}
-@media(max-width:960px){
-  .crm-page-capabilities-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
-}
-@media(max-width:520px){
-  .crm-page-capabilities-grid{grid-template-columns:1fr}
-  .crm-page-capabilities-grid h3{min-height:0}
-}
-.crm-page-marketing-grid{
-  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;
-}
-.crm-planner-preview{min-width:0}
-.crm-planner-screen{
-  display:grid;grid-template-columns:108px minmax(0,1fr);min-height:342px;
-  border:8px solid #17232f;border-radius:14px;background:#f5f7fa;
-  box-shadow:0 16px 30px #18334d24;overflow:hidden;
-  color:var(--navy);font:500 11px/1.4 'Inter',sans-serif;
-}
-.crm-planner-base{
-  height:10px;margin:0 -7px;border-radius:0 0 45% 45%;
-  background:linear-gradient(#e5eaf0,#a9b6c4 58%,#7f90a1);
-}
-.crm-planner-sidebar{display:flex;flex-direction:column;gap:7px;padding:14px 8px;background:linear-gradient(150deg,#142b46,#26486a);color:#fff}
-.crm-planner-sidebar strong{padding:0 5px 5px;font-size:12px}
-.crm-planner-sidebar span{padding:5px;border-radius:4px}
-.crm-planner-account{background:#ffffff1a;margin-bottom:7px}
-.crm-planner-current{background:#ffffff26;font-weight:700}
-.crm-planner-main{min-width:0}
-.crm-planner-top,.crm-planner-title,.crm-planner-period{display:flex;align-items:center;gap:12px}
-.crm-planner-top,.crm-planner-title{padding:9px 12px;background:#fff;border-bottom:1px solid #dce2eb}
-.crm-planner-top strong{font-size:12px}
-.crm-planner-top span:first-of-type{color:#2356a3}
-.crm-planner-title,.crm-planner-period{justify-content:space-between}
-.crm-planner-title strong{font-size:13px}
-.crm-planner-tabs{display:flex;gap:2px;border:1px solid #dce2eb;border-radius:6px;padding:2px}
-.crm-planner-tabs button{
-  border:0;border-radius:4px;background:#fff;color:#284765;cursor:pointer;
-  min-height:30px;padding:4px 8px;font:700 11px/1.3 'Inter',sans-serif;
-}
-.crm-planner-tabs button[aria-selected="true"]{background:#e5effe;color:#184a9c}
-.crm-planner-tabs button:focus-visible,.crm-planner-panel:focus-visible{outline:2px solid #2356a3;outline-offset:-2px}
-.crm-planner-panel{padding:12px}
-.crm-planner-period{margin-bottom:8px;font:700 11px/1.4 'Inter',sans-serif}
-.crm-planner-period span{color:#506479;font-weight:500}
-.crm-planner-table{width:100%;border-collapse:collapse;background:#fff}
-.crm-planner-table th,.crm-planner-table td{padding:9px 5px;border:1px solid #dce2eb;text-align:left;vertical-align:middle}
-.crm-planner-table thead{background:#edf1f7}
-.crm-planner-status{display:inline-block;padding:2px 5px;border-radius:4px;background:#e8f0fd;color:#204e8d;font-size:10px}
-.crm-planner-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid #dce2eb;background:#fff}
-.crm-planner-week>div{min-width:0;min-height:126px}
-.crm-planner-week>div+div{border-left:1px solid #dce2eb}
-.crm-planner-week b{display:block;padding:5px 2px;text-align:center;background:#edf1f7}
-.crm-planner-week time{display:block;padding:5px 4px;text-align:right}
-.crm-planner-event{display:block;margin:2px;padding:4px 2px;border-radius:4px;background:#e5effe;color:#184a9c;overflow-wrap:anywhere;font-size:10px}
-.crm-planner-preview figcaption{margin-top:12px;text-align:center;color:var(--muted);font:500 13px/1.5 'Inter',sans-serif}
-@media(max-width:900px){.crm-planner-preview{width:100%;max-width:660px;margin:auto}}
-@media(max-width:520px){
-  .crm-planner-screen{grid-template-columns:1fr;border-width:5px;min-height:310px}
-  .crm-planner-sidebar{display:none}
-  .crm-planner-top,.crm-planner-title,.crm-planner-panel{padding-left:8px;padding-right:8px}
-  .crm-planner-tabs button{min-height:40px}
-}
-.crm-page-marketing-points{display:grid;gap:20px}
-.crm-page-marketing-points>div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
-.crm-page-marketing-points>div+div{padding-top:16px;border-top:1px solid #ded6c7}
-.crm-page-marketing-points svg{width:26px;height:26px;color:var(--navy);margin-top:1px}
-.crm-page-marketing-points h3{font-size:clamp(19px,2vw,23px);margin-bottom:8px}
-.crm-page-roadmap{margin-top:24px;background:#f5f7f9;border:1px solid var(--line);border-radius:10px}
-.crm-page-roadmap summary{
-  display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;padding:14px 20px;
-  border-radius:9px;color:var(--navy);font:700 16px/1.4 'Inter',sans-serif;
-}
-.crm-page-roadmap summary::-webkit-details-marker{display:none}
-.crm-page-roadmap summary:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
-.crm-page-roadmap summary .development-badge{margin:0}
-.crm-page-roadmap summary::after{
-  content:"";width:8px;height:8px;flex:none;margin:0 4px 4px auto;
-  border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);
-}
-.crm-page-roadmap[open] summary::after{transform:rotate(225deg);margin-bottom:0}
-.crm-page-roadmap-content{padding:0 20px 20px}
-.crm-page-roadmap-content ul{padding-left:20px;display:grid;gap:8px}
-@media(max-width:900px){
-  .crm-page-marketing-grid{grid-template-columns:1fr;gap:24px}
-  .crm-page-grid{gap:16px}
-  .crm-page-card{padding:20px}
-}
-@media(max-width:700px){
-  .crm-page-three,.crm-page-two{grid-template-columns:1fr}
-  .hero-dark.crm-page-hero{
-    padding:62px 0 72px;background-position:86% center;
-    background-image:linear-gradient(#0d223895,#0d2238a6),url('images/crm-roofing-office-hero.jpg');
-  }
-}
-@media(max-width:460px){
-  .nav-inner{gap:12px}
-  .nav-cta{display:none}
-  .nav-toggle{margin-left:auto}
-  .btn-lg{padding:16px 22px;font-size:15px}
-  .crm-page-roadmap summary{flex-wrap:wrap}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+<html data-gain-street-release="1.3.19" lang="en-US">
+<head>
+<meta charset="utf-8"/><meta content="index,follow,max-image-preview:large" name="robots"/>
+<title>Marketing CRM for Contractors | Gain Street</title>
+<meta content="See how your team can track inquiries, assign follow-ups and use a shared sales pipeline. Compare the US$97 CRM with the US$197 website and CRM bundle." name="description"/>
+<link href="https://gainstreetstrategy.com/crm.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Gain Street Strategy" property="og:site_name"/>
+<meta content="https://gainstreetstrategy.com/crm.html" property="og:url"/>
+<meta content="Marketing CRM for Contractors | Gain Street" property="og:title"/>
+<meta content="See how your team can track inquiries, assign follow-ups and use a shared sales pipeline. Compare the US$97 CRM with the US$197 website and CRM bundle." property="og:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" property="og:image"/>
+<meta content="1735" property="og:image:width"/>
+<meta content="907" property="og:image:height"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Marketing CRM for Contractors | Gain Street" name="twitter:title"/>
+<meta content="See how your team can track inquiries, assign follow-ups and use a shared sales pipeline. Compare the US$97 CRM with the US$197 website and CRM bundle." name="twitter:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" name="twitter:image"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." name="twitter:image:alt"/>
+<script id="gs-page-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gainstreetstrategy.com/#organization","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/"},{"@type":"WebSite","@id":"https://gainstreetstrategy.com/#website","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/","publisher":{"@id":"https://gainstreetstrategy.com/#organization"}},{"@type":"Service","@id":"https://gainstreetstrategy.com/crm.html#service","name":"Marketing CRM for Contractors","serviceType":"Marketing CRM for Contractors","url":"https://gainstreetstrategy.com/crm.html","provider":{"@id":"https://gainstreetstrategy.com/#organization"}},{"@type":"BreadcrumbList","@id":"https://gainstreetstrategy.com/crm.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gainstreetstrategy.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://gainstreetstrategy.com/services/"},{"@type":"ListItem","position":3,"name":"Gain Street CRM","item":"https://gainstreetstrategy.com/crm.html"}]},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/crm.html#webpage","url":"https://gainstreetstrategy.com/crm.html","name":"Marketing CRM for Contractors | Gain Street","description":"See how your team can track inquiries, assign follow-ups and use a shared sales pipeline. Compare the US$97 CRM with the US$197 website and CRM bundle.","inLanguage":"en-US","isPartOf":{"@id":"https://gainstreetstrategy.com/#website"},"mainEntity":{"@id":"https://gainstreetstrategy.com/crm.html#service"},"breadcrumb":{"@id":"https://gainstreetstrategy.com/crm.html#breadcrumbs"}}]}</script>
+<link href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgNTE4Ij4KICA8Y2lyY2xlIGN4PSIyNjAiIGN5PSIyNTkiIHI9IjI2MCIgZmlsbD0iIzFBM0E1QyIvPgogIDxnIGZpbGw9IiNmZmYiPgogICAgPHBhdGggZD0iTTQ0My45LDQzMC44Yy05OS40LDEwNi40LTI2Ni40LDEwNi45LTM2Ni4zLDIuNUMyOC41LDM4MS44LDMuNCwzMTIuMSw4LjQsMjQxLjUsMTUuMSwxNDUuOCw3NS44LDYyLjQsMTY0LjUsMjZjMjMuMi05LjUsNDcuMy0xNS42LDcyLjgtMTcuNnM0My43LS45LDYyLjYsMi4yYzExNC4zLDE4LjYsMjAxLjUsMTEyLjYsMjEwLjgsMjI4LjEsNS43LDcwLjQtMTgsMTM5LjktNjYuNywxOTJaTTI0Mi41LDE0NC4ybDQ3LjksMTE1aDcuM2wtLjgtMTE0LjdoMjcuMnMuNCwxMTQuNy40LDExNC43aDE3LjZjMCwwLC40LTExNC45LjQtMTE0LjloMjcuMmMwLDAsNDYuNSw3Mi4zLDQ4LjYsNzQuOC0uMy0zLjEsMC03NC43LDAtNzQuN2gyNy40YzAsMCwuMywxMTQuNy4zLDExNC43aDQ4LjhjLjQtMTEuMy0uMy0yMS4zLTEuNy0zMS45LTE0LjktMTA5LjgtMTA1LjEtMTk0LjctMjE1LjYtMjAzLTEyLDAtMjQuMS0uOC0zNS45LDBDMTE4LjgsMzMuNSwyNC4yLDEzNi41LDI0LDI1OS4xbDUyLjUuMmMyLjMsMCw1LjIsMCw3LjMsMCwwLDAtNi43LTQuNi0xMS40LTkuNS0xMi40LTEzLjEtMTgtMjguOC0xNy45LTQ2LjcuMi0yOC40LDE5LTU0LjYsNDcuMy01OS44LDIxLjctNCw0My4zLDIuMSw1Ny45LDE5LjItNS43LDYuOS0xMS4zLDEyLjktMTcuNywxOS43LTYuMy05LjktMTUuNC0xNC45LTI1LjYtMTUuMy0xMC4zLS40LTE5LjcsNS4xLTI1LjYsMTQuMS05LjcsMTUtOS4zLDM0LjUsMS4xLDQ4LjgsOS42LDEzLjMsMjYuNCwxNi4zLDM5LjgsNy4yczEwLjItMTAuMyw5LjEtMTcuN2wtMjYuOS0uMy0uMi0yMC45aDU1LjFjMCw5LC41LDE3LjQtLjMsMjYuMS0xLjEsMTMuNi04LjUsMjUtMTguOSwzMi42cy00LjYsMi42LTQuNiwyLjZjMCwwLDE5LjQuNCwyNS42LjIsMS41LTMuNSwyLjMtNC42LDQuNS0xMC4ybDQyLjItMTA0LjgsMjQuOS0uMlpNMjQ0LDIxNi40bC0xMy43LTM1LjhjLTIsMS43LTEzLjUsMzYuMS0xMy41LDM2LjFsMjcuMi0uNFpNNDE0LjQsMjU5LjFsLTQ0LjMtNjkuNHY2OS40YzAsMCw0NC4zLDAsNDQuMywwWk0yNjAuMywyNTlsLTYuNy0xOC4xaC00Ni4zcy02LjcsMTguMy02LjcsMTguM2w1OS43LS4yWk0xMDUuMywzNjMuOWM5LjktMy45LDE0LjUtMTEuOCwxNi4yLTIxLjdzLTEuNy0xNS42LTcuOC0yMWMtMTQuMS0xMi4zLTM2LTEzLjgtMzIuNS0yNC40czIxLjEtNC42LDI5LjEuNWw4LjUtMTYuNmMtMTYuNS0xMi00My43LTEzLjQtNTUuMSw1LjZzLTMsMjguMiwxMCwzNS4xbDIwLjEsMTAuNmMzLjMsMS43LDUuMiw2LDQuMiw5LjEtMi4yLDYuOS0xMyw3LjktMTguMSw2cy0xMS4xLTUuMy0xNy4yLTkuMmMtMy44LDUuMi03LjIsMTAuOC0xMC41LDE3LjQsMTUsMTIuMiwzNC41LDE1LjgsNTMsOC41Wk0zMjkuMiwzMjlsLS4zLTE4LjctMjkuOS0uMi40LTE4LjFoMzAuNmMwLDAsMC0xOCwwLTE4bC01MiwuMnY5MS44Yy4xLDAsNTEuOS0uMSw1MS45LS4xdi0xOC42Yy0uMSwwLTMwLjgtLjMtMzAuOC0uM3YtMTcuNnMzMC4xLS4yLDMwLjEtLjJaTTM5My45LDMyOXYtMTguNmMwLDAtMzAuMS0uNC0zMC4xLS40di0xOHMzMS4yLDAsMzEuMiwwdi0xNy44YzAsMC01Mi44LS4yLTUyLjgtLjJ2OTEuOWMwLDAsNTIuOS0uMSw1Mi45LS4xdi0xOC43Yy0uMSwwLTMxLjItLjItMzEuMi0uMnYtMTcuN3MzMC4xLS4yLDMwLjEtLjJaTTQ0NCwzNjUuNnYtNzMuM2MwLDAsMjEuNC0uMSwyMS40LS4xbC4yLTE4aC02NC4ycy4xLDE3LjYuMSwxNy42aDIxLjRjMCwuMS4yLDc0LC4yLDc0bDIwLjktLjJaTTE2OC41LDMwOS44YzAtNi4zLS4yLTExLjcsMC0xNy44bDIxLjQtLjJ2LTE3LjhjMCwwLTY0LjUsMC02NC41LDB2MTcuNmMwLDAsMjEuNy43LDIxLjcuN3Y3My4zYzAsMCwyMS40LjEsMjEuNC4xdi01NlpNMjczLjQsMzY1LjNsLTMwLjctMzcuMWMzLjUtMi41LDcuMy00LjEsMTAtNi43LDkuMy05LjEsMTEuMS0yNC4yLDQuMi0zNS40cy0xMi0xMS44LTE5LjgtMTEuOWwtMzkuMS0uMnY5MS43YzAsMCwyMC44LDAsMjAuOCwwbC44LTM0LjksMjcuNCwzNSwyNi40LS41Wk00MjAuOCw0MzAuOGMxMi43LTEyLDI0LjQtMjQuNCwzMy43LTM5LjhINjQuNmM5LjksMTUuNCwyMS40LDI4LjIsMzMuOCwzOS45LDkwLjEsODUuMSwyMzIuMiw4NS40LDMyMi40LDBaIi8+CiAgICA8cGF0aCBkPSJNMjM4LjQsMzAzYzAsNC44LTIuMSw4LjktNy4xLDEwLjRzLTcuOC45LTEyLjIuNnYtMjIuMWM0LjEtMS44LDEyLjEtMS40LDE1LjgsMS43czMuNSw1LjgsMy41LDkuNFoiLz4KICA8L2c+Cjwvc3ZnPgo=" rel="icon" type="image/svg+xml"/>
+<meta content="#faf3e6" name="theme-color"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 </style>
-<link rel="stylesheet" href="crm-expanded.css?v=20261105">
-<link rel="stylesheet" href="crm-review-brand.css?v=20261105">
-<link rel="stylesheet" href="service-pages.css">
-<link rel="stylesheet" href="site-footer.css">
-<link rel="preload" as="font" href="home-montserrat.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261216">
-<script src="site.js?v=20261216" defer></script>
-<noscript><style>.gs-menu{display:none}.gs-head{position:static}.gs-bar{flex-wrap:wrap;padding:10px 0}.gs-links{position:static;display:flex;flex-wrap:wrap;box-shadow:none;padding:0;gap:8px 16px}.gs-links a{padding:6px 0}</style></noscript>
-<link rel="canonical" href="https://gainstreetstrategy.com/crm.html">
-<meta property="og:url" content="https://gainstreetstrategy.com/crm.html">
-</head>
-<body>
-<a class="gs-skip" href="#main">Skip to content</a>
-<header class="gs-head">
-  <div class="gs-bar">
-    <a class="gs-brand" href="index.html" aria-label="Gain Street Strategy home"><img src="images/gss-horizontal-logo.svg" width="215" height="43" alt="Gain Street Strategy"></a>
-    <button type="button" class="gs-menu" aria-controls="gs-links" aria-expanded="false" aria-label="Open menu">Menu<span aria-hidden="true"></span></button>
-    <nav class="gs-links" id="gs-links" aria-label="Main navigation">
-      <a href="services.html">Services</a>
-      <a href="websites.html">Websites</a>
-      <a href="branding.html">Branding</a>
-      <a href="services.html#marketing">Marketing</a>
-      <a href="crm.html" aria-current="page">CRM</a>
-      <a href="results.html">Our work</a>
-      <a href="about.html">About</a>
-      <a class="gs-login" href="https://app.gainstreet.ca/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5M3 12h12m-5-5 5 5-5 5"/></svg>CRM Login</a>
-      <a href="contact.html" class="gs-mobile-only">Contact</a>
-    </nav>
-    <a class="gs-action" href="contact.html?from=crm#book-a-call">Book a demo</a>
-  </div>
-</header>
-
-<section id="crm-page">
-
-  <!-- Site nav repeats -->
-
-
-  <main id="main" tabindex="-1" class="service-page">
-    <section class="hero-dark crm-page-hero" aria-labelledby="crm-page-heading">
-      <div class="container center">
-        <span class="eyebrow">Gain Street CRM</span>
-        <h1 id="crm-page-heading">Know who needs <span class="amber-mark">a call back.</span></h1>
-        <p class="lede">Keep new requests, inspection dates and open quotes in one place. Your roofing or construction team can see who’s handling each lead and what happens next.</p>
-        <div class="hero-actions">
-          <a href="contact.html?from=crm#book-a-call" class="btn btn-lg">Book a free CRM demo <span aria-hidden="true">→</span></a>
-          <a href="#gain-street-crm" class="link-secondary">See how it works <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-    </section>
-
-    <nav class="service-jump" aria-label="Explore Gain Street CRM">
-      <div class="container">
-        <a href="#gain-street-crm">Lead tracking</a>
-        <a href="#social-planning">Social planner</a>
-        <a href="#connected-workspace">Setup &amp; support</a>
-        <a href="#crm-capabilities">All features</a>
-      </div>
-    </nav>
-
-    <section class="section" id="gain-street-crm" aria-labelledby="crm-workflow-heading">
-      <div class="container">
-        <div class="crm-page-intro">
-          <span class="eyebrow">How it works</span>
-          <h2 id="crm-workflow-heading">From a leak report to a signed contract.</h2>
-          <p class="lede">A property manager reports a warehouse leak on your website. Here’s how your team could handle that request.</p>
-        </div>
-        <ol class="crm-page-grid crm-page-three crm-page-stages" role="list">
-          <li class="crm-page-card">
-            <span class="crm-page-stage-number" aria-hidden="true">01</span>
-            <h3>Log the request</h3>
-            <p>A connected form adds the leak report and the property manager’s contact details to your sales pipeline.</p>
-            <div class="crm-page-example"><strong>New request</strong><span>Warehouse roof leak · Website form</span></div>
-          </li>
-          <li class="crm-page-card">
-            <span class="crm-page-stage-number" aria-hidden="true">02</span>
-            <h3>Assign the follow-up</h3>
-            <p>Assign the request to a teammate and set a reminder to call about an inspection.</p>
-            <div class="crm-page-example"><strong>Follow-up assigned</strong><span>Jamie · Call the property manager</span></div>
-          </li>
-          <li class="crm-page-card">
-            <span class="crm-page-stage-number" aria-hidden="true">03</span>
-            <h3>Track the quote</h3>
-            <p>After the inspection, record when you sent the quote. Keep it on your follow-up list until you hear back.</p>
-            <div class="crm-page-example"><strong>Quote sent</strong><span>Awaiting customer response</span></div>
-          </li>
-        </ol>
-        <div class="crm-page-outcome">
-          <span class="crm-page-step" aria-hidden="true">✓</span>
-          <div><strong>Signed contract</strong><p>When the customer signs, mark the job as won so the team knows the repair can go ahead.</p></div>
-        </div>
-        <p class="crm-page-note">This example uses a fictional customer and sample data.</p>
-      </div>
-    </section>
-
-    <section class="section crm-page-marketing" id="social-planning" aria-labelledby="crm-marketing-heading">
-      <div class="container">
-        <div class="crm-page-intro">
-          <span class="eyebrow">Marketing tools</span>
-          <h2 id="crm-marketing-heading">Plan a week of posts around your jobs.</h2>
-        </div>
-        <div class="crm-page-marketing-grid">
-          <figure class="crm-planner-preview">
-            <div class="crm-planner-screen">
-              <div class="crm-planner-sidebar" aria-hidden="true">
-                <strong>Gain Street CRM</strong>
-                <span class="crm-planner-account">Sample Roofing Co.</span>
-                <span>Dashboard</span>
-                <span>Leads &amp; Follow-up</span>
-                <span class="crm-planner-current">Marketing</span>
-                <span>Content &amp; Brand</span>
-                <span>Reviews &amp; Results</span>
-              </div>
-              <div class="crm-planner-main">
-                <div class="crm-planner-top"><strong>Marketing</strong><span>Social Planner</span><span>Emails</span></div>
-                <div class="crm-planner-title">
-                  <strong>Social Planner</strong>
-                  <div class="crm-planner-tabs" role="tablist" aria-label="Social Planner views">
-                    <button type="button" role="tab" id="crm-planner-list-tab" aria-controls="crm-planner-list" aria-selected="true">List</button>
-                    <button type="button" role="tab" id="crm-planner-calendar-tab" aria-controls="crm-planner-calendar" aria-selected="false" tabindex="-1">Calendar</button>
-                  </div>
-                </div>
-                <div class="crm-planner-panel" id="crm-planner-list" role="tabpanel" aria-labelledby="crm-planner-list-tab" tabindex="0">
-                  <p class="crm-planner-period">Scheduled posts <span>Nov 22–28, 2026</span></p>
-                  <table class="crm-planner-table" aria-label="Sample scheduled posts">
-                    <thead><tr><th scope="col">Caption</th><th scope="col">Status</th><th scope="col">Date</th><th scope="col">Social</th></tr></thead>
-                    <tbody>
-                      <tr><th scope="row">Thanksgiving message</th><td><span class="crm-planner-status">Scheduled</span></td><td>Nov 26</td><td>Facebook</td></tr>
-                      <tr><th scope="row">Project spotlight</th><td><span class="crm-planner-status">Scheduled</span></td><td>Nov 27</td><td>LinkedIn</td></tr>
-                      <tr><th scope="row">Roof maintenance tips</th><td><span class="crm-planner-status">Scheduled</span></td><td>Nov 28</td><td>Facebook + LinkedIn</td></tr>
-                    </tbody>
-                  </table>
-                </div>
-                <div class="crm-planner-panel" id="crm-planner-calendar" role="tabpanel" aria-labelledby="crm-planner-calendar-tab" tabindex="0" hidden>
-                  <p class="crm-planner-period">Week view <span>Nov 22–28, 2026</span></p>
-                  <div class="crm-planner-week" aria-label="Sample weekly calendar">
-                    <div><b>Sun</b><time datetime="2026-11-22">22</time></div>
-                    <div><b>Mon</b><time datetime="2026-11-23">23</time></div>
-                    <div><b>Tue</b><time datetime="2026-11-24">24</time></div>
-                    <div><b>Wed</b><time datetime="2026-11-25">25</time></div>
-                    <div><b>Thu</b><time datetime="2026-11-26">26</time><span class="crm-planner-event">Thanksgiving</span></div>
-                    <div><b>Fri</b><time datetime="2026-11-27">27</time><span class="crm-planner-event">Project spotlight</span></div>
-                    <div><b>Sat</b><time datetime="2026-11-28">28</time><span class="crm-planner-event">Roof tips</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="crm-planner-base" aria-hidden="true"></div>
-            <figcaption>Select List or Calendar to explore the same sample posts. This preview uses fictional data.</figcaption>
-          </figure>
-          <div class="crm-page-marketing-points">
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="16" rx="2"/>
-                <path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2m-8 3h2"/>
-              </svg>
-              <div><h3>Schedule social content</h3><p>Write captions, choose channels and schedule posts while your latest project is still fresh.</p></div>
-            </div>
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 4v16h16M8 16l4-4 3 2 5-7m-4 0h4v4"/>
-              </svg>
-              <div><h3>See how people respond</h3><p>Compare likes and comments on posts. Check delivery, opens, clicks, bounces and unsubscribes on emails.</p></div>
-            </div>
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2"/>
-                <circle cx="9" cy="10" r="2"/>
-                <path d="M6 16a3 3 0 0 1 6 0m3-6h3m-3 4h3"/>
-              </svg>
-              <div><h3>Track contacts and reviews</h3><p>Tag contacts by interest and check which customers have responded to your review requests.</p></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="connected-workspace" aria-labelledby="crm-setup-heading">
-      <div class="container">
-        <div class="crm-page-intro">
-          <span class="eyebrow">Setup and support</span>
-          <h2 id="crm-setup-heading">How much CRM help do you need?</h2>
-          <p class="lede">Compare a one-time setup with monthly plans for teams that need access or ongoing support.</p>
-        </div>
-        <div class="crm-page-grid crm-page-two">
-          <article class="crm-page-card">
-            <h3>CRM Launch</h3>
-            <p>We set up one pipeline, one calendar and two simple workflows for up to five users. We import up to 500 prepared contacts and show your team how to take over. Ongoing access and support are separate.</p>
-            <a href="services.html#project-crm" class="link-amber">Explore CRM setup <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="crm-page-card">
-            <h3>Monthly CRM support</h3>
-            <p>Essentials gives up to three users a sales pipeline and a one-hour introduction. Managed includes setup for up to five users and up to 30 minutes of support each month.</p>
-            <a href="services.html#monthly-crm" class="link-amber">Compare monthly options <span aria-hidden="true">→</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-sm crm-page-capabilities" id="crm-capabilities" aria-labelledby="crm-capabilities-heading">
-      <div class="container">
-        <div class="crm-page-intro">
-          <span class="eyebrow">What’s available</span>
-          <h2 id="crm-capabilities-heading">What can your team do in the CRM?</h2>
-          <p class="lede">Features vary by plan and connected tools.</p>
-        </div>
-        <div class="crm-page-grid crm-page-capabilities-grid">
-          <article>
-            <span class="crm-page-capability-icon"><img src="images/service-icons/crm.png" width="56" height="56" alt="" loading="lazy"></span>
-            <h3>Leads and<br>sales pipeline</h3>
-            <p>See website requests, open quotes and the notes from your last conversation together.</p>
-          </article>
-          <article>
-            <span class="crm-page-capability-icon"><img src="images/service-icons/workflow.png" width="56" height="56" alt="" loading="lazy"></span>
-            <h3>Follow-ups<br>and appointments</h3>
-            <p>Assign follow-ups, schedule appointments with booking links, and automate reminders and handoffs.</p>
-          </article>
-          <article>
-            <span class="crm-page-capability-icon"><img src="images/service-icons/content.png" width="56" height="56" alt="" loading="lazy"></span>
-            <h3>Social and<br>email marketing</h3>
-            <p>Schedule social posts and use templates, email sequences, and contact tags to reach the right audience.</p>
-          </article>
-          <article>
-            <span class="crm-page-capability-icon"><img src="images/service-icons/search.png" width="56" height="56" alt="" loading="lazy"></span>
-            <h3>Reporting<br>and reputation</h3>
-            <p>Compare social and email performance and manage review requests and responses.</p>
-          </article>
-        </div>
-        <details class="crm-page-roadmap">
-          <summary><span>Planned workspace additions</span><span class="development-badge">In development</span></summary>
-          <div class="crm-page-roadmap-content">
-            <ul>
-              <li><strong>Shared files</strong> for client assets and approved materials.</li>
-              <li><strong>Design review</strong> for comments and approvals on specific versions.</li>
-              <li><strong>Direct mail</strong> for preparing postcards, reviewing recipients, and tracking campaigns.</li>
-            </ul>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section class="final-cta" aria-labelledby="crm-demo-heading">
-      <div class="container">
-        <h2 id="crm-demo-heading">See how your team could follow up.</h2>
-        <p class="lede">Tell us where leads tend to stall. In 30 minutes, we’ll walk through a sample request, assign the next call and show you how to track the quote.</p>
-        <a href="contact.html?from=crm#book-a-call" class="btn btn-lg">Book a free CRM demo <span aria-hidden="true">→</span></a>
-        <div class="phone-line">Or call <a href="tel:+12502582247">250-258-2247</a></div>
-      </div>
-    </section>
-  </main>
-
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-40d5726d6c4c3cca.css" id="wp-block-heading-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-e6562c740df6676f.css" id="wp-block-button-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-8cc1cd7fb5e0deba.css" id="wp-block-buttons-inline-css" rel="stylesheet"/>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-group-theme-inline-css">
+:where(.wp-block-group.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=/wp-includes/blocks/group/theme.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-03c064cdcd036168.css" id="wp-block-image-inline-css" rel="stylesheet"/>
+<style id="wp-block-image-theme-inline-css">
+:root :where(.wp-block-image figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme :root :where(.wp-block-image figcaption){color:hsla(0,0%,100%,.65)}.wp-block-image{margin:0 0 1em}
+/*# sourceURL=/wp-includes/blocks/image/theme.min.css */
+</style>
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=/wp-includes/blocks/post-content/style.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-0fb7e453783ae7ba.css" id="wp-block-library-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-38e54e0fbc5eb241.css" id="global-styles-inline-css" rel="stylesheet"/>
+<style id="core-block-supports-inline-css">
+.wp-container-core-navigation-is-layout-ad4f97b6{justify-content:flex-end;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link href="/wp-content/themes/gainstreet-native/assets/site.css?ver=1.0.0" id="gainstreet-native-css" media="all" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-f941517a10b54e69.css" id="gs-studio-navigation" rel="stylesheet"/><link href="/wp-content/plugins/gain-street-studio-road/public/site-6421491903c5aaa9.css" id="gs-release-style" rel="stylesheet"/></head>
+<body class="wp-singular page-template-default page page-id-78 wp-embed-responsive wp-theme-gainstreet-native">
+<div data-gs-version="1.3.18" id="gs-trail" role="banner" tabindex="-1">
+<div class="gsn-wrap">
+<a class="gsn-skip" href="#main">Skip to main content</a> <a aria-label="Gain Street home" class="gsn-logo" href="/"><img alt="Gain Street" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a> <button aria-controls="gsn-main" aria-expanded="false" id="gsn-toggle" type="button"><span aria-hidden="true" class="gsn-bars"></span><span class="gsn-toggle-text">Menu</span></button>
+<nav aria-label="Main" id="gsn-main">
+<details class="gsn-group" data-current="">
+<summary>Services<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/services/">All services<span aria-hidden="true"> →</span></a><p>Choose a service or bring your website and follow-up together.</p></div>
+<div class="gsn-col">
+<strong>Web &amp; leads</strong>
+<a class="gsn-link" href="/websites.html">Websites</a><a aria-current="page" class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing website + CRM</a> </div>
+<div class="gsn-col">
+<strong>Get found</strong>
+<a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Search &amp; SEO</a><a class="gsn-link" href="/graphic-design/">Graphic design</a> </div>
+<div class="gsn-col">
+<strong>Brand &amp; tools</strong>
+<a class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Industries<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="4">
+<div class="gsn-intro"><a class="gsn-hub" href="/industries/">All 14 industries<span aria-hidden="true"> →</span></a><p>See how an inquiry becomes a next step in your line of work.</p></div>
+<div class="gsn-col">
+<strong>Homes &amp; buildings</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a> </div>
+<div class="gsn-col">
+<strong>Trades &amp; industry</strong>
+<a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a> </div>
+<div class="gsn-col">
+<strong>Training &amp; advice</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a> </div>
+<div class="gsn-col">
+<strong>Specialists</strong>
+<a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Our work<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/results.html">View our work<span aria-hidden="true"> →</span></a><p>Explore client projects and try a sample lead journey.</p></div>
+<div class="gsn-col">
+<strong>Portfolio</strong>
+<a class="gsn-link" href="/#examples">Selected projects</a><a class="gsn-link" href="/results.html#clients">Client logos</a><a class="gsn-link" href="/roofing-websites-and-crm/#work">Roofing websites</a><a class="gsn-link" href="/results.html#work-samples">Print &amp; graphics</a> </div>
+<div class="gsn-col">
+<strong>Design</strong>
+<a class="gsn-link" href="/branding-design.html">Branding &amp; design</a><a class="gsn-link" href="/branding/#chaffee-metal-works">Chaffee Metal Works</a><a class="gsn-link" href="/results.html#client-booklets">Client booklets</a> </div>
+<div class="gsn-col">
+<strong>Interactive demos</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#quote-story">Follow a roof quote</a><a class="gsn-link" href="/roofing-websites-and-crm/#crm-tour">See the CRM</a><a class="gsn-link" href="/website-calculators/">Calculator examples</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Resources<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/resources/">The field guide<span aria-hidden="true"> →</span></a><p>Find practical answers about websites, marketing and follow-up.</p></div>
+<div class="gsn-col">
+<strong>Articles &amp; answers</strong>
+<a class="gsn-link" href="/resources/#find">Browse by topic</a><a class="gsn-link" href="/resources/#roofing-website-cost">What does a site cost?</a><a class="gsn-link" href="/resources/#roofing-estimate-request-form">What goes on a quote form?</a> </div>
+<div class="gsn-col">
+<strong>Planning tools</strong>
+<a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/websites.html#website-styles">Website styles</a> </div>
+<div class="gsn-col">
+<strong>Getting started</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#process">How setup works</a><a class="gsn-link" href="/roofing-websites-and-crm/#questions">Package questions</a><a class="gsn-link" href="/#build-package">Compare options</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Company<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/about.html">About Gain Street<span aria-hidden="true"> →</span></a><p>Meet the team behind your website and marketing.</p></div>
+<div class="gsn-col">
+<strong>Get in touch</strong>
+<a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/contact.html#book-a-call">Book a call</a><a class="gsn-link" href="/#about">Our approach</a> </div>
+<div class="gsn-col">
+<strong>Plan a project</strong>
+<a class="gsn-link" href="/website-questionnaire.html">Website brief</a><a class="gsn-link" href="/websites.html#website-prep">First ten pages</a><a class="gsn-link" href="/#build-package">Website &amp; CRM plans</a> </div>
+<div class="gsn-col">
+<strong>Pumpkin Sooper</strong>
+<a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy policy</a> </div>
+</div>
+</details>
+</nav>
+<a class="gsn-cta" href="/#build-package"><span>Compare plans</span><span>Plans</span><svg aria-hidden="true" fill="none" viewbox="0 0 22 22"><path d="M4 18 18 4M5 4h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></svg></a>
+</div>
+</div>
+<nav aria-label="Breadcrumb" class="gs-crumb"><ol><li><a class="gsn-link" href="/">Home</a></li><li><a class="gsn-link" href="/services/">Services</a></li><li><span aria-current="page">Gain Street CRM</span></li></ol></nav> <script id="gs-studio-navigation-js" src="/wp-content/plugins/gain-street-studio-road/public/site-020ac95c0f03f156.js"></script>
+<a class="skip-link screen-reader-text" href="#main" id="wp-skip-link">Skip to content</a><div class="wp-site-blocks">
+<main class="wp-block-group is-layout-flow wp-block-group-is-layout-flow" id="main"><div class="entry-content wp-block-post-content is-layout-flow wp-block-post-content-is-layout-flow">
+<section aria-labelledby="gsn-cover-title" data-edition="mobile" id="gsn-cover">
+<div class="gsn-stage">
+<div class="gsn-type">
+<p class="gsn-label">Gain Street CRM</p>
+<h1 id="gsn-cover-title">Who is calling <em>the customer back?</em></h1>
+<p class="gsn-lead">Give each inquiry an owner, a source and a next step. Keep the replies together while your crew continues using its existing estimating and job systems.</p>
+<div class="gsn-actions"><a class="gsn-link" href="/crm.html#crm-tour">Explore the CRM demo</a><a class="gsn-link" href="/crm.html#connected-workspace">Compare plans</a></div>
+</div>
+<figure class="gsn-object">
+<img alt="A phone beside message and email symbols." decoding="async" fetchpriority="high" height="1024" sizes="(max-width:700px) 100vw, (max-width:1540px) 53vw, 870px" src="/wp-content/plugins/gain-street-studio-road/art/mobile-workflow-163d532c7d.webp" srcset="/wp-content/plugins/gain-street-studio-road/art/mobile-workflow-660-b0e9fe9963.webp 660w, /wp-content/plugins/gain-street-studio-road/art/mobile-workflow-163d532c7d.webp 1536w" width="1536"/>
+<figcaption>Illustration · See the CRM demo below</figcaption> </figure>
+</div>
 </section>
-
-<footer class="gss-footer" id="site-footer">
-  <div class="footer-container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-badge"><img src="images/gss-logo-round-white.svg" width="88" height="88" loading="lazy" alt="Gain Street Strategy"></div>
-        <p class="footer-tagline">The marketing team built for the trades.<br>Serving contractors across Canada and the United States.</p>
-      </div>
-      <div>
-        <h5>Pages</h5>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Our work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5><a href="services.html">Services</a></h5>
-        <ul>
-          <li><a href="branding.html">Branding &amp; Design</a></li>
-          <li><a href="websites.html">Websites</a></li>
-          <li><a href="services.html#marketing">Marketing</a></li>
-          <li><a href="crm.html">CRM</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Contact</h5>
-        <ul>
-          <li><a href="tel:+12502582247">+1 250-258-2247</a></li>
-          <li><a href="mailto:info@gainstreetstrategy.com">info@gainstreetstrategy.com</a></li>
-          <li>Kelowna, BC</li>
-        </ul>
-        <div class="social-icons">
-          <a href="https://www.facebook.com/gainstreetstrategy/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-          <a href="https://www.instagram.com/gain.street/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="https://www.linkedin.com/company/gain-street-strategy/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© 2026 Gain Street Strategy<br>Built and managed by Gain Street Strategy</div>
-      <div class="footer-legal"><a href="mailto:info@gainstreetstrategy.com?subject=Privacy%20and%20terms%20question">Privacy and terms questions</a></div>
-    </div>
-  </div>
+<section class="wp-block-group section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group container split solution-content is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="kicker wp-block-paragraph">Gain Street CRM</p>
+<h2 class="wp-block-heading">A clearer pipeline.<br/>A simpler follow-up.</h2>
+<p class="intro wp-block-paragraph">See who has been in touch, where each opportunity stands, and what needs to happen next. Start with the way your team works, then agree the CRM setup and onboarding that fit.</p>
+<div class="wp-block-group feature-list is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group feature-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Lead and pipeline organization</h3>
+<p class="wp-block-paragraph">Keep a clear view of the people you’re speaking with and where each opportunity stands.</p>
+</div>
+</div>
+<div class="wp-block-group feature-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Follow-up workflow</h3>
+<p class="wp-block-paragraph">Discuss the reminders and communication steps your team needs.</p>
+</div>
+</div>
+<div class="wp-block-group feature-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Setup and onboarding</h3>
+<p class="wp-block-paragraph">Start with your team’s needs and how you’ll use the CRM.</p>
+</div>
+</div>
+</div>
+</div>
+<figure class="wp-block-image size-full portfolio"><img alt="Original Gain Street illustration of services and connected business tools" decoding="async" height="433" loading="lazy" src="https://gainstreetstrategy.com/wp-content/uploads/gainstreet-2026-10/images/services-line-image.webp" width="1005"/><figcaption class="wp-element-caption"></figcaption></figure>
+</div>
+</section>
+<div data-existing="78" id="gs-supplement">
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-99cf8391e573c0d4.css" rel="stylesheet"/>
+<section class="wrap section split" id="gain-street-crm"><div class="stack"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Gain Street CRM · Fictional example</p><h2>A warehouse leak <i>comes in.</i></h2><p class="lead">The form identifies the building, the issue and the person who can arrange access. The office assigns a callback. The estimator confirms an inspection before anyone promises a repair date.</p><div class="actions"><a class="btn" href="#connected-workspace">Compare CRM plans <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="#social-planning">See sample screens <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></div><div class="ac-example"><h3>Warehouse roof · Repair</h3><dl><dt>Source</dt><dd>Website request</dd><dt>Owner</dt><dd>Mia · Service desk</dd><dt>Next action</dt><dd>Confirm access with site manager</dd><dt>Follow-up</dt><dd>Tomorrow at 9 AM</dd></dl><p class="fine">Fictional lead · No contact details</p></div></section><div id="social-planning"><section aria-labelledby="crm-h" class="folio-feature crm-feature" id="crm-tour"><div class="wrap section">
+<div class="folio-head"><div><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Marketing tools · Guided example</p><h2 id="crm-h">From a quote to <em>keeping in touch.</em></h2></div>
+<p>Explore Cedar &amp; Peak’s fictional workspace. These are sample screens. Nothing is sent or posted.</p></div>
+<div data-deck="crmshow"><div aria-label="CRM examples" class="folio-selector" role="group"><button aria-controls="crmshow-email" aria-pressed="true" data-pick="email" type="button">Email campaigns</button><button aria-controls="crmshow-social" aria-pressed="false" data-pick="social" type="button">Social Planner</button><button aria-controls="crmshow-quote" aria-pressed="false" data-pick="quote" type="button">Pipeline</button></div><div class="folio-panel" id="crmshow-email">
+<figure><div data-view=""><div aria-label="Marketing Campaigns, Marketing, Emails, Campaigns. Three fictional email campaigns. Annual roof check is a draft, After the winter storms is scheduled for March 22 and a checklist was sent March 6." class="ac-frame" role="img"><div aria-hidden="true" class="ac-screen ac-email">
+<div class="ac-nav"><div>GAIN<span>STREET.</span></div><strong>Cedar &amp; Peak <span>⌄</span></strong><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Leads &amp; Follow-up</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M6 9l6 6 6-6"></path></svg>Marketing Campaigns</span><span class="ac-selected"><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M3 11l18-8-7 18-3-7zm8 3L21 3"></path></svg>Marketing</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M4 5h16v14H4zM4 9h16"></path></svg>Sites</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Content &amp; Brand</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Reviews &amp; Results</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Resources &amp; Events</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>More Tools</span></div>
+<div class="ac-main"><div class="ac-top"><b>Marketing</b><span class="">Social Planner</span><span class="ac-current">Emails</span><span>Snippets</span><span>Trigger Links</span><i>MC</i></div><div class="ac-inner"><div class="ac-head"><strong>Email marketing</strong></div>
+<div class="ac-board"><div class="ac-line"><span>Statistics</span><b>Campaigns</b><span>Templates</span></div>
+<div class="ac-head"><strong>Campaigns and Sequences</strong><span>＋ Create campaign</span></div>
+<div class="ac-table"><div class="ac-rail"><b>Email</b><span>Workflow</span><span>Bulk action</span><span>Email sequences</span></div>
+<div><div class="ac-tools"><strong>Home</strong><span>⌕   Search</span><span>Filters</span></div>
+<div class="ac-rows"><div class="ac-row ac-labels"><span>Title</span><span>Type</span><span>Last Updated</span><span>Execution date</span><span>Status</span></div><div class="ac-row"><span><i aria-hidden="true">✉</i><b>Annual roof check</b></span><span>Email</span><span>Mar 18</span><span>—</span><span><b class="ac-state ac-draft">Draft</b></span></div><div class="ac-row"><span><i aria-hidden="true">✉</i><b>After the winter storms</b></span><span>Email</span><span>Mar 16</span><span>Mar 22</span><span><b class="ac-state ac-queued">Scheduled</b></span></div><div class="ac-row"><span><i aria-hidden="true">✉</i><b>What to bring to a roof inspection</b></span><span>Email</span><span>Mar 04</span><span>Mar 06</span><span><b class="ac-state ac-done">Sent</b></span></div></div></div></div></div></div></div></div></div></div><figcaption><span>Emails · Campaigns · Sample data</span><button aria-haspopup="dialog" class="folio-grow" data-zoom="Email campaigns · Fictional CRM" type="button"><svg aria-hidden="true" class="expand" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M3 10V4h6m6 0h6v6m0 5v6h-6m-6 0H3v-6"></path></svg> Expand view</button></figcaption></figure>
+<div class="folio-word"><h3>Stay in touch after the repair.</h3><p>Mia can check which newsletter went out, save the next one as a draft and schedule a spring reminder for people who opted in.</p><p>Use an authenticated sender. Honor unsubscribes and suppress bounced or blocked addresses. Sending charges apply.</p></div></div><div class="folio-panel" hidden="" id="crmshow-social">
+<figure><div data-view=""><div aria-label="Marketing Campaigns, Marketing, Social Planner. Sample week of March 15. Two fictional posts published on Facebook and Instagram, and a Friday job photo scheduled for the connected Facebook page." class="ac-frame" role="img"><div aria-hidden="true" class="ac-screen ac-social">
+<div class="ac-nav"><div>GAIN<span>STREET.</span></div><strong>Cedar &amp; Peak <span>⌄</span></strong><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Leads &amp; Follow-up</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M6 9l6 6 6-6"></path></svg>Marketing Campaigns</span><span class="ac-selected"><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M3 11l18-8-7 18-3-7zm8 3L21 3"></path></svg>Marketing</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M4 5h16v14H4zM4 9h16"></path></svg>Sites</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Content &amp; Brand</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Reviews &amp; Results</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Resources &amp; Events</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>More Tools</span></div>
+<div class="ac-main"><div class="ac-top"><b>Marketing</b><span class="ac-current">Social Planner</span><span class="">Emails</span><span>Snippets</span><span>Trigger Links</span><i>MC</i></div><div class="ac-inner"><div class="ac-head"><strong>Social Planner</strong><span>＋ New Post</span></div>
+<div class="ac-board ac-social"><div class="ac-line"><b>Planner</b><span>Content</span><span>Statistics</span><span>Settings</span></div>
+<div class="ac-tools"><strong>Mar 15 – 21, 2027</strong><span>List</span><span class="ac-on">Calendar</span></div>
+<div class="ac-week">
+<div><b>Mon 15</b><span class="ac-post"><b><i>f</i> 9 AM</b>Winter roof check<small>Published</small></span></div>
+<div><b>Tue 16</b></div>
+<div><b>Wed 17</b><span class="ac-post ac-pic"><b><i>◎</i> 3 PM</b>Meet the crew<small>Published</small></span></div>
+<div class="ac-today"><b>Thu 18</b></div>
+<div><b>Fri 19</b><span class="ac-post"><b><i>f</i> 10 AM</b>New flashing at the lake<small>Scheduled</small></span></div>
+<div><b>Sat 20</b></div><div><b>Sun 21</b></div></div>
+<div class="ac-legend"><b>Connected pages</b><span><i>f</i> Facebook</span><span><i>◎</i> Instagram</span></div></div></div></div></div></div></div><figcaption><span>Social Planner · Calendar · Sample data</span><button aria-haspopup="dialog" class="folio-grow" data-zoom="Social Planner · Fictional CRM" type="button"><svg aria-hidden="true" class="expand" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M3 10V4h6m6 0h6v6m0 5v6h-6m-6 0H3v-6"></path></svg> Expand view</button></figcaption></figure>
+<div class="folio-word"><h3>See the week before you post.</h3><p>Mia schedules an approved job photo for Friday. The calendar shows which connected page will publish it and when.</p><p>Connect a supported business account with permission to post. Channels and formats vary. Content production is separate.</p></div></div><div class="folio-panel" hidden="" id="crmshow-quote">
+<figure><div data-view=""><div aria-label="Opportunities, Roofing leads. One fictional website request for a garage roof leak assigned to Mia Chen, with a call due tomorrow at nine." class="ac-frame" role="img"><div aria-hidden="true" class="ac-screen ac-quote">
+<div class="ac-nav"><div>GAIN<span>STREET.</span></div><strong>Cedar &amp; Peak <span>⌄</span></strong><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Leads &amp; Follow-up</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M4 4h16v12H9l-5 4z"></path></svg>Conversations</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M4 5h16v16H4zM4 9h16M8 3v4M16 3v4"></path></svg>Calendars</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M5 21v-3a7 5 0 0 1 14 0v3M9 8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path></svg>Contacts</span><span class="ac-selected"><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M4 4h16v16H4zM4 8h16M9 8v12M15 8v12"></path></svg>Opportunities</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M4 6h5v5H4zM15 13h5v5h-5zM9 8h7v5"></path></svg>Automation</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Marketing Campaigns</span><span class=""><svg aria-hidden="true" class="ac-icon" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M9 5l7 7-7 7"></path></svg>Content &amp; Brand</span></div>
+<div class="ac-main"><div class="ac-top"><b>Opportunities</b><span class="ac-current">Opportunities</span><span>Pipelines</span><i>MC</i></div><div class="ac-inner"><div class="ac-head"><strong>Opportunities</strong><span>＋ Add opportunity</span></div>
+<div class="ac-board ac-pipes"><div class="ac-tools"><strong>Roofing leads ⌄</strong><span>1 opportunity</span><span>Filters</span></div>
+<div class="ac-stages"><div><b>New inquiry · 1</b>
+<div class="ac-opp"><strong><i>SR</i> Sam R.</strong><b>Garage roof leak</b><span>Kelowna · Roof repair</span><hr/>
+<span>Source    Website quote form</span><span>Assigned to   Mia Chen</span><strong class="ac-next">Call tomorrow · 9 AM</strong></div></div>
+<div><b>Contacted · 0</b></div><div><b>Inspection · 0</b></div></div></div></div></div></div></div></div><figcaption><span>Opportunities · Roofing leads · Sample data</span><button aria-haspopup="dialog" class="folio-grow" data-zoom="Pipeline · Fictional CRM" type="button"><svg aria-hidden="true" class="expand" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M3 10V4h6m6 0h6v6m0 5v6h-6m-6 0H3v-6"></path></svg> Expand view</button></figcaption></figure>
+<div class="folio-word"><h3>Give each quote a next step.</h3><p>Sam’s request stays with Mia. The source, service and 9 AM callback are visible together, so the next shift knows who will call.</p><p>One managed lead pipeline is in the bundle. Keep estimating, production, accounting and Centerpoint job workflows in their own tools.</p></div></div></div>
+<div class="folio-disclose"><p><b>Included in the managed bundle</b> · Website inquiries, assignment and a tailored lead pipeline.</p>
+<p><b>Check before adding</b> · These samples show email campaigns and social publishing. Neither feature is confirmed with the US$197 or US$97 plan. Check account access, connected channels and usage fees first.</p></div>
+</div></section><dialog aria-labelledby="gs-view-name" class="folio-modal" id="gs-viewer"><div class="folio-tools"><h3 id="gs-view-name">Example</h3><button aria-pressed="false" id="gs-size" type="button">Zoom in</button><button autofocus="" id="gs-hide" type="button">Close ×</button></div><div aria-label="Enlarged example. Scroll to pan when zoomed." class="folio-inner" role="region" tabindex="0"></div><p>Use zoom to inspect the details. Scroll or swipe to move around.</p></dialog></div><section class="section wrap" id="connected-workspace"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Setup and support</p><h2>What would you like <i>us to manage?</i></h2><p class="lead">Review pricing in USD. We check your current access before adding paid services.</p></div><div class="add-two"><div class="add-plan"><h3>Website + managed CRM</h3>
+<p><b>US$197 a month.</b> No annual commitment. Up to 10 custom website pages included. No build fee.</p>
+<p>One quote form and one managed lead pipeline. Our target is a first website draft in hours after completed intake. You review it and confirm the domain connection before launch.</p>
+<div class="actions"><a class="btn" href="/roofing-websites-and-crm/#get-started">Compare plans <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div><p class="fine">Domain registration, renewals and metered usage cost extra.</p></div><div class="add-plan alt"><h3>Self-managed CRM</h3><p><b>US$97/month</b> on a monthly plan. One workspace, up to three users and one standard lead pipeline.</p><p>Training covers one hour. Access help covers 15 minutes each month. Website, managed setup and migration are separate.</p><div class="actions"><a class="btn" href="/roofing-websites-and-crm/#get-started">Compare plans <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div><p class="fine">Email, phone and additional tools may have separate fees.</p></div></div>
+<p class="callout"><b>Separate CRM setup example</b> · One pipeline, one compatible calendar, two simple workflows, up to five users and an import of up to 500 prepared, authorized contacts. Ongoing access and support are separate. One-time pricing remains unconfirmed.</p></section><section class="section wrap divide" id="crm-capabilities"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Availability by plan</p><h2>Connect the parts <i>you actually use.</i></h2></div><div class="add-trio"><article id="lead-record"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Leads</p><h3>Track the next call.</h3><p>The managed plan includes a tailored pipeline with up to eight stages. Two workflows can use up to five standard actions each. A supported calendar requires permission.</p></article><article id="sender-setup"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Inbox</p><h3>Use your business sender.</h3><p>Agree who can reply and verify the sending domain through its owner. Check consent, unsubscribe links, suppression and a safe test send before enabling campaigns. Delivery varies.</p></article><article id="optional-tools"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Optional connections</p><h3>Confirm what is enabled.</h3><p>Social publishing, campaign reporting and review requests depend on supported accounts and plan access. Keep work orders, production, pricing and accounting in your operating systems.</p></article></div><div class="actions"><a class="btn" href="/roofing-websites-and-crm/#quote-story">Try a fictional quote <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/roofing-websites-and-crm/#get-started">Compare plans <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></section>
+<script src="/wp-content/plugins/gain-street-studio-road/public/site-2baf54d342532082.js"></script>
+</div>
+<section class="gsn-panelbox" id="pricing">
+<div class="gsn-chapter">
+<div>
+<p class="gsn-label">Planning a CRM move</p>
+<h2>Start with a safe handoff.</h2>
+<p>Follow one example from the form to a named owner and a next task. Decide who can read, edit and export each record before anyone imports contacts.</p>
+<div class="gsn-actions"><a class="gsn-link" href="/crm.html#connected-workspace">Compare the two plans</a><a class="gsn-link" href="/roofing-websites-and-crm/#quote-story">Follow a sample lead</a></div>
+</div>
+<dl>
+<div><dt>Choose your plan</dt><dd>Self-managed CRM is US$97 a month. The managed website and CRM cost US$197 a month. No annual commitment.</dd></div><div><dt>Keep what works</dt><dd>Use the CRM for inquiries and follow-up. Keep work orders, estimating, accounting and production in the system your team already trusts.</dd></div><div><dt>Connect only what you need</dt><dd>Confirm supported calendars, user access and usage rates. Authenticate the business sender and check consent, unsubscribe and suppression settings before a test send.</dd></div> </dl>
+</div>
+</section>
+<section class="gsn-panelbox" id="estimate">
+<div class="gsn-chapter">
+<div>
+<p class="gsn-label">Before we talk</p>
+<h2>Trace a practice inquiry.</h2>
+<p>Use a fictional record to check who can view the inquiry, who replies, and when the next reminder is due.</p>
+<div class="gsn-actions"><a class="gsn-link" href="/crm.html#crm-tour">View sample screens</a><a class="gsn-link" href="/roofing-websites-and-crm/#process">See what setup covers</a></div>
+</div>
+<dl>
+<div><dt>What to prepare</dt><dd>Your company name, the service you want to promote, where you work and who should receive an inquiry.</dd></div><div><dt>Keep private details out</dt><dd>Use approved public materials. Keep customer records, passwords, payment details and access codes out of a project brief.</dd></div><div><dt>Ask about this service</dt><dd>Compare all three plans, then book a call to discuss your options.</dd></div> </dl>
+</div>
+</section>
+</div></main>
+</div>
+<footer aria-label="Gain Street site directory" id="gs-directory">
+<div class="gsn-inside">
+<div class="gsn-frontline">
+<div><span class="gsn-town">Kelowna, British Columbia</span><p>Gain Street <em>Strategy</em></p></div>
+<a class="gsn-build" href="/#build-package">Compare plans ↗</a> </div>
+<nav aria-label="All pages" class="gsn-index">
+<div><strong>Services</strong>
+<a class="gsn-link" href="/services/">All services</a><a class="gsn-link" href="/websites.html">Managed websites</a><a aria-current="page" class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Local SEO</a><a class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/graphic-design/">Graphic design</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a></div>
+<div><strong>Industries</strong>
+<a class="gsn-link" href="/industries/">All 14 industries</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a><a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a></div>
+<div><strong>More industries</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a><a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a></div>
+<div><strong>Explore</strong>
+<a class="gsn-link" href="/results.html">Our work</a><a class="gsn-link" href="/resources/">The field guide</a><a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/about.html">About Gain Street</a><a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/">Home</a></div>
+</nav>
+<div class="gsn-utils"><span>Pumpkin Sooper</span><a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy</a></div>
+<div class="gsn-base">
+<span>© 2026 Gain Street Strategy</span>
+<a class="gsn-link" href="/contact.html#review-privacy">Privacy &amp; service terms</a> <a class="gsn-top" href="#main">Back to top ↑</a>
+</div>
+</div>
 </footer>
-
-<script>
-(() => {
-  const tabs = [...document.querySelectorAll('.crm-planner-tabs [role="tab"]')];
-
-  function selectTab(selected) {
-    for (const tab of tabs) {
-      const active = tab === selected;
-      tab.setAttribute('aria-selected', String(active));
-      tab.tabIndex = active ? 0 : -1;
-      document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
-    }
-  }
-
-  tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => selectTab(tab));
-    tab.addEventListener('keydown', event => {
-      const nextIndex = {
-        ArrowLeft: (index - 1 + tabs.length) % tabs.length,
-        ArrowRight: (index + 1) % tabs.length,
-        Home: 0,
-        End: tabs.length - 1
-      }[event.key];
-      if (nextIndex === undefined) return;
-      event.preventDefault();
-      selectTab(tabs[nextIndex]);
-      tabs[nextIndex].focus();
-    });
-  });
-})();
-</script>
-</body>
+<script id="gainstreet-native-js" src="/wp-content/themes/gainstreet-native/assets/site.js?ver=1.0.0"></script>
+<script id="gs-journey" src="/wp-content/plugins/gain-street-studio-road/public/site-43acf2dcafe7bf71.js"></script></body>
 </html>

@@ -1,1313 +1,941 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<script>document.documentElement.classList.add('js');</script>
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roofing Websites, Marketing &amp; CRM Services | Gain Street Strategy</title>
-<meta name="description" content="Get a roofing website built and managed for $97/month. Explore branding, search, advertising and CRM services for roofing and construction companies.">
-<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<meta property="og:title" content="Roofing Websites, Marketing &amp; CRM Services | Gain Street Strategy">
-<meta property="og:description" content="Get a roofing website built and managed for $97/month. Explore branding, search, advertising and CRM services for roofing and construction companies.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://gainstreetstrategy.com/images/services-line-image.webp">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-<style>
-/* =====================================================
-   GAIN STREET STRATEGY — BRAND TOKENS
-   Matches the "what we do" Canva reference file.
-   Swap these in GHL theme settings or color picker.
-   ===================================================== */
-:root{
-  --navy:    #1A3A5C;   /* primary dark */
-  --amber:   #FFB703;   /* accent (highlights, NOT buttons) */
-  --red:     #AA0033;   /* deep red — BUTTONS ONLY */
-  --red-dark:#8a0029;   /* button hover */
-  --cream:   #FAEEDA;   /* warm off-white accent bg */
-  --text:    #333333;
-  --muted:   #6B7280;
-  --line:    #E5E7EB;
-  --bg:      #FFFFFF;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Lora',Georgia,serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.55;
-  font-size:17px;
-  -webkit-font-smoothing:antialiased;
-}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-
-/* ================ TYPOGRAPHY ================ */
-h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-0.01em;line-height:1.1;color:var(--navy)}
-h1{font-size:clamp(40px,5.5vw,64px);font-weight:900;line-height:1.05}
-h2{font-size:clamp(30px,3.6vw,44px)}
-h3{font-size:clamp(22px,2.2vw,28px);font-weight:700}
-h4{font-size:18px;font-weight:700}
-p{font-size:17px;font-family:'Lora',Georgia,serif}
-.lede{font-size:20px;color:var(--text);line-height:1.5;font-family:'Lora',Georgia,serif}
-
-/* ================ LAYOUT UTILITIES ================ */
-.container{max-width:1200px;margin:0 auto;padding:0 24px}
-.section{padding:96px 0}
-.section-sm{padding:64px 0}
-.section-tight{padding:48px 0}
-.center{text-align:center}
-.eyebrow{
-  display:inline-block;
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--navy);background:var(--amber);
-  padding:6px 14px;border-radius:4px;margin-bottom:20px;
-}
-.eyebrow.on-dark{color:var(--navy);background:var(--amber)}
-.eyebrow.subtle{background:transparent;color:var(--muted);padding:0;margin-bottom:12px}
-.amber-mark{color:var(--amber)}
-.amber-underline{
-  background:linear-gradient(transparent 65%,var(--amber) 65%);
-  padding:0 4px;
-}
-
-/* ================ BUTTONS (deep red only) ================ */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  background:var(--red);color:#fff;
-  padding:16px 28px;border-radius:6px;border:none;
-  font-family:'Inter',sans-serif;font-weight:700;font-size:16px;
-  cursor:pointer;transition:.15s;letter-spacing:0.01em;
-}
-.btn:hover{background:var(--red-dark);transform:translateY(-1px)}
-.btn-lg{padding:20px 36px;font-size:17px}
-.btn-arrow::after{content:"→";font-weight:700}
-.chk{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:18px;height:18px;border-radius:50%;border:1.5px solid #fff;
-  font-size:11px;font-weight:900;flex-shrink:0;
-}
-.link-secondary{
-  display:inline-flex;align-items:center;gap:6px;
-  color:#fff;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-}
-.link-amber{
-  color:var(--navy);font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-  display:flex;align-items:center;gap:6px;
-  width:fit-content;
-}
-
-/* ================ NAV ================ */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:var(--bg);border-bottom:1px solid var(--line);
-}
-.nav-inner{
-  max-width:1200px;margin:0 auto;padding:18px 24px;
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-}
-.logo{
-  display:flex;align-items:center;gap:10px;
-  font-family:'Montserrat',sans-serif;font-weight:800;font-size:22px;
-  color:var(--navy);letter-spacing:-0.01em;line-height:1;
-}
-.logo img{height:36px;width:auto;display:block}
-.logo .gain{color:var(--amber)}
-.logo .street{color:var(--navy)}
-.logo .dot{color:var(--amber)}
-.nav-links{display:flex;align-items:center;gap:32px;list-style:none;margin-left:auto;margin-right:32px}
-.nav-links a{font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text);transition:.15s}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom:2px solid var(--amber);padding-bottom:4px}
-.nav-cta{padding:12px 22px;font-size:14px;white-space:nowrap;flex-shrink:0}
-
-/* ---- Services dropdown ---- */
-.nav-dropdown{position:relative}
-.nav-dropdown-trigger{display:inline-flex;align-items:center;gap:5px;cursor:default}
-.nav-dropdown-trigger svg{width:11px;height:11px;transition:.15s;flex-shrink:0}
-.nav-dropdown:hover .nav-dropdown-trigger svg{transform:rotate(180deg)}
-.nav-dropdown-menu{
-  position:absolute;top:100%;left:50%;transform:translateX(-50%);
-  background:#fff;border:1px solid var(--line);border-radius:8px;
-  box-shadow:0 16px 36px rgba(20,30,45,0.14);
-  min-width:200px;padding:8px;list-style:none;
-  opacity:0;visibility:hidden;pointer-events:none;
-  transition:opacity .15s;
-  z-index:60;
-}
-.nav-dropdown:hover .nav-dropdown-menu,
-.nav-dropdown:focus-within .nav-dropdown-menu{opacity:1;visibility:visible;pointer-events:auto}
-.nav-dropdown-menu li{padding:0}
-.nav-dropdown-menu a{
-  display:block;padding:10px 14px;border-radius:6px;font-size:14px;font-weight:600;color:var(--text);
-  border:none;box-shadow:none;outline:none;
-}
-.nav-dropdown-menu a:hover{background:var(--cream);color:var(--navy)}
-.nav-dropdown-menu a:focus-visible{outline:2px solid var(--navy);outline-offset:-2px}
-.nav-dropdown-menu a.active{color:var(--navy);background:var(--cream)}
-
-/* ---- Mobile menu ---- */
-.nav-toggle{
-  display:none;flex-direction:column;justify-content:center;gap:5px;
-  width:36px;height:36px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0;
-}
-.nav-toggle span{display:block;width:100%;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
-.nav-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav-toggle.active span:nth-child(2){opacity:0}
-.nav-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{
-  display:none;position:absolute;top:100%;left:0;right:0;
-  background:#fff;border-top:1px solid var(--line);
-  padding:8px 24px 24px;max-height:80vh;overflow-y:auto;
-  box-shadow:0 16px 32px rgba(20,30,45,0.1);
-}
-.mobile-menu.active{display:block}
-.mobile-menu-links{list-style:none;display:flex;flex-direction:column}
-.mobile-menu-links>li{border-bottom:1px solid var(--line)}
-.mobile-menu-links>li:last-child{border-bottom:none}
-.mobile-menu-links>li>a,
-.mobile-dropdown-trigger{
-  display:flex;align-items:center;justify-content:space-between;width:100%;
-  padding:16px 4px;font-family:'Inter',sans-serif;font-weight:600;font-size:17px;color:var(--navy);
-  background:none;border:none;text-align:left;cursor:pointer;
-}
-.mobile-dropdown-trigger svg{width:14px;height:14px;transition:.2s;flex-shrink:0;color:var(--muted)}
-.mobile-dropdown.open .mobile-dropdown-trigger svg{transform:rotate(180deg)}
-.mobile-dropdown-menu{list-style:none;max-height:0;overflow:hidden;transition:max-height .25s ease}
-.mobile-dropdown.open .mobile-dropdown-menu{max-height:320px}
-.mobile-dropdown-menu li{padding-left:12px}
-.mobile-dropdown-menu a{display:block;padding:12px 8px;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;color:var(--text)}
-.mobile-dropdown-menu a.active{color:var(--navy)}
-.mobile-menu-cta{margin-top:20px;width:100%}
-
-/* ================ HERO (dark) ================ */
-.hero-dark{
-  background: var(--navy);
-  background-image:
-    linear-gradient(90deg,rgba(13,34,56,.85),rgba(13,34,56,.87) 54%,rgba(13,34,56,.76) 73%,rgba(13,34,56,.38)),
-    url('images/services-roof-inspection-hero.jpg');
-  background-size:cover;
-  background-position:center 54%;
-  color:#fff;
-  padding:96px 0 112px;
-  position:relative;overflow:hidden;
-}
-.hero-dark .container{position:relative;z-index:1}
-.hero-dark h1{color:#fff;max-width:880px;margin:0 auto 24px}
-.hero-dark .lede{color:rgba(255,255,255,0.85);max-width:680px;margin:0 auto 40px}
-.hero-dark .hero-actions{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap}
-@media(max-width:700px){
-  .hero-dark{
-    background-image:linear-gradient(rgba(13,34,56,.84),rgba(13,34,56,.81)),url('images/services-roof-inspection-hero.jpg');
-    background-position:76% center;
-  }
-}
-
-/* light hero variant for contact */
-.hero-light{
-  background:var(--cream);
-  padding:80px 0 64px;
-}
-.hero-light h1{margin-bottom:16px}
-.hero-light .lede{max-width:640px;color:var(--text)}
-
-/* ================ SOCIAL PROOF BAR ================ */
-.proof-bar{background:#e8e8e8;padding:32px 0 16px;border-bottom:1px solid var(--line)}
-.proof-bar-inner{
-  display:flex;flex-direction:column;align-items:center;gap:24px;
-  text-align:center;
-}
-.proof-label{
-  font-family:'Inter',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
-  color:var(--navy);
-}
-.proof-logos{
-  display:grid;grid-template-columns:repeat(8,minmax(0,130px));
-  column-gap:16px;
-  justify-content:space-between;justify-items:center;align-items:center;
-  width:100%;
-}
-.proof-logo{
-  font-weight:700;color:var(--navy);font-size:17px;letter-spacing:-0.01em;
-  opacity:0.7;
-}
-.proof-logo-img{
-  height:auto;width:130px;object-fit:contain;
-  filter:grayscale(100%);opacity:0.6;
-}
-
-/* ================ PROBLEM SECTION ================ */
-.problem-section{background:var(--cream)}
-.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px}
-.problem-card{
-  background:#fff;padding:36px 32px;border-radius:8px;
-  border-top:4px solid var(--amber);
-}
-.problem-card .num{
-  font-family:'Inter',sans-serif;font-weight:800;color:var(--amber);font-size:16px;letter-spacing:0.12em;margin-bottom:12px;
-  display:block;
-}
-.problem-card h3{margin-bottom:12px}
-.problem-card p{color:var(--text);font-size:15px}
-
-/* ================ SERVICES OVERVIEW (3 cards) ================ */
-.services-overview{background:#fff}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.service-card{
-  background:#fff;padding:36px 32px;border-radius:8px;
-  border:1.5px solid var(--line);transition:.2s;
-  display:flex;flex-direction:column;
-}
-.service-card:hover{border-color:var(--amber);transform:translateY(-4px);box-shadow:0 12px 32px rgba(26,58,92,0.08)}
-.service-card .icon-box{
-  width:56px;height:56px;border-radius:8px;background:var(--navy);
-  display:flex;align-items:center;justify-content:center;
-  margin-bottom:20px;color:var(--navy);
-}
-.service-card .icon-box svg{width:26px;height:26px}
-.service-card .kicker{
-  font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;color:var(--amber);
-  text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px;display:block;
-}
-.service-card h3{margin-bottom:12px}
-.service-card p{flex:1;margin-bottom:20px;color:var(--text);font-size:15px}
-.service-card .link-amber{margin-top:auto}
-
-/* ================ WORK SAMPLES ================ */
-.work-samples{background:#fff;padding:96px 0;border-top:1px solid var(--line);position:relative}
-.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-radius:8px;overflow:hidden}
-.work-grid-wrap{position:relative}
-.work-nav{
-  position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;
-  background:rgba(0,0,0,0.35);color:#fff;display:flex;align-items:center;justify-content:center;
-  font-size:16px;z-index:2;
-}
-.work-nav.prev{left:12px}
-.work-nav.next{right:12px}
-.work-card{
-  background:#fff;overflow:hidden;transition:.2s;display:flex;flex-direction:column;position:relative;
-}
-.work-card:hover{transform:translateY(-2px)}
-.work-image{
-  aspect-ratio:4/3;
-  display:flex;align-items:center;justify-content:center;
-  position:relative;overflow:hidden;
-}
-.work-image img{width:100%;height:100%;object-fit:cover;display:block}
-.work-image .ph-label{
-  position:absolute;inset:auto 16px 16px 16px;
-  background:rgba(0,0,0,0.55);color:#fff;
-  font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
-  padding:8px 12px;border-radius:4px;backdrop-filter:blur(4px);
-}
-/* themed placeholder backgrounds (so the layout reads even without real images) */
-.work-image.ph-uproof{
-  background:
-    radial-gradient(circle at 70% 30%,rgba(255,90,30,0.15),transparent 50%),
-    linear-gradient(135deg,#1f1f1f 0%,#2d2d2d 100%);
-  color:#FF5A1E;
-}
-.work-image.ph-uproof .ph-mark{
-  font-family:'Inter',sans-serif;font-weight:900;font-size:48px;letter-spacing:-0.03em;
-  color:#bdbdbd;opacity:0.45;text-transform:uppercase;
-}
-.work-image.ph-uproof .ph-mark span{color:#FF5A1E;opacity:1}
-.work-image.ph-carefree{
-  background:
-    radial-gradient(circle at 30% 30%,rgba(125,200,250,0.25),transparent 60%),
-    linear-gradient(135deg,#0d2b4a 0%,#1c5976 100%);
-  color:#7DC8FA;
-}
-.work-image.ph-carefree .ph-mark{
-  font-family:'Inter',sans-serif;font-weight:700;font-size:22px;
-  color:#ffffff;letter-spacing:0.01em;
-  background:rgba(28,89,118,0.7);padding:14px 22px;border-radius:6px;
-  border:1px solid rgba(255,255,255,0.15);
-}
-.work-meta{padding:24px 28px}
-.work-tag{
-  display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--amber);background:var(--navy);padding:4px 10px;border-radius:4px;margin-bottom:12px;
-}
-.work-meta h3{font-size:20px;margin-bottom:6px}
-.work-meta .work-type{font-size:14px;color:var(--muted)}
-.work-cta-row{margin-top:48px;text-align:center}
-.work-cta-row a{
-  color:var(--navy);font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
-  border-bottom:2px solid var(--amber);padding-bottom:2px;
-}
-
-/* ================ CRM SPOTLIGHT ================ */
-.crm-spotlight{background:var(--amber);color:var(--navy);padding:96px 0;position:relative;overflow:hidden}
-.crm-spotlight::before{
-  content:"";
-  position:absolute;inset:0;
-  background:url('images/icons-background-crm.svg') repeat;
-  background-size:260px auto;
-  filter:brightness(0) invert(1);opacity:0.15;pointer-events:none;z-index:0;
-}
-.crm-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
-.crm-grid .eyebrow{background:var(--navy);color:var(--amber)}
-.crm-grid h2{color:#fff;font-size:clamp(34px,4vw,48px);margin-bottom:20px}
-.crm-grid p{color:var(--navy);font-size:18px;margin-bottom:24px;max-width:520px}
-.crm-grid .crm-cta{
-  color:var(--navy);font-family:'Lora',Georgia,serif;font-weight:700;font-size:16px;
-  border-bottom:2px solid #fff;padding-bottom:2px;
-  display:inline-flex;gap:8px;align-items:center;
-}
-.crm-mock{
-  background:#fff;border-radius:12px;padding:24px;
-  box-shadow:0 24px 48px rgba(26,58,92,0.16);
-}
-.crm-mock-logo{display:flex;justify-content:center;margin-bottom:16px}
-.crm-mock-logo img{height:28px;width:auto}
-.crm-mock-header{
-  display:flex;align-items:center;justify-content:space-between;
-  padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px;
-}
-.crm-mock-header strong{color:var(--navy);font-size:14px}
-.crm-mock-header .pill{
-  font-size:11px;font-weight:700;background:var(--cream);color:var(--navy);
-  padding:4px 8px;border-radius:4px;
-}
-.crm-pipeline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.crm-col{background:#F5F6F8;border-radius:6px;padding:12px;min-height:140px}
-.crm-col-label{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px}
-.crm-deal{
-  background:#fff;border:1px solid var(--line);border-radius:4px;
-  padding:8px;margin-bottom:6px;font-size:11px;color:var(--text);
-}
-.crm-deal strong{color:var(--navy);display:block;font-size:12px;margin-bottom:2px}
-.crm-deal .amt{color:var(--amber);font-weight:700;background:var(--navy);padding:2px 6px;border-radius:3px;font-size:10px;display:inline-block;margin-top:4px}
-
-/* ================ CRM FUNNEL GRAPHIC (services page) ================ */
-.funnel{display:flex;flex-direction:column;align-items:center;gap:4px}
-.funnel-step{
-  width:100%;display:flex;align-items:center;gap:14px;
-  background:#F5F6F8;border:1px solid var(--line);border-radius:8px;
-  padding:14px 18px;
-}
-.funnel-step-2{width:92%}
-.funnel-step-3{width:84%}
-.funnel-step-4{width:76%}
-.funnel-step-final{width:68%;background:var(--navy);border-color:var(--navy)}
-.funnel-step-final .funnel-text strong{color:#fff}
-.funnel-step-final .funnel-text span{color:rgba(255,255,255,0.7)}
-.funnel-icon{
-  width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--amber);
-  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex-shrink:0;
-}
-.funnel-step-final .funnel-icon{background:var(--amber);color:var(--navy)}
-.funnel-text{display:flex;flex-direction:column;gap:2px;text-align:left}
-.funnel-text strong{font-size:14px;color:var(--navy);font-family:'Inter',sans-serif}
-.funnel-text span{font-size:12px;color:var(--muted)}
-.funnel-arrow{color:var(--muted);font-size:13px;line-height:1;padding:2px 0}
-
-/* ================ CRM CHECKLIST (services page, standout style) ================ */
-.crm-checklist-detailed{list-style:none;margin:24px 0;display:grid;gap:10px}
-.crm-checklist-detailed li{
-  display:flex;align-items:center;gap:10px;
-  color:var(--navy);font-size:16px;
-}
-.crm-checklist-detailed .chk-round{
-  width:24px;height:24px;border-radius:50%;flex-shrink:0;
-  background:var(--navy);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-size:13px;font-weight:900;
-  box-shadow:0 2px 6px rgba(26,58,92,0.25);
-}
-
-/* ================ TESTIMONIALS ================ */
-.testimonials{background:#F5F6F8;padding:96px 0}
-.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.testimonial-card{
-  background:#fff;padding:32px;border-radius:8px;
-  border:1px solid var(--line);
-  display:flex;flex-direction:column;gap:20px;
-}
-.stars{color:var(--amber);font-size:18px;letter-spacing:2px}
-.testimonial-card blockquote{
-  font-size:13.5px;color:var(--text);line-height:1.6;flex:1;
-}
-.testimonial-author{
-  display:flex;align-items:center;gap:12px;
-  padding-top:20px;border-top:1px solid var(--line);
-}
-.author-logo{
-  width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:14px;flex-shrink:0;
-  overflow:hidden;
-}
-.author-logo img{width:100%;height:100%;object-fit:cover;display:block}
-.author-meta strong{display:block;font-family:'Inter',sans-serif;font-size:14px;color:var(--navy);font-weight:700}
-.author-meta span{font-size:13px;color:var(--muted)}
-
-/* ================ FINAL CTA ================ */
-.final-cta{background:var(--navy);color:#fff;padding:96px 0;text-align:center}
-.final-cta h2{color:#fff;margin-bottom:20px;max-width:800px;margin-left:auto;margin-right:auto}
-.final-cta .lede{color:rgba(255,255,255,0.85);max-width:600px;margin:0 auto 36px}
-.final-cta .phone-line{
-  margin-top:20px;font-family:'Inter',sans-serif;font-size:14px;color:rgba(255,255,255,0.7);
-}
-.final-cta .phone-line a{color:#fff;font-weight:600;border-bottom:1px solid var(--amber)}
-
-/* ================ ABOUT PAGE ================ */
-.story{padding:96px 0;background:#fff}
-.story-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:start}
-.story-photo{
-  aspect-ratio:4/5;background:var(--navy);border-radius:8px;
-  display:flex;align-items:center;justify-content:center;
-  color:rgba(255,255,255,0.5);font-size:14px;font-weight:600;
-  position:relative;overflow:hidden;
-}
-.story-photo::after{
-  content:"[ Photo of Tom — placeholder ]";
-}
-.story-body h2{margin-bottom:20px}
-.story-body p{font-size:17px;line-height:1.7;color:var(--text);margin-bottom:18px}
-.differentiators{padding:96px 0;background:var(--cream)}
-.diff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.diff-card{
-  background:#fff;padding:36px 28px;border-radius:8px;
-  border-left:4px solid var(--amber);
-}
-.diff-card .diff-num{font-weight:800;color:var(--amber);font-size:14px;letter-spacing:0.1em;margin-bottom:10px;display:block}
-.diff-card h3{margin-bottom:12px;font-size:22px}
-.diff-card p{font-size:15px;color:var(--text);line-height:1.6}
-
-/* ================ CONTACT PAGE ================ */
-.contact-section{padding:64px 0;background:#fff}
-.contact-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;align-items:start}
-.form-card{
-  background:var(--cream);padding:40px;border-radius:8px;
-}
-.form-card h3{margin-bottom:8px}
-.form-card .form-note{font-size:14px;color:var(--muted);margin-bottom:24px}
-.form-row{margin-bottom:18px}
-.form-row.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-row label{
-  display:block;font-size:13px;font-weight:600;color:var(--navy);
-  margin-bottom:6px;letter-spacing:0.02em;
-}
-.form-row input,.form-row textarea{
-  width:100%;padding:12px 14px;font-family:inherit;font-size:15px;
-  background:#fff;border:1.5px solid var(--line);border-radius:6px;
-  color:var(--text);transition:.15s;
-}
-.form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--amber)}
-.form-row textarea{min-height:120px;resize:vertical}
-.req::after{content:" *";color:var(--red)}
-.form-card .btn{width:100%;margin-top:8px}
-.calendar-card{
-  background:#fff;border:2px dashed var(--amber);border-radius:8px;padding:32px;
-}
-.calendar-card .small-label{font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
-.calendar-card h4{margin-bottom:16px;color:var(--navy)}
-.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:16px}
-.cal-day-label{font-size:10px;color:var(--muted);text-align:center;padding:4px 0;font-weight:600}
-.cal-day{
-  aspect-ratio:1;display:flex;align-items:center;justify-content:center;
-  font-size:13px;color:var(--text);border-radius:4px;cursor:pointer;
-  border:1px solid transparent;
-}
-.cal-day:hover{background:var(--cream)}
-.cal-day.available{background:var(--cream);color:var(--navy);font-weight:600}
-.cal-day.selected{background:var(--navy);color:#fff;font-weight:700}
-.cal-day.empty{visibility:hidden}
-.contact-info-block{
-  background:var(--navy);color:#fff;padding:40px;border-radius:8px;
-}
-.contact-info-block h4{color:#fff;margin-bottom:20px}
-.contact-info-block .info-row{
-  padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.1);
-}
-.contact-info-block .info-row:last-child{border-bottom:none}
-.contact-info-block .info-label{font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
-.contact-info-block .info-value{font-size:15px;color:#fff}
-.contact-info-block a{color:#fff;border-bottom:1px solid var(--amber)}
-.reassurance-strip{
-  background:var(--cream);padding:48px 0;text-align:center;
-}
-.reassurance-strip p{
-  max-width:700px;margin:0 auto;font-size:18px;color:var(--navy);font-weight:500;line-height:1.5;
-}
-
-/* ================ RESULTS PAGE — placeholder ================ */
-.results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.results-card{
-  background:#fff;border:1.5px dashed var(--line);
-  border-radius:8px;padding:48px 32px;text-align:center;
-  display:flex;flex-direction:column;align-items:center;gap:12px;
-}
-.results-card .placeholder-logo{
-  width:72px;height:72px;border-radius:50%;
-  background:var(--cream);color:var(--navy);
-  display:flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:22px;letter-spacing:0.05em;
-}
-.results-card h4{color:var(--navy);font-size:18px}
-.results-card p{font-size:14px;color:var(--muted)}
-.results-card .coming-soon{
-  font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
-  color:var(--amber);background:var(--navy);
-  padding:4px 10px;border-radius:4px;
-}
-
-/* ================ MOCKUP DIVIDER (helper, remove in GHL build) ================ */
-.mockup-divider{
-  background:#0d1d2e;color:var(--amber);padding:14px 24px;
-  font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;
-  text-align:center;border-top:2px solid var(--amber);border-bottom:2px solid var(--amber);
-}
-.mockup-divider span{color:rgba(255,255,255,0.5);margin:0 12px;font-weight:400}
-
-/* ================ RESPONSIVE ================ */
-@media(max-width:900px){
-  h1{font-size:36px}
-  h2{font-size:28px}
-  .section{padding:64px 0}
-  .nav-links{display:none}
-  .nav-toggle{display:flex}
-  .nav-cta{padding:11px 16px;font-size:13px}
-  .problem-grid,.services-grid,.testimonial-grid,.diff-grid,.results-grid,.work-grid{grid-template-columns:1fr}
-  .crm-grid,.story-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
-  .crm-spotlight,.testimonials,.story,.differentiators,.final-cta{padding:64px 0}
-  .form-row.two-col{grid-template-columns:1fr}
-}
-
-/* ================ SCROLL REVEAL ================ */
-.js h1,
-.js h2{
-  opacity:0;transform:translateY(60px);
-  transition:opacity 1.1s cubic-bezier(0.22,0.61,0.36,1),transform 1.1s cubic-bezier(0.22,0.61,0.36,1);
-}
-.js h1.in-view,
-.js h2.in-view{
-  opacity:1;transform:translateY(0);
-}
-
-#get-found,#look-the-part,#win-more-work,#social-example{scroll-margin-top:105px}
-/* Centerpoint Connect post showcase: original artwork in a CSS phone frame. */
-.service-work{background:var(--cream);padding:52px 0}
-.social-showcase{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:center}
-.social-showcase-copy h2{margin-bottom:16px;text-wrap:balance}
-.social-showcase-copy>p{font-size:clamp(17px,1.6vw,20px);line-height:1.55;max-width:475px}
-.social-planner-callout{max-width:475px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
-.social-planner-callout p{line-height:1.5;margin-bottom:8px}
-.social-showcase-copy>.link-amber{margin-top:20px}
-.social-phone-wrap{width:100%;max-width:600px;margin:0 auto;text-align:center}
-.social-phone-stage{position:relative;isolation:isolate}
-.social-phone{
-  display:flex;flex-direction:column;aspect-ratio:9 / 19.5;
-  background:#fff;border:8px solid #17212d;border-radius:38px;overflow:hidden;
-  box-shadow:0 24px 44px rgba(26,58,92,.2);padding-bottom:9px;
-}
-.social-phone-front{position:relative;z-index:1;width:min(52%,274px);margin:0 auto}
-.social-phone-rear{
-  position:absolute;top:50%;transform:translateY(-50%);
-  width:min(38%,224px);border-width:6px;border-radius:29px;
-  box-shadow:0 14px 28px rgba(26,58,92,.15);
-}
-.social-phone-left{left:1%}
-.social-phone-right{right:1%}
-.social-phone-rear .social-phone-top{justify-content:center}
-.social-phone-rear .social-camera{width:34%;height:14px}
-.social-phone-rear .social-phone-account{padding:5px 9px 8px;font-size:9px}
-.social-phone-rear .social-account-mark{width:20px;height:20px}
-.social-phone-rear .social-phone-bottom{margin-top:auto}
-.social-phone > *{flex-shrink:0}
-.social-phone-top{height:40px;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;font:700 11px 'Inter',sans-serif;color:#17212d}
-.social-camera{width:84px;height:22px;background:#17212d;border-radius:20px}
-.social-phone-account{display:flex;align-items:center;gap:8px;padding:8px 12px 12px;font:600 11px 'Inter',sans-serif;color:#17212d;text-align:left}
-.social-phone-account>span:last-child{margin-left:auto}
-.social-account-mark{border-radius:50%;background:#0755b6;color:#fff;width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-weight:800}
-.social-phone img{width:100%;height:auto;aspect-ratio:4 / 5;object-fit:contain;background:#06377a}
-.social-phone-actions{display:flex;justify-content:space-between;padding:8px 15px;color:#17212d;font:24px/1.2 Arial,sans-serif}
-.social-phone-actions span{display:flex;gap:14px}.social-phone-actions svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.social-phone-note{
-  padding:4px 15px 10px;text-align:left;color:#17212d;
-  font:400 11px/1.5 'Inter',sans-serif;
-}
-.social-phone-nav{
-  display:flex;justify-content:space-around;align-items:center;
-  margin-top:auto;padding:10px 10px 6px;border-top:1px solid var(--line);color:#17212d;
-}
-.social-phone-nav svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.social-phone-bottom{margin:7px auto 0;width:30%;height:4px;background:#17212d;border-radius:4px}
-.social-phone-wrap figcaption{font:500 12px/1.5 'Inter',sans-serif;color:var(--muted);margin-top:14px}
-@media(max-width:1050px){
-  .social-phone-top{height:36px}
-  .social-phone-actions{padding-block:6px}
-  .social-phone-note{padding-bottom:8px}
-}
-@media(max-width:900px){
-  .social-showcase{grid-template-columns:1fr;gap:28px}
-  .social-showcase-copy{max-width:600px;width:100%;margin:0 auto}
-}
-@media(max-width:560px){
-  .service-work{padding:40px 0}
-  .social-phone{border-width:5px;border-radius:23px;padding-bottom:5px}
-  .social-phone-front{width:56%}
-  .social-phone-rear{width:39%;border-width:4px;border-radius:18px}
-  .social-phone-top{height:24px;padding:3px 9px;font-size:8px}
-  .social-camera,.social-phone-rear .social-camera{width:34%;height:11px}
-  .social-phone-account,.social-phone-rear .social-phone-account{font-size:8px;gap:4px;padding:4px 6px 6px}
-  .social-account-mark,.social-phone-rear .social-account-mark{width:15px;height:15px}
-  .social-phone-actions{padding:5px 8px}
-  .social-phone-actions span{gap:7px}
-  .social-phone-actions svg,.social-phone-nav svg{width:12px;height:12px}
-  .social-phone-note{padding:2px 8px 4px;font-size:8px;line-height:1.3}
-  .social-phone-nav{padding:5px}
-  .social-phone-bottom{height:3px;margin-top:3px}
-}
-
-/* Services directory */
-.service-catalog{background:#f5f7f9}
-.catalog-intro{max-width:780px;margin:0 auto 48px;text-align:center}
-.catalog-intro h2{margin-bottom:16px}
-.catalog-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 28px;margin-top:24px}
-.catalog-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
-.catalog-columns>section,.catalog-category,#service-catalog{scroll-margin-top:100px}
-.catalog-columns h3{margin-bottom:10px}
-.catalog-description{font-size:16px;margin-bottom:20px}
-@media(max-width:760px){.catalog-columns{grid-template-columns:1fr;gap:32px}.catalog-intro{margin-bottom:36px}}
-
-.catalog-overview-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px}
+<html data-gain-street-release="1.3.19" lang="en-US">
+<head>
+<meta charset="utf-8"/><meta content="index,follow,max-image-preview:large" name="robots"/>
+<title>Web, CRM, Design &amp; Marketing Services | Gain Street</title>
+<meta content="Compare contractor website management, CRM, branding, local SEO, graphic design, custom apps and website calculators. Find the right starting point." name="description"/>
+<link href="https://gainstreetstrategy.com/services/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Gain Street Strategy" property="og:site_name"/>
+<meta content="https://gainstreetstrategy.com/services/" property="og:url"/>
+<meta content="Web, CRM, Design &amp; Marketing Services | Gain Street" property="og:title"/>
+<meta content="Compare contractor website management, CRM, branding, local SEO, graphic design, custom apps and website calculators. Find the right starting point." property="og:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" property="og:image"/>
+<meta content="1735" property="og:image:width"/>
+<meta content="907" property="og:image:height"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Web, CRM, Design &amp; Marketing Services | Gain Street" name="twitter:title"/>
+<meta content="Compare contractor website management, CRM, branding, local SEO, graphic design, custom apps and website calculators. Find the right starting point." name="twitter:description"/>
+<meta content="https://gainstreetstrategy.com/wp-content/plugins/gain-street-studio-road/art/gain-street-contractor-websites-1c77a261a0.jpg" name="twitter:image"/>
+<meta content="Gain Street illustration of a roofer, flat commercial roof and a fictional roofing website on a laptop." name="twitter:image:alt"/>
+<script id="gs-page-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gainstreetstrategy.com/#organization","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/"},{"@type":"WebSite","@id":"https://gainstreetstrategy.com/#website","name":"Gain Street Strategy","url":"https://gainstreetstrategy.com/","publisher":{"@id":"https://gainstreetstrategy.com/#organization"}},{"@type":"BreadcrumbList","@id":"https://gainstreetstrategy.com/services/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gainstreetstrategy.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://gainstreetstrategy.com/services/"}]},{"@type":"CollectionPage","@id":"https://gainstreetstrategy.com/services/#webpage","url":"https://gainstreetstrategy.com/services/","name":"Web, CRM, Design & Marketing Services | Gain Street","description":"Compare contractor website management, CRM, branding, local SEO, graphic design, custom apps and website calculators. Find the right starting point.","inLanguage":"en-US","isPartOf":{"@id":"https://gainstreetstrategy.com/#website"},"hasPart":[{"@type":"WebPage","@id":"https://gainstreetstrategy.com/websites.html#webpage","url":"https://gainstreetstrategy.com/websites.html","name":"Custom WordPress Websites for Contractors | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/crm.html#webpage","url":"https://gainstreetstrategy.com/crm.html","name":"Marketing CRM for Contractors | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/marketing.html#webpage","url":"https://gainstreetstrategy.com/marketing.html","name":"Contractor Marketing, Ads & Social Media | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/seo/#webpage","url":"https://gainstreetstrategy.com/seo/","name":"Local SEO Services for Contractors | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/branding/#webpage","url":"https://gainstreetstrategy.com/branding/","name":"Contractor Brand Identity & Logo Examples | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/graphic-design/#webpage","url":"https://gainstreetstrategy.com/graphic-design/","name":"Graphic Design Hours, Logo Refresh & Print | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/custom-apps/#webpage","url":"https://gainstreetstrategy.com/custom-apps/","name":"Custom Web Apps, Client Portals & Mobile Apps | Gain Street"},{"@type":"WebPage","@id":"https://gainstreetstrategy.com/website-calculators/#webpage","url":"https://gainstreetstrategy.com/website-calculators/","name":"Custom Website Calculators & Estimate Tools | Gain Street"}],"breadcrumb":{"@id":"https://gainstreetstrategy.com/services/#breadcrumbs"}}]}</script>
+<link href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgNTE4Ij4KICA8Y2lyY2xlIGN4PSIyNjAiIGN5PSIyNTkiIHI9IjI2MCIgZmlsbD0iIzFBM0E1QyIvPgogIDxnIGZpbGw9IiNmZmYiPgogICAgPHBhdGggZD0iTTQ0My45LDQzMC44Yy05OS40LDEwNi40LTI2Ni40LDEwNi45LTM2Ni4zLDIuNUMyOC41LDM4MS44LDMuNCwzMTIuMSw4LjQsMjQxLjUsMTUuMSwxNDUuOCw3NS44LDYyLjQsMTY0LjUsMjZjMjMuMi05LjUsNDcuMy0xNS42LDcyLjgtMTcuNnM0My43LS45LDYyLjYsMi4yYzExNC4zLDE4LjYsMjAxLjUsMTEyLjYsMjEwLjgsMjI4LjEsNS43LDcwLjQtMTgsMTM5LjktNjYuNywxOTJaTTI0Mi41LDE0NC4ybDQ3LjksMTE1aDcuM2wtLjgtMTE0LjdoMjcuMnMuNCwxMTQuNy40LDExNC43aDE3LjZjMCwwLC40LTExNC45LjQtMTE0LjloMjcuMmMwLDAsNDYuNSw3Mi4zLDQ4LjYsNzQuOC0uMy0zLjEsMC03NC43LDAtNzQuN2gyNy40YzAsMCwuMywxMTQuNy4zLDExNC43aDQ4LjhjLjQtMTEuMy0uMy0yMS4zLTEuNy0zMS45LTE0LjktMTA5LjgtMTA1LjEtMTk0LjctMjE1LjYtMjAzLTEyLDAtMjQuMS0uOC0zNS45LDBDMTE4LjgsMzMuNSwyNC4yLDEzNi41LDI0LDI1OS4xbDUyLjUuMmMyLjMsMCw1LjIsMCw3LjMsMCwwLDAtNi43LTQuNi0xMS40LTkuNS0xMi40LTEzLjEtMTgtMjguOC0xNy45LTQ2LjcuMi0yOC40LDE5LTU0LjYsNDcuMy01OS44LDIxLjctNCw0My4zLDIuMSw1Ny45LDE5LjItNS43LDYuOS0xMS4zLDEyLjktMTcuNywxOS43LTYuMy05LjktMTUuNC0xNC45LTI1LjYtMTUuMy0xMC4zLS40LTE5LjcsNS4xLTI1LjYsMTQuMS05LjcsMTUtOS4zLDM0LjUsMS4xLDQ4LjgsOS42LDEzLjMsMjYuNCwxNi4zLDM5LjgsNy4yczEwLjItMTAuMyw5LjEtMTcuN2wtMjYuOS0uMy0uMi0yMC45aDU1LjFjMCw5LC41LDE3LjQtLjMsMjYuMS0xLjEsMTMuNi04LjUsMjUtMTguOSwzMi42cy00LjYsMi42LTQuNiwyLjZjMCwwLDE5LjQuNCwyNS42LjIsMS41LTMuNSwyLjMtNC42LDQuNS0xMC4ybDQyLjItMTA0LjgsMjQuOS0uMlpNMjQ0LDIxNi40bC0xMy43LTM1LjhjLTIsMS43LTEzLjUsMzYuMS0xMy41LDM2LjFsMjcuMi0uNFpNNDE0LjQsMjU5LjFsLTQ0LjMtNjkuNHY2OS40YzAsMCw0NC4zLDAsNDQuMywwWk0yNjAuMywyNTlsLTYuNy0xOC4xaC00Ni4zcy02LjcsMTguMy02LjcsMTguM2w1OS43LS4yWk0xMDUuMywzNjMuOWM5LjktMy45LDE0LjUtMTEuOCwxNi4yLTIxLjdzLTEuNy0xNS42LTcuOC0yMWMtMTQuMS0xMi4zLTM2LTEzLjgtMzIuNS0yNC40czIxLjEtNC42LDI5LjEuNWw4LjUtMTYuNmMtMTYuNS0xMi00My43LTEzLjQtNTUuMSw1LjZzLTMsMjguMiwxMCwzNS4xbDIwLjEsMTAuNmMzLjMsMS43LDUuMiw2LDQuMiw5LjEtMi4yLDYuOS0xMyw3LjktMTguMSw2cy0xMS4xLTUuMy0xNy4yLTkuMmMtMy44LDUuMi03LjIsMTAuOC0xMC41LDE3LjQsMTUsMTIuMiwzNC41LDE1LjgsNTMsOC41Wk0zMjkuMiwzMjlsLS4zLTE4LjctMjkuOS0uMi40LTE4LjFoMzAuNmMwLDAsMC0xOCwwLTE4bC01MiwuMnY5MS44Yy4xLDAsNTEuOS0uMSw1MS45LS4xdi0xOC42Yy0uMSwwLTMwLjgtLjMtMzAuOC0uM3YtMTcuNnMzMC4xLS4yLDMwLjEtLjJaTTM5My45LDMyOXYtMTguNmMwLDAtMzAuMS0uNC0zMC4xLS40di0xOHMzMS4yLDAsMzEuMiwwdi0xNy44YzAsMC01Mi44LS4yLTUyLjgtLjJ2OTEuOWMwLDAsNTIuOS0uMSw1Mi45LS4xdi0xOC43Yy0uMSwwLTMxLjItLjItMzEuMi0uMnYtMTcuN3MzMC4xLS4yLDMwLjEtLjJaTTQ0NCwzNjUuNnYtNzMuM2MwLDAsMjEuNC0uMSwyMS40LS4xbC4yLTE4aC02NC4ycy4xLDE3LjYuMSwxNy42aDIxLjRjMCwuMS4yLDc0LC4yLDc0bDIwLjktLjJaTTE2OC41LDMwOS44YzAtNi4zLS4yLTExLjcsMC0xNy44bDIxLjQtLjJ2LTE3LjhjMCwwLTY0LjUsMC02NC41LDB2MTcuNmMwLDAsMjEuNy43LDIxLjcuN3Y3My4zYzAsMCwyMS40LjEsMjEuNC4xdi01NlpNMjczLjQsMzY1LjNsLTMwLjctMzcuMWMzLjUtMi41LDcuMy00LjEsMTAtNi43LDkuMy05LjEsMTEuMS0yNC4yLDQuMi0zNS40cy0xMi0xMS44LTE5LjgtMTEuOWwtMzkuMS0uMnY5MS43YzAsMCwyMC44LDAsMjAuOCwwbC44LTM0LjksMjcuNCwzNSwyNi40LS41Wk00MjAuOCw0MzAuOGMxMi43LTEyLDI0LjQtMjQuNCwzMy43LTM5LjhINjQuNmM5LjksMTUuNCwyMS40LDI4LjIsMzMuOCwzOS45LDkwLjEsODUuMSwyMzIuMiw4NS40LDMyMi40LDBaIi8+CiAgICA8cGF0aCBkPSJNMjM4LjQsMzAzYzAsNC44LTIuMSw4LjktNy4xLDEwLjRzLTcuOC45LTEyLjIuNnYtMjIuMWM0LjEtMS44LDEyLjEtMS40LDE1LjgsMS43czMuNSw1LjgsMy41LDkuNFoiLz4KICA8L2c+Cjwvc3ZnPgo=" rel="icon" type="image/svg+xml"/>
+<meta content="#faf3e6" name="theme-color"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 </style>
-<link rel="stylesheet" href="service-details.css?v=20261105-combined">
-<link rel="stylesheet" href="service-pages.css">
-<link rel="stylesheet" href="site-footer.css">
-<link rel="preload" as="font" href="home-montserrat.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261216">
-<script src="site.js?v=20261216" defer></script>
-<noscript><style>.gs-menu{display:none}.gs-head{position:static}.gs-bar{flex-wrap:wrap;padding:10px 0}.gs-links{position:static;display:flex;flex-wrap:wrap;box-shadow:none;padding:0;gap:8px 16px}.gs-links a{padding:6px 0}</style></noscript>
-<link rel="canonical" href="https://gainstreetstrategy.com/services.html">
-<meta property="og:url" content="https://gainstreetstrategy.com/services.html">
-</head>
-<body>
-<a class="gs-skip" href="#main">Skip to content</a>
-<header class="gs-head">
-  <div class="gs-bar">
-    <a class="gs-brand" href="index.html" aria-label="Gain Street Strategy home"><img src="images/gss-horizontal-logo.svg" width="215" height="43" alt="Gain Street Strategy"></a>
-    <button type="button" class="gs-menu" aria-controls="gs-links" aria-expanded="false" aria-label="Open menu">Menu<span aria-hidden="true"></span></button>
-    <nav class="gs-links" id="gs-links" aria-label="Main navigation">
-      <a href="services.html" aria-current="page">Services</a>
-      <a href="websites.html">Websites</a>
-      <a href="branding.html">Branding</a>
-      <a href="services.html#marketing">Marketing</a>
-      <a href="crm.html">CRM</a>
-      <a href="results.html">Our work</a>
-      <a href="about.html">About</a>
-      <a class="gs-login" href="https://app.gainstreet.ca/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5M3 12h12m-5-5 5 5-5 5"/></svg>CRM Login</a>
-      <a href="contact.html" class="gs-mobile-only">Contact</a>
-    </nav>
-    <a class="gs-action" href="contact.html#book-a-call">Book a call</a>
-  </div>
-</header>
-
-<section id="services-page">
-
-  <!-- Site nav repeats -->
-
-
-  <main id="main" tabindex="-1" class="service-page">
-  <section class="hero-dark services-hero" aria-labelledby="services-heading">
-    <div class="container center">
-      <span class="service-kicker" id="journey-title">Services for roofing and construction</span>
-      <h1 id="services-heading"><a href="contact.html?from=websites#book-a-call">We build your roofing website and handle everything for <span class="amber-mark">$97/month.</span></a></h1>
-      <p class="lede">Show customers the roofs you’ve worked on, the services you offer and how to request a quote.</p>
-      <div class="hero-actions">
-        <a href="contact.html?from=websites#book-a-call" class="btn btn-lg">Book a free website call <span aria-hidden="true">→</span></a>
-        <a href="results.html#client-websites" class="link-secondary">See roofing websites <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <nav class="service-jump" aria-label="Explore services">
-    <div class="container">
-      <a href="websites.html">Websites</a>
-      <a href="branding.html">Branding &amp; design</a>
-      <a href="#marketing">Marketing</a>
-      <a href="crm.html" id="win-more-work">CRM</a>
-      <a href="#service-catalog">All services <span aria-hidden="true">↓</span></a>
-    </div>
-  </nav>
-
-  <section class="section-sm service-work" id="marketing" aria-labelledby="marketing-heading">
-    <div class="container" id="get-found">
-      <div class="social-showcase">
-        <div class="social-showcase-copy">
-          <span class="eyebrow subtle">Marketing for contractors</span>
-          <h2 id="marketing-heading">Reach the people who hire you.</h2>
-          <p>Tell us which jobs you want and where your crews work. We’ll help you choose how to reach the people making those decisions.</p>
-          <ul class="marketing-options">
-            <li>
-              <a href="#monthly-search">Local search <span aria-hidden="true">→</span></a>
-              <p>Help building owners find your services on Google when they need a roofer nearby.</p>
-            </li>
-            <li>
-              <a href="#monthly-advertising">Paid advertising <span aria-hidden="true">→</span></a>
-              <p>Promote a service like leak repair in the markets you serve. Compare the ad channels we manage.</p>
-            </li>
-            <li>
-              <a href="#monthly-content">Email, articles and social media <span aria-hidden="true">→</span></a>
-              <p>Show recent projects and remind customers when it’s time to schedule an inspection.</p>
-            </li>
-          </ul>
-          <a href="crm.html#social-planning" class="link-amber">Try the social planner preview <span aria-hidden="true">→</span></a>
-        </div>
-        <figure class="social-phone-wrap" id="social-example">
-          <div class="social-phone-stage">
-            <div class="social-phone social-phone-rear social-phone-left" aria-hidden="true">
-              <div class="social-phone-top"><span class="social-camera"></span></div>
-              <div class="social-phone-account"><span class="social-account-mark">C</span><strong>Centerpoint Connect</strong></div>
-              <img width="1122" height="1402" loading="lazy" decoding="async" src="images/centerpoint-social-production.png" alt="">
-              <div class="social-phone-bottom"></div>
-            </div>
-            <div class="social-phone social-phone-rear social-phone-right" aria-hidden="true">
-              <div class="social-phone-top"><span class="social-camera"></span></div>
-              <div class="social-phone-account"><span class="social-account-mark">C</span><strong>Centerpoint Connect</strong></div>
-              <img width="1080" height="1350" loading="lazy" decoding="async" src="images/centerpoint-social-crm.jpg" alt="">
-              <div class="social-phone-bottom"></div>
-            </div>
-            <div class="social-phone social-phone-front">
-              <div class="social-phone-top" aria-hidden="true"><span>9:41</span><span class="social-camera"></span><span>▰</span></div>
-              <div class="social-phone-account"><span class="social-account-mark" aria-hidden="true">C</span><strong>Centerpoint Connect</strong><span aria-hidden="true">•••</span></div>
-              <img loading="lazy" decoding="async" src="images/centerpoint-social-growth.png" width="1122" height="1402" alt="Grow from the jobs you do best. Align outreach and operations around a focused market.">
-              <div class="social-phone-actions" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><svg viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4-1L3 21l1.5-5a9 9 0 1 1 16.5-4.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9L2 9 22 2Zm0 0L11 13"/></svg></span><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5V3Z"/></svg></div>
-              <p class="social-phone-note"><strong>OnPoint Daily</strong><br>Ideas for commercial roofing teams.</p>
-              <div class="social-phone-nav" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg>
-                <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
-                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8m-4-4h8"/></svg>
-                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18c1-2 3-3 5.5-3s4.5 1 5.5 3"/></svg>
-              </div>
-              <div class="social-phone-bottom" aria-hidden="true"></div>
-            </div>
-          </div>
-          <figcaption id="work-example-heading">Social posts for Centerpoint Connect</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="section service-catalog" id="service-catalog" aria-labelledby="catalog-heading">
-    <div class="container">
-      <div class="catalog-intro">
-        <span class="eyebrow">Explore our services</span>
-        <h2 id="catalog-heading">What do you need help with?</h2>
-        <p class="lede">Choose a category to compare what’s included in monthly services and one-time projects.</p>
-        <div class="catalog-jump">
-          <a class="link-amber" href="#monthly-services">Monthly services <span aria-hidden="true">↓</span></a>
-          <a class="link-amber" href="#one-time-projects">One-time projects <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <div class="catalog-columns">
-        <section class="catalog-overview-card" id="monthly-services" aria-labelledby="monthly-services-heading">
-          <h3 id="monthly-services-heading">Monthly services</h3>
-          <p class="catalog-description">Choose a new website, care for an existing site or ongoing help with marketing and sales.</p>
-          <details class="catalog-category" id="monthly-roofing-website">
-            <summary><span class="service-category-icon"><img src="images/service-icons/website.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>New roofing website · $97/month</span></summary>
-            <div class="service-detail-grid">
-              <article class="service-detail-card">
-                <h4>Website build and management</h4>
-                <p>We build your roofing website and handle everything for $97/month. You can start without an existing site.</p>
-                <p><a href="websites.html" class="link-amber">Explore the website plan <span aria-hidden="true">→</span></a></p>
-                <p><a href="contact.html?from=websites#book-a-call" class="link-amber">Book a free website call <span aria-hidden="true">→</span></a></p>
-              </article>
-            </div>
-          </details>
-          <details class="catalog-category" id="monthly-website">
-            <summary><span class="service-category-icon"><img src="images/service-icons/website.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Care for an existing website</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Website Care Essentials</h4>
-                  <p>We handle routine updates, backups and uptime monitoring for a compatible site of up to 15 pages. Eligible brochure sites include standard hosting.</p>
-                  <p>Care starts with a compatibility, access and backup check. Content changes and migrations are separate projects.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Website Care Managed</h4>
-                  <p>Get Essentials care plus up to 30 minutes of text and image edits each month on an eligible site.</p>
-                  <p>Choose this if you need small copy or image updates alongside technical care. New pages and redesigns are scoped separately.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="monthly-crm">
-            <summary><span class="service-category-icon"><img src="images/service-icons/crm.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>CRM support</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>CRM Access Essentials</h4>
-                  <p>Give up to three users a shared workspace and one basic sales pipeline.</p>
-                  <p>We walk your team through the CRM in a one-hour session. Your team runs campaigns and follows up with leads.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>CRM Managed</h4>
-                  <p>Get a workspace for up to five users, onboarding and up to 30 minutes of support each month.</p>
-                  <p>Setup follows CRM Launch and includes one pipeline, one calendar, two simple workflows and an import of up to 500 prepared contacts.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="monthly-search">
-            <summary><span class="service-category-icon"><img src="images/service-icons/search.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Search visibility</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Search Visibility Essentials</h4>
-                  <p>Improve one existing page each month for search and AI answers, monitor technical issues and review your Google Business Profile for one location.</p>
-                  <p>We start with a review and a list of priorities. This plan covers existing pages. You can add new articles through our content service.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Search Visibility Growth</h4>
-                  <p>Improve two pages each month for search and AI answers, with Business Profile updates, technical work and a monthly review for one site and location.</p>
-                  <p>Includes a 90-day roadmap and up to two hours of technical work each month for a site of up to 25 pages.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="monthly-advertising">
-            <summary><span class="service-category-icon"><img src="images/service-icons/advertising.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Paid advertising</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Google Search Ads Management</h4>
-                  <p>Reach people searching for your services with campaign setup, search-term and bid reviews, ad testing and monthly reporting.</p>
-                  <p>For one account and market, with up to two Search campaigns and standard conversion tracking. Your ad spend is separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Meta Ads Management</h4>
-                  <p>Run Facebook and Instagram campaigns with creative variations from your supplied materials, ongoing adjustments and reporting.</p>
-                  <p>For one account and market, with up to two campaigns and four static variations a month from materials you provide. Your ad spend is separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>TikTok Ads Management</h4>
-                  <p>Adapt your existing video footage for TikTok campaigns, then monitor and adjust performance.</p>
-                  <p>For one account and market, with up to two campaigns and six simple video adaptations a month. Filming and ad spend are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Reddit Ads Management</h4>
-                  <p>Test ad copy and static creative in relevant Reddit audiences, with campaign adjustments and reporting.</p>
-                  <p>For one account and market, with up to two campaigns and four copy or image variations a month. Organic posting and moderation are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>LinkedIn Ads Management</h4>
-                  <p>Reach commercial buyers with LinkedIn campaigns, static ad variations and a LinkedIn lead form.</p>
-                  <p>For one account and market, with up to two campaigns and four static variations a month. CRM integration and outbound prospecting are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Streaming TV Ads Management</h4>
-                  <p>Run campaigns in one market on an eligible connected TV platform using your finished videos, with reporting where the platform supports it.</p>
-                  <p>We check platform availability and available measurement first. The service covers up to two campaigns using two finished videos you supply.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="monthly-content">
-            <summary><span class="service-category-icon"><img src="images/service-icons/content.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Content and social media</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Blog Content</h4>
-                  <p>Plan and publish two researched articles each month, with an editorial calendar and a review of how the content is doing.</p>
-                  <p>Each article is typically 800–1,200 words and includes editing and search metadata. Your team reviews technical claims before publication.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Email Campaigns</h4>
-                  <p>Plan, write and schedule two emails each month for contacts who have opted in. Review audience segments and results to improve future sends.</p>
-                  <p>Includes an initial audience and permission review, a reusable template and monthly reporting for up to two segments.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Social Media Management</h4>
-                  <p>Create eight unique image posts each month, adapted for two channels, with captions, scheduling, basic comment review and a monthly summary.</p>
-                  <p>Includes a profile review, brand voice and templates to get started, plus up to one hour of comment review each month.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="monthly-ai">
-            <summary><span class="service-category-icon"><img src="images/service-icons/ai.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>AI assistants</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Custom GPT Maintenance</h4>
-                  <p>Keep one internal GPT current with approved reference documents, monthly updates and limited support. Your team reviews its answers.</p>
-                  <p>Initial setup includes instructions, approved reference material and test prompts. Monthly maintenance covers one update batch of up to five documents.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Website AI Assistant Care</h4>
-                  <p>Maintain a website FAQ assistant with approved updates, limited support and a clear handoff to your team when a visitor needs help.</p>
-                  <p>Initial setup includes branding, approved FAQs and test questions. Monthly care covers one update batch of up to five pages and up to 30 minutes of support.</p>
-                </article>
-              </div>
-          </details>
-        </section>
-        <section class="catalog-overview-card" id="one-time-projects" aria-labelledby="one-time-projects-heading">
-          <h3 id="one-time-projects-heading">One-time projects</h3>
-          <p class="catalog-description">Pick an individual project, from a new logo or campaign page to setting up your CRM.</p>
-          <details class="catalog-category" id="project-websites">
-            <summary><span class="service-category-icon"><img src="images/service-icons/website.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Websites and landing pages</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>One-time website project</h4>
-                  <p>Choose 5, 10, 15, 20 or 25 pages with professional copywriting, custom design and first-year hosting. This is a separate option from the $97/month plan.</p>
-                  <p><a href="websites.html#website-builds" class="link-amber">Compare site sizes <span aria-hidden="true">→</span></a></p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Campaign Landing Page</h4>
-                  <p>Give a campaign one mobile-friendly page with your supplied content, a lead form and tracking for one conversion.</p>
-                  <p>Built for one campaign or offer, with up to six sections. Original copy and advanced integrations can be discussed separately.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Additional Standard Web Page</h4>
-                  <p>Add one page using an approved layout, your supplied content and basic search metadata.</p>
-                  <p>A fit for adding a service, project or location page to an existing design. New layouts or custom features need their own scope.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Website Page Copy</h4>
-                  <p>Get up to 600 words for one page, including a headline, call to action and search metadata.</p>
-                  <p>Use this when you have the facts but need help turning them into a clear service or company page. Design and build are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Website Refresh</h4>
-                  <p>Update the look and supplied text on up to five pages within your existing site design.</p>
-                  <p>A fit for updating an established site while keeping the current platform and page structure.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Website Migration</h4>
-                  <p>Move up to ten standard pages between compatible platforms, with redirect mapping and checks for links and forms.</p>
-                  <p>Includes mapping up to 20 redirects and helping switch the domain over. Email, stores and custom databases need their own migration plan.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="project-brand">
-            <summary><span class="service-category-icon" id="look-the-part"><img src="images/service-icons/brand.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Brand and identity</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Starter Logo Design</h4>
-                  <p>Choose from two initial directions and get final logo files for the selected design in colour, black and white.</p>
-                  <p>Includes SVG, PDF and transparent PNG files for use on your website, print material and signage.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Brand Starter Kit</h4>
-                  <p>Start with a logo, colour palette, type pairing and a short guide your team can use to stay consistent.</p>
-                  <p>Includes the logo work and a four-page guide to help your team use the new colours, type and logo consistently.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Starter Brand Guidelines</h4>
-                  <p>Document your existing logo, colours, type and image examples in a short guide for your team and suppliers.</p>
-                  <p>A fit when you already have an identity and need up to 12 pages of practical guidance. The project uses your existing brand.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="project-print">
-            <summary><span class="service-category-icon"><img src="images/service-icons/print.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Sales and print design</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Business Card Design</h4>
-                  <p>Get one double-sided print-ready design with versions for two team members.</p>
-                  <p>You receive a print-ready PDF. Arrange printing and delivery separately.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Email Signature</h4>
-                  <p>Get one branded signature layout personalised for up to five staff, with installation instructions.</p>
-                  <p>Use this to give a small team a consistent email signature. The handover includes instructions each team member can follow.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Sell Sheet or Flyer</h4>
-                  <p>Turn your supplied information into a one-page handout you can print or share digitally.</p>
-                  <p>Includes light edits to your copy and a PDF for both printing and sharing.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Brochure Design</h4>
-                  <p>Use an existing layout to turn your finished copy and images into a trifold or four-page brochure.</p>
-                  <p>Includes a print-ready and digital PDF. A custom brochure design or original writing is scoped separately.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Capability Statement</h4>
-                  <p>Summarise your qualifications, services and project experience in up to two pages for bid teams and commercial buyers.</p>
-                  <p>We organise the qualifications, service details and project facts you supply, then deliver a PDF and an editable file.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Proposal Template</h4>
-                  <p>Get an editable layout for up to eight pages, with room for your company overview, project scope and acceptance.</p>
-                  <p>A fit for repeatable bids or estimates. Your team can edit the template for each project.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Presentation Design</h4>
-                  <p>Turn your supplied content into up to ten editable slides with a consistent design and simple charts.</p>
-                  <p>Receive an editable presentation and a PDF. We can turn supplied data into simple charts.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Case Study</h4>
-                  <p>Turn supplied project facts and photos into a short written and designed case study for your sales team.</p>
-                  <p>Use it to explain the job, what your crew did and the outcome you can substantiate. Includes a designed PDF of up to two pages.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Postcard or Mailer Design</h4>
-                  <p>Get copy and a print-ready design for one double-sided mailer using your brief.</p>
-                  <p>Includes one vendor specification check. Choose this when you already have a plan for printing and mailing.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Direct Mail Campaign</h4>
-                  <p>Get one mailer designed and coordinated with a vendor, with proof review and up to 2,500 addresses supplied by you.</p>
-                  <p>Includes a vendor handoff. List preparation, printing, postage and fulfilment are arranged separately.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Print Ad Design</h4>
-                  <p>Get one print-ready ad built to a publisher’s specifications using your supplied materials.</p>
-                  <p>Choose this when you already have an ad placement and need creative that matches the publisher’s size.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Print Placement Management</h4>
-                  <p>Get one print ad designed and coordinated with one publisher for up to two placements.</p>
-                  <p>Includes the ad design, a specification check and coordination with the publisher. Publication and printing are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Signage or Banner Design</h4>
-                  <p>Get a print-ready layout for one sign or banner using your existing logo, copy and imagery.</p>
-                  <p>Use it for a job-site sign, banner or other agreed size. Fabrication and installation are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Social Template Pack</h4>
-                  <p>Get six editable image templates and sample copy so your team can create consistent posts.</p>
-                  <p>Templates are delivered in one agreed design tool. Your team can edit and post them when needed.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="project-content">
-            <summary><span class="service-category-icon"><img src="images/service-icons/content.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Content and video</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Single Blog Article</h4>
-                  <p>Get one researched article written, edited and uploaded to your existing site, with search metadata.</p>
-                  <p>Typically 800–1,200 words. You provide or approve technical facts before the article goes live.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Single Email Campaign</h4>
-                  <p>Get one email written, tested and scheduled in your existing template for one audience that has opted in.</p>
-                  <p>For one permission-based audience in a supported platform. Ongoing send planning and automated sequences are separate services.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Static Ad Creative Pack</h4>
-                  <p>Adapt one design direction into four static ad variations using your supplied materials and short copy.</p>
-                  <p>A fit when you already have images or other assets and need creative for a campaign. Ad management is separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Short Video Edit</h4>
-                  <p>Turn supplied footage into a video of up to 60 seconds, with branded titles and captions.</p>
-                  <p>Works from up to ten minutes of source footage. You get one version sized for the agreed channel.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Business or Project Video Edit</h4>
-                  <p>Turn supplied footage into a video of up to three minutes that tells your company or project story.</p>
-                  <p>Works from up to 30 minutes of footage. Includes titles, captions and one agreed video format.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Simple Motion Graphic</h4>
-                  <p>Bring your logo, text and still images to life in a short animation of up to 15 seconds.</p>
-                  <p>A fit for a simple logo reveal, announcement or title card. You get one design sized for the agreed channel.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="project-crm">
-            <summary><span class="service-category-icon"><img src="images/service-icons/workflow.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>CRM and automation</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>CRM Launch</h4>
-                  <p>Set up a workspace for up to five users with a pipeline, calendar, two simple workflows, import of up to 500 clean contacts and a team handover.</p>
-                  <p>Use it to get a new CRM workspace ready and train the team to take over. Ongoing access and support are scoped separately.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Additional CRM Pipeline</h4>
-                  <p>Add a pipeline with up to eight stages, agreed fields and a simple dashboard view in your existing CRM.</p>
-                  <p>A fit for separating a different kind of work, such as roof repairs and replacement enquiries, in your existing workspace.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Lead Form and CRM Connection</h4>
-                  <p>Connect one website form to a supported CRM and test that enquiries and notifications arrive as expected.</p>
-                  <p>Includes field mapping and a test submission. Custom APIs and payment forms require a separate scope.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Simple CRM Automation</h4>
-                  <p>Build and test one workflow for a specific trigger and up to five actions, with handover notes for your team.</p>
-                  <p>A fit for a straightforward notification or handoff. Complex logic or integrations need their own scope.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Email Template Design</h4>
-                  <p>Get one reusable, mobile-friendly template built and tested in your supported email platform.</p>
-                  <p>Includes a test send. Campaign writing and sending are separate.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Email Nurture Sequence</h4>
-                  <p>Write and set up three timed emails for one audience in your existing automation platform.</p>
-                  <p>Includes timing and testing in your existing platform. A fit for following up with people who have asked to hear from you.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Clean Contact Import</h4>
-                  <p>Map and import up to 500 prepared contacts from one file, then spot-check the records in your CRM.</p>
-                  <p>Your team supplies a clean file and confirms permission to use the records. Ongoing syncing and data cleanup are separate.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="project-strategy">
-            <summary><span class="service-category-icon"><img src="images/service-icons/strategy.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Analytics, strategy and training</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Analytics and Conversion Setup</h4>
-                  <p>Set up standard analytics for one website and test tracking for up to three key clicks or form submissions.</p>
-                  <p>Includes testing and handover. A fit when you want to know whether visitors call, click or submit a form.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Marketing Dashboard Setup</h4>
-                  <p>Bring up to ten agreed metrics from up to three supported sources into one dashboard your team can use.</p>
-                  <p>Includes a 30-minute handover. Custom data connections and advanced attribution need their own scope.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Website and Search Audit</h4>
-                  <p>Get prioritised findings and a review call after an assessment of one site of up to 25 pages and one Google Business Profile.</p>
-                  <p>Includes a 45-minute findings review. Use it to decide what to fix first before starting implementation.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Marketing Strategy Session and Plan</h4>
-                  <p>Use a 90-minute workshop to set priorities and leave with a 90-day marketing action plan for one business and market.</p>
-                  <p>We review the material you supply and help you prioritise what to do next. Campaign execution is a separate scope.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Remote Platform Training</h4>
-                  <p>Train up to five team members on one supported website, CRM or email tool in a live one-hour session with reference notes.</p>
-                  <p>A fit when your team needs to learn one tool or workflow together. The session includes quick-reference notes.</p>
-                </article>
-              </div>
-          </details>
-          <details class="catalog-category" id="project-add-ons">
-            <summary><span class="service-category-icon"><img src="images/service-icons/add-ons.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span>Optional add-ons</span></summary>
-              <div class="service-detail-grid">
-                <article class="service-detail-card">
-                  <h4>Extra Revision Round</h4>
-                  <p>Review another round of changes within the approved project scope.</p>
-                  <p>Choose this when the team has another set of feedback on the agreed deliverable.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Extra Collateral Page</h4>
-                  <p>Add a page to an approved design using your supplied copy.</p>
-                  <p>A fit for extending a brochure or similar piece with the same layout.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Extra Presentation Slide</h4>
-                  <p>Add a slide to an approved deck using its existing theme and your supplied content.</p>
-                  <p>Keep the deck visually consistent when you need one more topic or example.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Extra Print or Ad Size</h4>
-                  <p>Resize an approved static design for another placement.</p>
-                  <p>Use it when a publisher or ad placement needs a different size of the same artwork.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Extra Video Format</h4>
-                  <p>Reframe an approved edit for one more screen shape.</p>
-                  <p>Useful when the same edit needs to work on another channel, such as a vertical feed.</p>
-                </article>
-                <article class="service-detail-card">
-                  <h4>Extra Website or Support Time</h4>
-                  <p>Arrange additional time for minor edits or support on your existing compatible setup.</p>
-                  <p>Use it for an agreed set of minor changes or questions. Larger development work is scoped separately.</p>
-                </article>
-              </div>
-          </details>
-        </section>
-      </div>
-      <a class="link-amber catalog-return" href="#service-catalog">Back to service categories <span aria-hidden="true">↑</span></a>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="final-cta">
-    <div class="container">
-      <h2>Which jobs do you want more of?</h2>
-      <p class="lede">Tell us where you work and how customers find you today. We’ll recommend a starting point and put the scope and pricing in a proposal.</p>
-      <a href="contact.html#book-a-call" class="btn btn-lg">Book a free 30-minute call <span aria-hidden="true">→</span></a>
-      <div class="phone-line">Or call <a href="tel:+12502582247">250-258-2247</a></div>
-    </div>
-  </section>
-  </main>
-
+<style id="wp-block-post-content-inline-css">
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=/wp-includes/blocks/post-content/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="wp-block-group-theme-inline-css">
+:where(.wp-block-group.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}
+/*# sourceURL=/wp-includes/blocks/group/theme.min.css */
+</style>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-0fb7e453783ae7ba.css" id="wp-block-library-inline-css" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-38e54e0fbc5eb241.css" id="global-styles-inline-css" rel="stylesheet"/>
+<style id="core-block-supports-inline-css">
+.wp-container-core-navigation-is-layout-ad4f97b6{justify-content:flex-end;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<style id="wp-block-template-skip-link-inline-css">
+/*! This file is auto-generated */
+.skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
+/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
+</style>
+<link href="/wp-content/themes/gainstreet-native/assets/site.css?ver=1.0.0" id="gainstreet-native-css" media="all" rel="stylesheet"/>
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-f941517a10b54e69.css" id="gs-studio-navigation" rel="stylesheet"/><link href="/wp-content/plugins/gain-street-studio-road/public/site-82c97044eddd4428.css" id="gs-service-directory-css" rel="stylesheet"/><link href="/wp-content/plugins/gain-street-studio-road/public/site-6421491903c5aaa9.css" id="gs-release-style" rel="stylesheet"/></head>
+<body class="wp-singular page-template-default page page-id-342 wp-embed-responsive wp-theme-gainstreet-native">
+<div data-gs-version="1.3.18" id="gs-trail" role="banner" tabindex="-1">
+<div class="gsn-wrap">
+<a class="gsn-skip" href="#main">Skip to main content</a> <a aria-label="Gain Street home" class="gsn-logo" href="/"><img alt="Gain Street" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a> <button aria-controls="gsn-main" aria-expanded="false" id="gsn-toggle" type="button"><span aria-hidden="true" class="gsn-bars"></span><span class="gsn-toggle-text">Menu</span></button>
+<nav aria-label="Main" id="gsn-main">
+<details class="gsn-group" data-current="">
+<summary>Services<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a aria-current="page" class="gsn-hub" href="/services/">All services<span aria-hidden="true"> →</span></a><p>Choose a service or bring your website and follow-up together.</p></div>
+<div class="gsn-col">
+<strong>Web &amp; leads</strong>
+<a class="gsn-link" href="/websites.html">Websites</a><a class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing website + CRM</a> </div>
+<div class="gsn-col">
+<strong>Get found</strong>
+<a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Search &amp; SEO</a><a class="gsn-link" href="/graphic-design/">Graphic design</a> </div>
+<div class="gsn-col">
+<strong>Brand &amp; tools</strong>
+<a class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Industries<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="4">
+<div class="gsn-intro"><a class="gsn-hub" href="/industries/">All 14 industries<span aria-hidden="true"> →</span></a><p>See how an inquiry becomes a next step in your line of work.</p></div>
+<div class="gsn-col">
+<strong>Homes &amp; buildings</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a> </div>
+<div class="gsn-col">
+<strong>Trades &amp; industry</strong>
+<a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a> </div>
+<div class="gsn-col">
+<strong>Training &amp; advice</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a> </div>
+<div class="gsn-col">
+<strong>Specialists</strong>
+<a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Our work<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/results.html">View our work<span aria-hidden="true"> →</span></a><p>Explore client projects and try a sample lead journey.</p></div>
+<div class="gsn-col">
+<strong>Portfolio</strong>
+<a class="gsn-link" href="/#examples">Selected projects</a><a class="gsn-link" href="/results.html#clients">Client logos</a><a class="gsn-link" href="/roofing-websites-and-crm/#work">Roofing websites</a><a class="gsn-link" href="/results.html#work-samples">Print &amp; graphics</a> </div>
+<div class="gsn-col">
+<strong>Design</strong>
+<a class="gsn-link" href="/branding-design.html">Branding &amp; design</a><a class="gsn-link" href="/branding/#chaffee-metal-works">Chaffee Metal Works</a><a class="gsn-link" href="/results.html#client-booklets">Client booklets</a> </div>
+<div class="gsn-col">
+<strong>Interactive demos</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#quote-story">Follow a roof quote</a><a class="gsn-link" href="/roofing-websites-and-crm/#crm-tour">See the CRM</a><a class="gsn-link" href="/website-calculators/">Calculator examples</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Resources<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/resources/">The field guide<span aria-hidden="true"> →</span></a><p>Find practical answers about websites, marketing and follow-up.</p></div>
+<div class="gsn-col">
+<strong>Articles &amp; answers</strong>
+<a class="gsn-link" href="/resources/#find">Browse by topic</a><a class="gsn-link" href="/resources/#roofing-website-cost">What does a site cost?</a><a class="gsn-link" href="/resources/#roofing-estimate-request-form">What goes on a quote form?</a> </div>
+<div class="gsn-col">
+<strong>Planning tools</strong>
+<a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/websites.html#website-styles">Website styles</a> </div>
+<div class="gsn-col">
+<strong>Getting started</strong>
+<a class="gsn-link" href="/roofing-websites-and-crm/#process">How setup works</a><a class="gsn-link" href="/roofing-websites-and-crm/#questions">Package questions</a><a class="gsn-link" href="/#build-package">Compare options</a> </div>
+</div>
+</details>
+<details class="gsn-group">
+<summary>Company<span aria-hidden="true" class="gsn-v"></span></summary>
+<div class="gsn-panel" data-cols="3">
+<div class="gsn-intro"><a class="gsn-hub" href="/about.html">About Gain Street<span aria-hidden="true"> →</span></a><p>Meet the team behind your website and marketing.</p></div>
+<div class="gsn-col">
+<strong>Get in touch</strong>
+<a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/contact.html#book-a-call">Book a call</a><a class="gsn-link" href="/#about">Our approach</a> </div>
+<div class="gsn-col">
+<strong>Plan a project</strong>
+<a class="gsn-link" href="/website-questionnaire.html">Website brief</a><a class="gsn-link" href="/websites.html#website-prep">First ten pages</a><a class="gsn-link" href="/#build-package">Website &amp; CRM plans</a> </div>
+<div class="gsn-col">
+<strong>Pumpkin Sooper</strong>
+<a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy policy</a> </div>
+</div>
+</details>
+</nav>
+<a class="gsn-cta" href="/roofing-websites-and-crm/#get-started"><span>Compare plans</span><span>Plans</span><svg aria-hidden="true" fill="none" viewbox="0 0 22 22"><path d="M4 18 18 4M5 4h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></svg></a>
+</div>
+</div>
+<nav aria-label="Breadcrumb" class="gs-crumb"><ol><li><a class="gsn-link" href="/">Home</a></li><li><span aria-current="page">Services</span></li></ol></nav> <script id="gs-studio-navigation-js" src="/wp-content/plugins/gain-street-studio-road/public/site-020ac95c0f03f156.js"></script>
+<a class="skip-link screen-reader-text" href="#main" id="wp-skip-link">Skip to content</a><div class="wp-site-blocks">
+<main class="wp-block-group is-layout-flow wp-block-group-is-layout-flow" id="main"><div class="entry-content wp-block-post-content is-layout-flow wp-block-post-content-is-layout-flow">
+<div data-edition="services" id="gain-edition">
+<link href="/wp-content/plugins/gain-street-studio-road/public/site-f1991abb3f532354.css" rel="stylesheet"/>
+<a class="hidden-jump" href="#gs-content">Skip to details</a>
+<div class="bar"><div class="barrow wrap"><a aria-label="Gain Street homepage" href="/"><img alt="Gain Street" class="wordmark" decoding="async" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a>
+<nav aria-label="Related pages" class="menulinks" id="gs-links"><a href="#service-catalog">Services</a><a href="/industries/">Industries</a><a href="/resources/">Resources</a><a href="/results.html#work-samples">Work</a></nav>
+<a class="back" href="/services/#service-finder">All services <img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/></a></div></div>
+<div id="gs-content">
+<section aria-labelledby="services-heading" class="wrap scene" id="services-page"><div><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Services for contractors</p>
+<h1 id="services-heading"><span id="journey-title"></span>What work do you want <i>more of?</i></h1><p class="intro">Show the jobs your crew does best. Give the right customers a reason to reach out, then keep the next conversation moving.</p><div class="actions"><a class="btn" href="#service-finder">Find a service <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/roofing-websites-and-crm/">See the roofing package <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div>
+<p class="fine">Website is US$147, Marketing CRM is US$97 and both together are US$197 a month. No annual commitment. Up to 10 custom website pages included. No build fee.</p></div><figure class="showcase"><img alt="Tidewater Roofing homepage on a desktop monitor" class="" decoding="async" fetchpriority="high" height="600" src="/wp-content/plugins/gain-street-studio-road/art/tidewater-roofing-website-65fb4859a8.jpg" width="800"/><figcaption>Tidewater Roofing · Gain Street portfolio</figcaption></figure></section><section aria-labelledby="gsv-finder-title" class="wrap gsv-finder" id="service-finder">
+<div class="gsv-head">
+<div><p class="gsv-category">Service directory</p>
+<h2 id="gsv-finder-title">Find a service</h2>
+<p>Choose a topic to see available prices, fictional scenarios and a checklist. “Example” means pricing and availability are pending. You can use those pages to plan, but can’t order those services here.</p>
+</div>
+<div class="gsv-query" hidden="">
+<label for="gsv-search">Search 78 services and options</label>
+<div class="gsv-control">
+<input aria-controls="gsv-results" autocomplete="off" id="gsv-search" placeholder="Try SEO, app or logo" spellcheck="false" type="search"/>
+<button type="button">Clear</button>
+</div>
+<p aria-live="polite" id="gsv-matches" role="status"></p>
+</div>
+</div>
+<div id="gsv-results">
+<div> <details class="gsv-collection" id="services-0">
+<summary><span>Websites &amp; CRM plans</span><small>5</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="One website and one lead pipeline Month to month wordpress web design website hosting domain managed lead pipeline bundle form roofing" href="/services/website-and-managed-crm/">
+<span>Website + Marketing CRM</span>
+<small>US$197 / month</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Marketing CRM · US$97/month Month to month crm access customer relationship management software leads self service training" href="/services/self-managed-crm/">
+<span>Self-managed CRM</span>
+<small>US$97 / month</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Managed CRM in the US$197/month bundle Month to month crm website bundle package managed onboarding users leads appointment calendar pipeline" href="/services/managed-crm-setup/">
+<span>Managed CRM in the bundle</span>
+<small>Part of US$197 / month</small>
+</a></li>
+<li><a class="gsv-result" data-tags="One-time website project One-time project web website design build brochure wordpress standalone only" href="/services/website-project/">
+<span>One-time website project</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Separate CRM setup example One-time project crm onboarding migration calendar automation users setup sales pipeline training" href="/services/standalone-crm-setup/">
+<span>Standalone CRM setup</span>
+<small>Example · One-time project</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-1">
+<summary><span>Website care &amp; pages</span><small>8</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Website Care Essentials Monthly care hosting maintenance website updates backups wordpress" href="/services/website-care-essentials/">
+<span>Website Care Essentials</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Website Care Managed Monthly care hosting website edits maintenance wordpress" href="/services/managed-website-care/">
+<span>Managed website care</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Campaign Landing Page One-time project mobile landing campaign page web design conversion advertising" href="/services/campaign-landing-page/">
+<span>Campaign landing page</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Additional Standard Web Page One-time project extra website additional page wordpress service location landing" href="/services/additional-website-page/">
+<span>Additional website page</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Website Page Copy One-time project website writing content copywriting web service page" href="/services/website-page-copy/">
+<span>Website page copy</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Website Refresh One-time project website design refresh redesign web update" href="/services/website-refresh/">
+<span>Website refresh</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Website Migration One-time project wordpress website migration move transfer redirects domain dns" href="/services/website-migration/">
+<span>Website migration</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Extra Website or Support Time Project add-on website support help service edits maintenance extra hours add on" href="/services/extra-website-support/">
+<span>Extra website support time</span>
+<small>Example · Project add-on</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-2">
+<summary><span>Local search &amp; strategy</span><small>7</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Basic · Proposed US$397/month Monthly search local optimization google business profile listings maps organic marketing" href="/services/basic-local-seo/">
+<span>Basic local SEO</span>
+<small>Proposed · US$397 / month</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Premium · Proposed US$897/month Monthly search local optimization google business profile listings maps organic marketing content" href="/services/premium-local-seo/">
+<span>Premium local SEO</span>
+<small>Proposed · US$897 / month</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Analytics and Conversion Setup One-time project website analytics conversion tracking ga4 measurement tags" href="/services/analytics-conversion-setup/">
+<span>Analytics and conversion setup</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Marketing Dashboard Setup One-time project marketing reporting performance analytics dashboard kpi" href="/services/marketing-dashboard-setup/">
+<span>Marketing dashboard setup</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Website and Search Audit One-time project seo website search audit local profile review" href="/services/website-search-audit/">
+<span>Website and search audit</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Marketing Strategy Session and Plan One-time project marketing strategy consulting planning workshop" href="/services/marketing-strategy-plan/">
+<span>Marketing strategy session and plan</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Remote Platform Training One-time project training team support platform crm email website" href="/services/remote-platform-training/">
+<span>Remote platform training</span>
+<small>Example · One-time project</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-3">
+<summary><span>Paid advertising</span><small>7</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Google Search Ads Management Monthly ppc paid advertising adwords search pay per click google" href="/services/google-search-ads-management/">
+<span>Google Search Ads management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Meta Ads Management Monthly paid advertising facebook instagram meta" href="/services/meta-ads-management/">
+<span>Meta ads management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="TikTok Ads Management Monthly paid advertising video tiktok" href="/services/tiktok-ads-management/">
+<span>TikTok ads management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Reddit Ads Management Monthly paid advertising reddit" href="/services/reddit-ads-management/">
+<span>Reddit ads management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="LinkedIn Ads Management Monthly paid advertising linkedin lead form" href="/services/linkedin-ads-management/">
+<span>LinkedIn ads management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Streaming TV Ads Management Monthly paid advertising video connected television ctv commercial media buying" href="/services/streaming-tv-ads-management/">
+<span>Streaming TV ads management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Static Ad Creative Pack One-time project advertising creative graphics static paid social ads" href="/services/static-ad-creative-pack/">
+<span>Static ad creative pack</span>
+<small>Example · One-time project</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-4">
+<summary><span>Brand &amp; graphic design</span><small>8</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags=" By the hour hourly design time hours graphic graphics layout" href="/services/hourly-graphic-design/">
+<span>Hourly graphic design</span>
+<small>US$50 / hour</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project logo design graphic update brand refresh" href="/services/logo-refresh/">
+<span>Logo refresh</span>
+<small>Proposed · US$299 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project design branding color colour typography brand kit style guide" href="/services/brand-kit/">
+<span>Brand kit for an existing logo</span>
+<small>Proposed · US$499 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Starter Logo Design One-time project brand identity new logo vector mark" href="/services/starter-logo-design/">
+<span>Starter logo design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="New logo and four-page brand guide One-time project branding identity new logo colours colors guide" href="/services/logo-and-brand-guide/">
+<span>New logo and four-page brand guide</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Starter Brand Guidelines One-time project brand branding identity style guide fonts manual" href="/services/extended-brand-guidelines/">
+<span>Extended brand guidelines</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Email Signature One-time project branded email signature team" href="/services/email-signature-design/">
+<span>Email signature design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Extra Revision Round Project add-on feedback additional revisions add on changes" href="/services/extra-revision-round/">
+<span>Extra revision round</span>
+<small>Example · Project add-on</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-5">
+<summary><span>Sales &amp; print materials</span><small>15</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Business Card Design One-time project print business card stationery branding" href="/services/business-card-design/">
+<span>Business card design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Sell Sheet or Flyer One-time project print sales marketing sheet one pager sell flyer flier handout" href="/services/sell-sheet-flyer-design/">
+<span>Sell sheet or flyer design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Brochure Design One-time project print brochure booklet trifold pdf" href="/services/brochure-design/">
+<span>Brochure design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Capability Statement One-time project qualifications bid capabilities sales sheet commercial supplier" href="/services/capability-statement/">
+<span>Capability statement</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Proposal Template One-time project bid proposal estimates template sales document editable" href="/services/proposal-template/">
+<span>Proposal template</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Presentation Design One-time project pitch deck slides powerpoint presentation" href="/services/presentation-design/">
+<span>Presentation design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Case Study One-time project portfolio client story writing sales case study" href="/services/case-study-production/">
+<span>Case study writing and design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Postcard or Mailer Design One-time project print direct mail mailing postcard mailer" href="/services/postcard-mailer-design/">
+<span>Postcard or mailer design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Direct Mail Campaign One-time project direct mail mailing campaign postcard vendor" href="/services/direct-mail-campaign/">
+<span>Direct mail campaign</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Print Ad Design One-time project print advertising newspaper magazine publisher ad creative" href="/services/print-ad-design/">
+<span>Print ad design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Print Placement Management One-time project print advertising newspaper magazine publisher placement" href="/services/print-placement-management/">
+<span>Print placement management</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Signage or Banner Design One-time project print signs sign banners banner advertising" href="/services/signage-banner-design/">
+<span>Signage and banner design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Extra Collateral Page Project add-on extra brochure print page add on" href="/services/extra-collateral-page/">
+<span>Extra collateral page</span>
+<small>Example · Project add-on</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Extra Presentation Slide Project add-on additional presentation deck slide add on powerpoint" href="/services/extra-presentation-slide/">
+<span>Extra presentation slide</span>
+<small>Example · Project add-on</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Extra Print or Ad Size Project add-on static ads size resize print variations add on" href="/services/extra-print-ad-size/">
+<span>Extra print or ad size</span>
+<small>Example · Project add-on</small>
+</a></li>
+</ul>
+</details>
+</div><div> <details class="gsv-collection" id="services-6">
+<summary><span>Content, email &amp; social</span><small>8</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Blog Content Monthly content marketing articles blogging copywriting editorial seo" href="/services/monthly-blog-content/">
+<span>Monthly blog content</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Email Campaigns Monthly newsletter newsletters email marketing mailing list opt in" href="/services/monthly-email-campaigns/">
+<span>Monthly email campaigns</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Social Media Management Monthly social posts facebook instagram posting scheduling marketing" href="/services/social-media-management/">
+<span>Social media management</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Social Template Pack One-time project social media graphics posts editable templates" href="/services/social-template-pack/">
+<span>Social media template pack</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Single Blog Article One-time project copywriting article content writing blogging post" href="/services/single-blog-article/">
+<span>Single blog article</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Single Email Campaign One-time project newsletter one email mailing list campaign" href="/services/single-email-campaign/">
+<span>Single email campaign</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Email Template Design One-time project email newsletters layout mobile template" href="/services/email-template-design/">
+<span>Email template design</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Email Nurture Sequence One-time project crm email follow up nurture sequence automation" href="/services/email-nurture-sequence/">
+<span>Email nurture sequence</span>
+<small>Example · One-time project</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-7">
+<summary><span>Video &amp; motion</span><small>4</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Short Video Edit One-time project video edit shorts reels tiktok subtitles captions" href="/services/short-video-edit/">
+<span>Short video editing</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Business or Project Video Edit One-time project video edit corporate business project story captions" href="/services/business-project-video/">
+<span>Business or project video editing</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Simple Motion Graphic One-time project motion design graphics animation video titles" href="/services/simple-motion-graphic/">
+<span>Simple motion graphics</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Extra Video Format Project add-on extra edit video horizontal vertical crop social add on resize" href="/services/extra-video-format/">
+<span>Extra video format</span>
+<small>Example · Project add-on</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-8">
+<summary><span>CRM tools &amp; AI</span><small>6</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags="Custom GPT Maintenance Monthly ai assistant chatgpt gpt documents internal training chatbot" href="/services/custom-gpt-maintenance/">
+<span>Custom GPT maintenance</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Website AI Assistant Care Monthly ai assistant website chat bot chatbot faq support" href="/services/website-ai-assistant-care/">
+<span>Website AI assistant care</span>
+<small>Example · Monthly</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Additional CRM Pipeline One-time project crm setup opportunities stages leads repairs sales lead pipeline" href="/services/additional-crm-pipeline/">
+<span>Additional CRM pipeline</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Lead Form and CRM Connection One-time project crm lead form website contact integration connection routing" href="/services/lead-form-crm-connection/">
+<span>Lead form and CRM connection</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Simple CRM Automation One-time project crm automations workflow notification sales lead follow up" href="/services/simple-crm-automation/">
+<span>Simple CRM automation</span>
+<small>Example · One-time project</small>
+</a></li>
+<li><a class="gsv-result" data-tags="Clean Contact Import One-time project crm contact data list csv import migration" href="/services/clean-contact-import/">
+<span>Clean contact import</span>
+<small>Example · One-time project</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-9">
+<summary><span>Website calculators</span><small>4</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags=" One-time project website online calculator cost estimate embed price range roof estimator" href="/services/simple-website-calculator/">
+<span>Simple website calculator</span>
+<small>Proposed · US$595 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project website online calculator lead generation estimate crm form cost" href="/services/lead-calculator/">
+<span>Lead calculator with CRM handoff</span>
+<small>Proposed · US$1,495 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project website online calculator advanced quote pricing estimate pdf crm estimator" href="/services/advanced-estimator/">
+<span>Advanced website estimator</span>
+<small>Proposed · US$2,995 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" Monthly website calculator support maintenance rate changes updates" href="/services/calculator-care/">
+<span>Calculator care</span>
+<small>Proposed · US$59 / month</small>
+</a></li>
+</ul>
+</details>
+<details class="gsv-collection" id="services-10">
+<summary><span>Custom apps &amp; care</span><small>6</small></summary>
+<ul>
+<li><a class="gsv-result" data-tags=" One-time project web browser app custom application checklist inspection tool pdf" href="/services/browser-workflow-tool/">
+<span>Browser workflow tool</span>
+<small>Proposed · US$4,900 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project web app customer client portal custom workflow dashboard login users" href="/services/client-web-portal/">
+<span>Single-company web portal</span>
+<small>Proposed · US$8,900 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project mobile app custom starter field checklist ios android photos store" href="/services/mobile-field-tool/">
+<span>Mobile field tool</span>
+<small>Proposed · US$9,900 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" One-time project mobile app custom team workflow ios android photos store database" href="/services/mobile-team-app/">
+<span>Mobile team app</span>
+<small>Proposed · US$14,900 once</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" Monthly web app maintenance update care fixes support" href="/services/web-app-care/">
+<span>Web app care</span>
+<small>Proposed · US$295 / month</small>
+</a></li>
+<li><a class="gsv-result" data-tags=" Monthly mobile app maintenance support store release updates crash" href="/services/mobile-app-care/">
+<span>Mobile app care</span>
+<small>Proposed · US$495 / month</small>
+</a></li>
+</ul>
+</details>
+</div>
+</div>
+<div class="gsv-tail"><a href="#service-catalog">Compare scopes by category <span aria-hidden="true">↓</span></a><a href="/#build-package">Compare plan prices <span aria-hidden="true">↗</span></a></div>
 </section>
-
-<footer class="gss-footer" id="site-footer">
-  <div class="footer-container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-badge"><img src="images/gss-logo-round-white.svg" width="88" height="88" loading="lazy" alt="Gain Street Strategy"></div>
-        <p class="footer-tagline">The marketing team built for the trades.<br>Serving contractors across Canada and the United States.</p>
-      </div>
-      <div>
-        <h5>Pages</h5>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Our work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5><a href="services.html">Services</a></h5>
-        <ul>
-          <li><a href="branding.html">Branding &amp; Design</a></li>
-          <li><a href="websites.html">Websites</a></li>
-          <li><a href="services.html#marketing">Marketing</a></li>
-          <li><a href="crm.html">CRM</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Contact</h5>
-        <ul>
-          <li><a href="tel:+12502582247">+1 250-258-2247</a></li>
-          <li><a href="mailto:info@gainstreetstrategy.com">info@gainstreetstrategy.com</a></li>
-          <li>Kelowna, BC</li>
-        </ul>
-        <div class="social-icons">
-          <a href="https://www.facebook.com/gainstreetstrategy/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-          <a href="https://www.instagram.com/gain.street/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="https://www.linkedin.com/company/gain-street-strategy/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© 2026 Gain Street Strategy<br>Built and managed by Gain Street Strategy</div>
-      <div class="footer-legal"><a href="mailto:info@gainstreetstrategy.com?subject=Privacy%20and%20terms%20question">Privacy and terms questions</a></div>
-    </div>
-  </div>
+<script id="gs-service-search" src="/wp-content/plugins/gain-street-studio-road/public/site-553403eca4fd16e5.js"></script>
+<div class="strip"><nav aria-label="Explore sections" class="wrap stops"><a href="/websites.html#managed-website">Websites</a><a href="/branding/">Branding &amp; design</a><a href="#marketing">Marketing</a><a href="/crm.html#gain-street-crm">CRM</a><a href="/industries/">Industries</a><a href="/resources/">Field guide</a></nav></div><section class="wrap section split" id="marketing"><div class="stack" id="get-found"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Marketing for contractors</p>
+<h2 id="marketing-heading">Reach the people <i>who hire you.</i></h2><p class="lead">Tell us which jobs you want and where your crews work. That gives us a way to choose the right channel.</p>
+<div class="route-lines"><a href="/seo/">Local search <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><p>Help a building owner find the right service nearby.</p>
+<a href="#monthly-advertising">Paid advertising <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><p>Promote a specific job, like leak repair, in the places you serve.</p>
+<a href="#monthly-content">Email, articles and social media <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><p>Share recent work or explain when to schedule an inspection.</p></div>
+<a class="linkline" href="/marketing.html" id="win-more-work">Marketing services <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div>
+<figure class="fan" id="social-example"><img alt="Centerpoint Connect social design about production." class="" decoding="async" height="1402" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/centerpoint-social-production-06919aecb1.webp" width="1122"/><img alt="Centerpoint Connect CRM social design." class="" decoding="async" height="1350" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/centerpoint-social-crm-e137018628.jpg" width="1080"/><img alt="Centerpoint Connect graphic about a focused market." class="" decoding="async" height="1402" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/centerpoint-social-growth-bfbed34584.webp" width="1122"/><figcaption id="work-example-heading">Social posts for Centerpoint Connect · Gain Street portfolio</figcaption></figure></section><section class="section wrap divide" id="service-examples"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Examples and scope</p><h2>Explore the work <i>in detail.</i></h2></div><div class="gallery numbered"><article><h3>SEO</h3><p class="bodycopy">Compare monthly work on local listings, service pages and search visibility.</p><a class="linkline" href="/seo/">Compare SEO tiers <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Graphic design</h3><p class="bodycopy">See a <a class="gsn-in-copy" href="/branding/">brand identity in use</a>, then compare a logo refresh with hourly design work.</p><a class="linkline" href="/graphic-design/">See design options <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Custom apps</h3><p class="bodycopy">Explore a client workspace, an internal workflow or a mobile starting point. Check where each example stops.</p><a class="linkline" href="/custom-apps/">Explore apps <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Website calculators</h3><p class="bodycopy">Give visitors a useful estimate before they speak with your team. Try the roof replacement example.</p><a class="linkline" href="/website-calculators/">View calculators <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Industry examples</h3><p class="bodycopy">See which questions a buyer asks and who follows up in 14 different businesses.</p><a class="linkline" href="/industries/">Explore the industries <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article><article><h3>Field guide</h3><p class="bodycopy">Use 100 short answers and practical checks to improve your website, marketing and lead handoffs.</p><a class="linkline" href="/resources/">Find a question <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></article></div></section><section class="wrap section divide" id="service-catalog"><div class="head"><p class="eyebrow"><img alt="" class="burst" decoding="async" height="24" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZmlsbD0iI2ZmYjcwMyIgZD0iTTIxIDBoNmwtLjUgMTcgMTEtMTMgNC42IDQuMkwzMCAyMGwxNi01IDEuNSA2LTE3IDMgMTcgNC0yIDYtMTYtNiAxMSAxMy01IDMuNUwyNiAzMGwxLjUgMTctNyAuNSAxLTE3LTExIDE0LTUtNCAxMi0xMy0xNiA2LTEuNC02TDE3IDI0IDAgMjFsMS40LTYgMTYuMyA1TDYgOGw1LTQgMTEgMTNaIi8+PC9zdmc+Cg==" width="24"/> Explore the catalogue</p><h2 id="catalog-heading">What do you <i>need help with?</i></h2><p class="lead">Open a category to see a sample scope. Services without prices are planning examples with availability to confirm. Compare the Website, Marketing CRM and bundle plans on our homepage.</p></div><nav aria-label="Browse services" class="localtop"><a href="#monthly-services">Monthly services ↓</a><a href="#one-time-projects">One-time projects ↓</a><a href="/marketing.html">Marketing overview</a></nav><section class="catalogue" id="monthly-services"><div><h3 id="monthly-services-heading">Monthly services</h3><p class="bodycopy">A new site, routine care for an existing one or ongoing help reaching customers.</p></div><div><details class="catalog-category" id="monthly-roofing-website">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-2707cb5b5e.png" width="64"/></span><span>Website + Marketing CRM · US$197/month</span></summary>
+<div class="service-detail-grid"><article class="service-detail-card"><h4>One website and one lead pipeline</h4><p>Up to 10 custom website pages included. No build fee. The package covers hosting, one quote form and one combined revision of up to 45 minutes. Choose a person to own each new inquiry.</p><p><a class="gsn-link" href="/websites.html#managed-website">See the website scope →</a></p><p class="gsv-follow"><a class="gsv-jump" href="/services/website-and-managed-crm/">Website + Marketing CRM <span aria-hidden="true">→</span></a></p></article><article class="service-detail-card"><h4>Month-to-month service</h4><p>US$197 per month. No annual commitment. Domain registration and renewal, usage fees and optional work are separate. Pages beyond ten require approval.</p><p><a class="gsn-link" href="/roofing-websites-and-crm/#get-started">Compare plans →</a></p><p class="gsv-follow"><a class="gsv-jump" href="/services/website-and-managed-crm/">Website + Marketing CRM <span aria-hidden="true">→</span></a></p></article></div>
+</details><details class="catalog-category" id="monthly-website">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-2707cb5b5e.png" width="64"/></span><span>Care for an existing website</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Website Care Essentials</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>We handle routine updates, backups and uptime monitoring for a compatible site of up to 15 pages. Eligible brochure sites include standard hosting.</p>
+<p>Care starts with a compatibility, access and backup check. Content changes and migrations are separate projects.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-care-essentials/">Website Care Essentials <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Website Care Managed</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get Essentials care plus up to 30 minutes of text and image edits each month on an eligible site.</p>
+<p>Choose this if you need small copy or image updates alongside technical care. New pages and redesigns are scoped separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/managed-website-care/">Managed website care <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="monthly-crm">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/crm-3ceb2cbefa.png" width="64"/></span><span>CRM and lead follow-up</span></summary>
+<div class="service-detail-grid"><article class="service-detail-card"><h4>Marketing CRM · US$97/month</h4><p>Month to month. One workspace, up to three users, a standard pipeline and one training hour. Access help covers 15 minutes each month. No website, managed setup or migration. Usage is separate.</p><p><a class="gsn-link" href="/crm.html#connected-workspace">Compare CRM plans →</a></p><p class="gsv-follow"><a class="gsv-jump" href="/services/self-managed-crm/">Self-managed CRM <span aria-hidden="true">→</span></a></p></article><article class="service-detail-card"><h4>Managed CRM in the US$197/month bundle</h4><p>One workspace for up to five people, one pipeline, two simple workflows and a supported calendar. Up to 500 approved contacts. The bundle is billed month to month.</p><p><a class="gsn-link" href="/roofing-websites-and-crm/#process">See setup and support →</a></p><p class="gsv-follow"><a class="gsv-jump" href="/services/managed-crm-setup/">Managed CRM in the bundle <span aria-hidden="true">→</span></a></p></article></div>
+</details><details class="catalog-category" id="monthly-search">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/search-5e9b3a5838.png" width="64"/></span><span>Local search and SEO</span></summary>
+<div class="service-detail-grid"><article class="service-detail-card"><h4>Basic · Proposed US$397/month</h4><p>One location. Refresh one existing page, publish two Business Profile updates, track ten queries, address up to 30 minutes of technical issues and report each month.</p><p><a class="gsn-link" href="/seo/#local-seo">See Basic SEO →</a></p><p class="gsv-follow"><a class="gsv-jump" href="/services/basic-local-seo/">Basic local SEO <span aria-hidden="true">→</span></a></p></article><article class="service-detail-card"><h4>Premium · Proposed US$897/month</h4><p>One location. Refresh two pages, write one new page up to 800 words, publish four profile updates, track 25 queries, allow two hours for technical fixes and review results monthly. The SEO term, any extra page fees and how new pages count toward the website package’s ten included pages still need confirmation.</p><p><a class="gsn-link" href="/seo/#compare">Compare both tiers →</a></p><p class="gsv-follow"><a class="gsv-jump" href="/services/premium-local-seo/">Premium local SEO <span aria-hidden="true">→</span></a></p></article></div>
+</details><details class="catalog-category" id="monthly-advertising">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/advertising-36916184d4.png" width="64"/></span><span>Paid advertising</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Google Search Ads Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Reach people searching for your services with campaign setup, search-term and bid reviews, ad testing and monthly reporting.</p>
+<p>For one account and market, with up to two Search campaigns and standard conversion tracking. Your ad spend is separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/google-search-ads-management/">Google Search Ads management <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Meta Ads Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Run Facebook and Instagram campaigns with creative variations from your supplied materials, ongoing adjustments and reporting.</p>
+<p>For one account and market, with up to two campaigns and four static variations a month from materials you provide. Your ad spend is separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/meta-ads-management/">Meta ads management <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>TikTok Ads Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Adapt your existing video footage for TikTok campaigns, then monitor and adjust performance.</p>
+<p>For one account and market, with up to two campaigns and six simple video adaptations a month. Filming and ad spend are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/tiktok-ads-management/">TikTok ads management <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Reddit Ads Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Test ad copy and static creative in relevant Reddit audiences, with campaign adjustments and reporting.</p>
+<p>For one account and market, with up to two campaigns and four copy or image variations a month. Organic posting and moderation are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/reddit-ads-management/">Reddit ads management <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>LinkedIn Ads Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Reach commercial buyers with LinkedIn campaigns, static ad variations and a LinkedIn lead form.</p>
+<p>For one account and market, with up to two campaigns and four static variations a month. CRM integration and outbound prospecting are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/linkedin-ads-management/">LinkedIn ads management <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Streaming TV Ads Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Run campaigns in one market on an eligible connected TV platform using your finished videos, with reporting where the platform supports it.</p>
+<p>We check platform availability and available measurement first. The service covers up to two campaigns using two finished videos you supply.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/streaming-tv-ads-management/">Streaming TV ads management <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="monthly-content">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/content-ea2bf482a7.png" width="64"/></span><span>Content and social media</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Blog Content</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Plan and publish two researched articles each month, with an editorial calendar and a review of how the content is doing.</p>
+<p>Each article is typically 800–1,200 words and includes editing and search metadata. Your team reviews technical claims before publication.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/monthly-blog-content/">Monthly blog content <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Email Campaigns</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Plan, write and schedule two emails each month for contacts who have opted in. Review audience segments and results to improve future sends.</p>
+<p>Includes an initial audience and permission review, a reusable template and monthly reporting for up to two segments.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/monthly-email-campaigns/">Monthly email campaigns <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Social Media Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Create eight unique image posts each month, adapted for two channels, with captions, scheduling, basic comment review and a monthly summary.</p>
+<p>Includes a profile review, brand voice and templates to get started, plus up to one hour of comment review each month.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/social-media-management/">Social media management <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="monthly-ai">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/ai-02278e52fa.png" width="64"/></span><span>AI assistants</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Custom GPT Maintenance</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Keep one internal GPT current with approved reference documents, monthly updates and limited support. Your team reviews its answers.</p>
+<p>Initial setup includes instructions, approved reference material and test prompts. Monthly maintenance covers one update batch of up to five documents.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/custom-gpt-maintenance/">Custom GPT maintenance <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Website AI Assistant Care</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Maintain a website FAQ assistant with approved updates, limited support and a clear handoff to your team when a visitor needs help.</p>
+<p>Initial setup includes branding, approved FAQs and test questions. Monthly care covers one update batch of up to five pages and up to 30 minutes of support.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-ai-assistant-care/">Website AI assistant care <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details></div></section><section class="catalogue" id="one-time-projects"><div><h3 id="one-time-projects-heading">One-time projects</h3><p class="bodycopy">Choose a specific piece of work, from a new identity to a lead form connection.</p></div><div><details class="catalog-category" id="project-websites">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/website-2707cb5b5e.png" width="64"/></span><span>Websites and landing pages</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>One-time website project</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Define the one-time project and handoff separately. For monthly service, the US$147 Website and the US$197 bundle each include up to ten custom WordPress pages.</p>
+<p><a class="link-amber" href="/websites.html#pricing">Review site scope →</a></p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-project/">One-time website project <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Campaign Landing Page</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Give a campaign one mobile-friendly page with your supplied content, a lead form and tracking for one conversion.</p>
+<p>Built for one campaign or offer, with up to six sections. Original copy and advanced integrations can be discussed separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/campaign-landing-page/">Campaign landing page <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Additional Standard Web Page</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>The managed website includes up to ten pages. Additional pages need separate scope and pricing. This example uses an approved layout and your supplied content.</p>
+<p>A fit for adding a service, project or location page to an existing design. New layouts or custom features need their own scope.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/additional-website-page/">Additional website page <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Website Page Copy</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get up to 600 words for one page, including a headline, call to action and search metadata.</p>
+<p>Use this when you have the facts but need help turning them into a clear service or company page. Design and build are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-page-copy/">Website page copy <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Website Refresh</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Update the look and supplied text on up to five pages within your existing site design.</p>
+<p>A fit for updating an established site while keeping the current platform and page structure.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-refresh/">Website refresh <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Website Migration</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Move up to ten standard pages between compatible platforms, with redirect mapping and checks for links and forms.</p>
+<p>Includes mapping up to 20 redirects and helping switch the domain over. Email, stores and custom databases need their own migration plan.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-migration/">Website migration <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="project-brand">
+<summary><span class="service-category-icon" id="look-the-part"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/brand-7231cd2a6e.png" width="64"/></span><span>Brand and identity</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Starter Logo Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Choose from two initial directions and get final logo files for the selected design in colour, black and white.</p>
+<p>Includes SVG, PDF and transparent PNG files for use on your website, print material and signage.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/starter-logo-design/">Starter logo design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>New logo and four-page brand guide</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Start with a logo, colour palette, type pairing and a short guide your team can use to stay consistent.</p>
+<p>This project includes a new logo. If you already own a logo, compare the compact brand kit.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/logo-and-brand-guide/">New logo and four-page brand guide <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Extended brand guidelines</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Document your existing logo, colours, type and image examples in a short guide for your team and suppliers.</p>
+<p>A fit when you already have an identity and need up to 12 pages of practical guidance. The project uses your existing brand.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extended-brand-guidelines/">Extended brand guidelines <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="project-print">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/print-1dc438d77c.png" width="64"/></span><span>Sales and print design</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Business Card Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one double-sided print-ready design with versions for two team members.</p>
+<p>You receive a print-ready PDF. Arrange printing and delivery separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/business-card-design/">Business card design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Email Signature</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one branded signature layout personalised for up to five staff, with installation instructions.</p>
+<p>Use this to give a small team a consistent email signature. The handover includes instructions each team member can follow.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/email-signature-design/">Email signature design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Sell Sheet or Flyer</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Turn your supplied information into a one-page handout you can print or share digitally.</p>
+<p>Includes light edits to your copy and a PDF for both printing and sharing.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/sell-sheet-flyer-design/">Sell sheet or flyer design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Brochure Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Use an existing layout to turn your finished copy and images into a trifold or four-page brochure.</p>
+<p>Includes a print-ready and digital PDF. A custom brochure design or original writing is scoped separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/brochure-design/">Brochure design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Capability Statement</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Summarise your qualifications, services and project experience in up to two pages for bid teams and commercial buyers.</p>
+<p>We organise the qualifications, service details and project facts you supply, then deliver a PDF and an editable file.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/capability-statement/">Capability statement <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Proposal Template</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get an editable layout for up to eight pages, with room for your company overview, project scope and acceptance.</p>
+<p>A fit for repeatable bids or estimates. Your team can edit the template for each project.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/proposal-template/">Proposal template <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Presentation Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Turn your supplied content into up to ten editable slides with a consistent design and simple charts.</p>
+<p>Receive an editable presentation and a PDF. We can turn supplied data into simple charts.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/presentation-design/">Presentation design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Case Study</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Turn supplied project facts and photos into a short written and designed case study for your sales team.</p>
+<p>Use it to explain the job, what your crew did and the outcome you can substantiate. Includes a designed PDF of up to two pages.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/case-study-production/">Case study writing and design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Postcard or Mailer Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get copy and a print-ready design for one double-sided mailer using your brief.</p>
+<p>Includes one vendor specification check. Choose this when you already have a plan for printing and mailing.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/postcard-mailer-design/">Postcard or mailer design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Direct Mail Campaign</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one mailer designed and coordinated with a vendor, with proof review and up to 2,500 addresses supplied by you.</p>
+<p>Includes a vendor handoff. List preparation, printing, postage and fulfilment are arranged separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/direct-mail-campaign/">Direct mail campaign <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Print Ad Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one print-ready ad built to a publisher’s specifications using your supplied materials.</p>
+<p>Choose this when you already have an ad placement and need creative that matches the publisher’s size.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/print-ad-design/">Print ad design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Print Placement Management</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one print ad designed and coordinated with one publisher for up to two placements.</p>
+<p>Includes the ad design, a specification check and coordination with the publisher. Publication and printing are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/print-placement-management/">Print placement management <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Signage or Banner Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get a print-ready layout for one sign or banner using your existing logo, copy and imagery.</p>
+<p>Use it for a job-site sign, banner or other agreed size. Fabrication and installation are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/signage-banner-design/">Signage and banner design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Social Template Pack</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get six editable image templates and sample copy so your team can create consistent posts.</p>
+<p>Templates are delivered in one agreed design tool. Your team can edit and post them when needed.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/social-template-pack/">Social media template pack <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="project-content">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/content-ea2bf482a7.png" width="64"/></span><span>Content and video</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Single Blog Article</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one researched article written, edited and uploaded to your existing site, with search metadata.</p>
+<p>Typically 800–1,200 words. You provide or approve technical facts before the article goes live.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/single-blog-article/">Single blog article <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Single Email Campaign</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one email written, tested and scheduled in your existing template for one audience that has opted in.</p>
+<p>For one permission-based audience in a supported platform. Ongoing send planning and automated sequences are separate services.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/single-email-campaign/">Single email campaign <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Static Ad Creative Pack</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Adapt one design direction into four static ad variations using your supplied materials and short copy.</p>
+<p>A fit when you already have images or other assets and need creative for a campaign. Ad management is separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/static-ad-creative-pack/">Static ad creative pack <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Short Video Edit</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Turn supplied footage into a video of up to 60 seconds, with branded titles and captions.</p>
+<p>Works from up to ten minutes of source footage. You get one version sized for the agreed channel.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/short-video-edit/">Short video editing <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Business or Project Video Edit</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Turn supplied footage into a video of up to three minutes that tells your company or project story.</p>
+<p>Works from up to 30 minutes of footage. Includes titles, captions and one agreed video format.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/business-project-video/">Business or project video editing <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Simple Motion Graphic</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Bring your logo, text and still images to life in a short animation of up to 15 seconds.</p>
+<p>A fit for a simple logo reveal, announcement or title card. You get one design sized for the agreed channel.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/simple-motion-graphic/">Simple motion graphics <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="project-crm">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/workflow-530d42b83d.png" width="64"/></span><span>CRM and automation</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Separate CRM setup example</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Set up a workspace for up to five users with a pipeline, calendar, two simple workflows, import of up to 500 clean contacts and a team handover.</p>
+<p>Use it to get a new CRM workspace ready and train the team to take over. Ongoing access and support are scoped separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/standalone-crm-setup/">Standalone CRM setup <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Additional CRM Pipeline</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Add a pipeline with up to eight stages, agreed fields and a simple dashboard view in your existing CRM.</p>
+<p>A fit for separating a different kind of work, such as roof repairs and replacement enquiries, in your existing workspace.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/additional-crm-pipeline/">Additional CRM pipeline <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Lead Form and CRM Connection</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Connect one website form to a supported CRM and test that enquiries and notifications arrive as expected.</p>
+<p>Includes field mapping and a test submission. Custom APIs and payment forms require a separate scope.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/lead-form-crm-connection/">Lead form and CRM connection <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Simple CRM Automation</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Build and test one workflow for a specific trigger and up to five actions, with handover notes for your team.</p>
+<p>A fit for a straightforward notification or handoff. Complex logic or integrations need their own scope.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/simple-crm-automation/">Simple CRM automation <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Email Template Design</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get one reusable, mobile-friendly template built and tested in your supported email platform.</p>
+<p>Includes a test send. Campaign writing and sending are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/email-template-design/">Email template design <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Email Nurture Sequence</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Write and set up three timed emails for one audience in your existing automation platform.</p>
+<p>Includes timing and testing in your existing platform. A fit for following up with people who have asked to hear from you.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/email-nurture-sequence/">Email nurture sequence <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Clean Contact Import</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Map and import up to 500 prepared contacts from one file, then spot-check the records in your CRM.</p>
+<p>Your team supplies a clean file and confirms permission to use the records. Ongoing syncing and data cleanup are separate.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/clean-contact-import/">Clean contact import <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="project-strategy">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/strategy-05a7ebe3b2.png" width="64"/></span><span>Analytics, strategy and training</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Analytics and Conversion Setup</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Set up standard analytics for one website and test tracking for up to three key clicks or form submissions.</p>
+<p>Includes testing and handover. A fit when you want to know whether visitors call, click or submit a form.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/analytics-conversion-setup/">Analytics and conversion setup <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Marketing Dashboard Setup</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Bring up to ten agreed metrics from up to three supported sources into one dashboard your team can use.</p>
+<p>Includes a 30-minute handover. Custom data connections and advanced attribution need their own scope.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/marketing-dashboard-setup/">Marketing dashboard setup <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Website and Search Audit</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Get prioritised findings and a review call after an assessment of one site of up to 25 pages and one Google Business Profile.</p>
+<p>Includes a 45-minute findings review. Use it to decide what to fix first before starting implementation.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/website-search-audit/">Website and search audit <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Marketing Strategy Session and Plan</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Use a 90-minute workshop to set priorities and leave with a 90-day marketing action plan for one business and market.</p>
+<p>We review the material you supply and help you prioritise what to do next. Campaign execution is a separate scope.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/marketing-strategy-plan/">Marketing strategy session and plan <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Remote Platform Training</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Train up to five team members on one supported website, CRM or email tool in a live one-hour session with reference notes.</p>
+<p>A fit when your team needs to learn one tool or workflow together. The session includes quick-reference notes.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/remote-platform-training/">Remote platform training <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details><details class="catalog-category" id="project-add-ons">
+<summary><span class="service-category-icon"><img alt="" decoding="async" height="64" loading="lazy" src="/wp-content/plugins/gain-street-studio-road/art/add-ons-ef28bddb01.svg" width="64"/></span><span>Optional add-ons</span></summary>
+<div class="service-detail-grid">
+<article class="service-detail-card">
+<h4>Extra Revision Round</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Review another round of changes within the approved project scope.</p>
+<p>Choose this when the team has another set of feedback on the agreed deliverable.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extra-revision-round/">Extra revision round <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Extra Collateral Page</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Add a page to an approved design using your supplied copy.</p>
+<p>A fit for extending a brochure or similar piece with the same layout.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extra-collateral-page/">Extra collateral page <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Extra Presentation Slide</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Add a slide to an approved deck using its existing theme and your supplied content.</p>
+<p>Keep the deck visually consistent when you need one more topic or example.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extra-presentation-slide/">Extra presentation slide <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Extra Print or Ad Size</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Resize an approved static design for another placement.</p>
+<p>Use it when a publisher or ad placement needs a different size of the same artwork.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extra-print-ad-size/">Extra print or ad size <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Extra Video Format</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Reframe an approved edit for one more screen shape.</p>
+<p>Useful when the same edit needs to work on another channel, such as a vertical feed.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extra-video-format/">Extra video format <span aria-hidden="true">→</span></a></p></article>
+<article class="service-detail-card">
+<h4>Extra Website or Support Time</h4><span class="gsn-scope-status">Example scope · Ask about availability</span>
+<p>Arrange additional time for minor edits or support on your existing compatible setup.</p>
+<p>Use it for an agreed set of minor changes or questions. Larger development work is scoped separately.</p>
+<p class="gsv-follow"><a class="gsv-jump" href="/services/extra-website-support/">Extra website support time <span aria-hidden="true">→</span></a></p></article>
+</div>
+</details></div></section></section><section class="dark"><div class="wrap section spread"><div><h2 id="last-title">See the total <i>as you go.</i></h2>
+<p class="lead">Compare the monthly Website, Marketing CRM and bundled plans. Other services have their own scope and cost.</p></div><div class="actions"><a class="btn" href="/roofing-websites-and-crm/#get-started">Compare plans <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a><a class="linkline" href="/contact.html#book-a-call">Contact information <svg aria-hidden="true" class="arrow" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></a></div></div></section>
+</div>
+<footer id="site-footer"><div class="wrap footrow"><a aria-label="Gain Street homepage" href="/"><img alt="Gain Street" class="wordmark" decoding="async" height="46" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDMwLjYuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMCIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA1NzkuOSAxMTUuOSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgNTc5LjkgMTE1Ljk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojRkZCNzAzO30KCS5zdDF7ZmlsbDojMDYzMTUyO30KPC9zdHlsZT4KPGc+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk3LjEsODcuOGwwLjEtMzcuMWwyMy43LDM3LjFIMjM4bC0wLjItNjEuNWwtMTQuNywwYzAsMC0wLjEsMzguNSwwLDQwLjJjLTEuMi0xLjMtMjYuMi00MC4zLTI2LjItNDAuMwoJCWwtMTQuNiwwbC0wLjIsNjEuNUgxOTcuMXoiLz4KCTxwb2x5Z29uIGNsYXNzPSJzdDAiIHBvaW50cz0iMTcyLjYsODcuOCAxNzIuNCwyNi4zIDE1Ny44LDI2LjMgMTU4LjIsODcuOCAJIi8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIuOSw4Ny44YzAsMCw3LjEsNC41LDE2LjksNC4zYzkuOC0wLjIsMTctNC4zLDE3LTQuM2MwLjYtMC4zLDEuNi0wLjksMS45LTEuMWM1LjYtNC4xLDkuNS0xMC4yLDEwLjEtMTcuNQoJCWMwLjQtNC43LDAuMS05LjIsMC4xLTE0bC0yOS42LDBsMC4xLDExLjJMNzQsNjYuNWMwLjYsNC0xLjcsNy40LTQuOSw5LjVjLTcuMiw0LjktMTYuMiwzLjMtMjEuNC0zLjlDNDIsNjQuNSw0MS44LDU0LDQ3LDQ1LjkKCQljMy4xLTQuOCw4LjItNy44LDEzLjgtNy42YzUuNSwwLjIsMTAuNCwyLjksMTMuOCw4LjJDNzgsNDIuOSw4MSwzOS43LDg0LjEsMzZjLTcuOS05LjItMTkuNS0xMi41LTMxLjEtMTAuMwoJCWMtMTUuMiwyLjgtMjUuMywxNi45LTI1LjQsMzIuMWMtMC4xLDkuNywyLjksMTguMSw5LjYsMjUuMUMzOS4xLDg1LDQxLjksODcuMSw0Mi45LDg3Ljh6Ii8+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTA2LjEsODcuOGwzLjUtOS42bDI0LjksMGwzLjYsOS42aDE2LjFsLTI1LjYtNjEuNmwtMTMuNCwwLjFMOTIuNSw4Mi43Yy0xLjEsMi44LTEuNSwzLjUtMi4zLDUuMUgxMDYuMXoKCQkgTTEyMiw0NS44bDcuMywxOS4ybC0xNC42LDAuMkMxMTQuNyw2NS4yLDEyMC45LDQ2LjcsMTIyLDQ1Ljh6Ii8+CjwvZz4KPGcgaWQ9Il94MzlfVmlpMk9fMDAwMDAwOTk2NTcyNjE2ODQ5ODAxMTE4MTAwMDAwMDk3OTA3ODA0NzMzMDM0MDQ2ODdfIj4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNzIuMyw2Mi45bDIwLjYsMjQuOGwtMTcuNiwwLjRsLTE4LjUtMjMuNkwzNTYuMyw4OGwtMTMuOCwwbC0wLjEtNjEuNmwyNS43LDAuMWMxLjgsMCwzLjUsMC4zLDUuMiwwLjkKCQkJYzMuNiwxLjQsNi43LDMuOSw4LjcsNy4zYzQuMyw3LjMsMy40LDE2LjYtMi4yLDIyLjljLTEsMS4xLTIuMiwyLTMuNSwyLjhMMzcyLjMsNjIuOXogTTM2OS4zLDQ4YzAuNC0xLjksMC4yLTMuOS0wLjQtNS44CgkJCWMtMC42LTEuNy0xLjgtMy4xLTMuNS0zLjdjLTIuOS0xLjEtNi0xLjItOS0wLjJsMCwxNUMzNjEuMiw1My42LDM2OC4xLDU0LDM2OS4zLDQ4eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDc0LDYzLjMgNDUzLjgsNjMuNCA0NTMuOCw3NS41IDQ2My44LDc1LjUgNDc0LjcsNzUuNiA0NzQuOCw4OCA0MzkuNCw4OC4xIDQzOS4zLDI2LjQgNDc0LjgsMjYuNSAKCQkJNDc0LjgsMzguNCA0NTMuOCwzOC40IDQ1My44LDUwLjYgNDc0LDUwLjkgCQkiLz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMjgwLjksODYuNGMtNCwxLjgtOC4xLDIuNy0xMi40LDIuOWMtOC43LDAuNC0xNy4zLTIuNi0yNC4xLTguMmMyLjEtNC4xLDQuMy03LjksNy0xMS42bDUuMSwzLjEKCQkJYzIuMiwxLjIsNC40LDIuMyw2LjgsMy4yYzMsMC44LDYuMiwwLjYsOC45LTAuOWMxLjUtMC44LDIuNy0yLjEsMy0zLjljMC4zLTIuMy0xLTQuNS0zLTUuNmwtMTMuOC03LjMKCQkJYy02LjktMy43LTEwLjYtMTEuNy04LjItMTkuNGMxLjctNS41LDUuOS05LjksMTEuMy0xMmMyLjYtMSw1LjItMS41LDguMS0xLjdjNi45LTAuMiwxMy43LDEuOSwxOS40LDUuOUwyODMuMyw0MgoJCQljLTMuNC0yLTYuOS0zLjQtMTAuOC00Yy0xLjctMC4yLTMuMy0wLjItNC45LDAuMmMtMi4xLDAuNS0zLjYsMS45LTQuMSw0Yy0wLjMsMS41LDAuMSwyLjksMS4yLDMuOWMxLDEsMi4yLDEuOSwzLjYsMi41bDUuOCwyLjcKCQkJYzIuMSwxLDQuMSwxLjksNiwzYzIuMiwxLjIsNC4xLDIuNiw1LjksNC4zYzMuNSwzLjMsNS4zLDgsNC44LDEyLjlDMjkwLjEsNzcuOSwyODcsODMuNywyODAuOSw4Ni40eiIvPgoJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iNDEwLjMsNjMuNSA0MTAuMyw3NS40IDQxOC4xLDc1LjUgNDMwLjksNzUuNiA0MzEsODggMzk2LjIsODguMSAzOTYuMiw0Ni42IDM5Ni4yLDI2LjUgNDMxLDI2LjQgCgkJCTQzMSwzOC40IDQxMC40LDM4LjQgNDEwLjIsNTAuNyA0MzAuMyw1MC44IDQzMC41LDYzLjMgCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjMyMi40LDQ4LjggMzIyLjUsODguMSAzMDguMiw4OCAzMDguMSwzOC43IDI5My41LDM4LjIgMjkzLjUsMjYuNSAzMzYuOSwyNi41IDMzNi44LDM4LjMgMzIyLjUsMzguNSAKCQkJCQkiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QxIiBwb2ludHM9IjUwNy43LDg3LjkgNDkzLjgsODguMSA0OTMuNyw2MS45IDQ5My42LDM4LjQgNDc5LjIsMzguMyA0NzkuMiwyNi41IDUyMi4zLDI2LjUgNTIyLjEsMzguNiAKCQkJNTA3LjgsMzguNiAJCSIvPgoJPC9nPgo8L2c+CjxjaXJjbGUgY2xhc3M9InN0MCIgY3g9IjUzMy4zIiBjeT0iNzguNiIgcj0iOS44Ii8+Cjwvc3ZnPgo=" width="230"/></a><div class="footlinks"><a href="/websites.html">Websites</a><a href="/crm.html">CRM</a><a href="/marketing.html">Marketing</a><a href="/roofing-websites-and-crm/#get-started">Compare plans</a></div><span>Gain Street Strategy</span></div></footer>
+<script>
+(()=>{const host=document.getElementById('gain-edition');
+ const reveal=()=>{if(!location.hash)return;const el=document.getElementById(location.hash.slice(1));if(!el||!host.contains(el))return;
+ const d=el.closest('details');if(d){d.open=true;requestAnimationFrame(()=>d.scrollIntoView({block:'start'}))}};
+ window.addEventListener('hashchange',reveal);reveal();})();
+</script>
+</div>
+</div></main>
+</div>
+<footer aria-label="Gain Street site directory" id="gs-directory">
+<div class="gsn-inside">
+<div class="gsn-frontline">
+<div><span class="gsn-town">Kelowna, British Columbia</span><p>Gain Street <em>Strategy</em></p></div>
+<a class="gsn-build" href="/#build-package">Compare plans ↗</a> </div>
+<nav aria-label="All pages" class="gsn-index">
+<div><strong>Services</strong>
+<a aria-current="page" class="gsn-link" href="/services/">All services</a><a class="gsn-link" href="/websites.html">Managed websites</a><a class="gsn-link" href="/crm.html">Gain Street CRM</a><a class="gsn-link" href="/marketing.html">Marketing</a><a class="gsn-link" href="/seo/">Local SEO</a><a class="gsn-link" href="/branding/">Brand identity</a><a class="gsn-link" href="/branding-design.html">Design projects</a><a class="gsn-link" href="/graphic-design/">Graphic design</a><a class="gsn-link" href="/custom-apps/">Custom apps</a><a class="gsn-link" href="/website-calculators/">Website calculators</a></div>
+<div><strong>Industries</strong>
+<a class="gsn-link" href="/industries/">All 14 industries</a><a class="gsn-link" href="/roofing-websites-and-crm/">Roofing</a><a class="gsn-link" href="/gutter-guard-website-crm/">Gutter guards</a><a class="gsn-link" href="/exterior-remodeling-website-crm/">Exterior remodeling</a><a class="gsn-link" href="/home-services-website-and-crm/">Home services</a><a class="gsn-link" href="/crane-rigging-website-crm/">Crane &amp; rigging</a><a class="gsn-link" href="/metal-fabrication-website-crm/">Metal fabrication</a><a class="gsn-link" href="/trades-website-and-crm/">Specialty trades</a><a class="gsn-link" href="/marine-detailing-website-crm/">Marine detailing</a></div>
+<div><strong>More industries</strong>
+<a class="gsn-link" href="/flight-school-website-crm/">Flight schools</a><a class="gsn-link" href="/education-training-website-crm/">Education &amp; training</a><a class="gsn-link" href="/coaching-consulting-website-crm/">Coaching &amp; consulting</a><a class="gsn-link" href="/tattoo-studio-website-crm/">Tattoo studios</a><a class="gsn-link" href="/b2b-software-website-crm/">B2B software</a><a class="gsn-link" href="/makers-website-and-crm/">Product brands</a></div>
+<div><strong>Explore</strong>
+<a class="gsn-link" href="/results.html">Our work</a><a class="gsn-link" href="/resources/">The field guide</a><a class="gsn-link" href="/roof-replacement-calculator/">Roof cost calculator</a><a class="gsn-link" href="/website-questionnaire.html">Website questionnaire</a><a class="gsn-link" href="/about.html">About Gain Street</a><a class="gsn-link" href="/contact.html">Contact us</a><a class="gsn-link" href="/">Home</a></div>
+</nav>
+<div class="gsn-utils"><span>Pumpkin Sooper</span><a class="gsn-link" href="/jackscomicbooks/">Jack’s Comic Books</a><a class="gsn-link" href="/pumpkin-sooper-support.html">App support</a><a class="gsn-link" href="/pumpkin-sooper-privacy.html">Game privacy</a></div>
+<div class="gsn-base">
+<span>© 2026 Gain Street Strategy</span>
+<a class="gsn-link" href="/contact.html#review-privacy">Privacy &amp; service terms</a> <a class="gsn-top" href="#main">Back to top ↑</a>
+</div>
+</div>
 </footer>
-
-<script>
-(function(){
-  var targets = document.querySelectorAll('h1, h2');
-  if('IntersectionObserver' in window){
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){
-          entry.target.classList.add('in-view');
-          io.unobserve(entry.target);
-        }
-      });
-    },{threshold:0.1,rootMargin:'0px 0px -10% 0px'});
-    targets.forEach(function(el){ io.observe(el); });
-  } else {
-    targets.forEach(function(el){ el.classList.add('in-view'); });
-  }
-
-})();
-</script>
-
-<script>
-function openLinkedServiceCategory() {
-  const target = document.getElementById(window.location.hash.slice(1));
-  const category = target?.closest('details.catalog-category');
-  if (category) category.open = true;
-}
-
-openLinkedServiceCategory();
-window.addEventListener('hashchange', openLinkedServiceCategory);
-</script>
-</body>
+<script id="gainstreet-native-js" src="/wp-content/themes/gainstreet-native/assets/site.js?ver=1.0.0"></script>
+<script id="gs-journey" src="/wp-content/plugins/gain-street-studio-road/public/site-43acf2dcafe7bf71.js"></script></body>
 </html>

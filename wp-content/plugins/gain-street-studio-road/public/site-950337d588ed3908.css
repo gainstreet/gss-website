@@ -1,0 +1,51 @@
+/* Client marks on uncoated white. A fixed optical field fits wide wordmarks and emblems
+   without stretching any artwork. No carousel, tracking scripts or remote dependencies. */
+#clients.gsc-press{display:block;isolation:isolate;position:relative;width:100%;max-width:none;margin:0;padding:clamp(3.4rem,6.2vw,6.5rem) 0;background:#fff;color:#112f4b;scroll-margin-top:0;border-block:1px solid #112f4b22;font-family:Montserrat,Arial,sans-serif}
+#clients.gsc-press:focus-visible{outline:3px solid #b37300;outline-offset:-4px}
+#clients .gsc-inner{box-sizing:border-box;width:min(89%,1510px);max-width:none;margin-inline:auto}
+#clients.gsc-complete .gsc-inner{width:min(89%,1296px)}
+#clients .gsc-heading{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.85rem 2rem;margin:0 0 clamp(1.5rem,3vw,3.2rem);text-align:left}
+#clients .gsc-overline{display:flex;align-items:center;gap:.76rem;margin:0 0 .95rem;padding:0;font:750 .8125rem/1.35 Montserrat,Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#204562}
+#clients .gsc-overline::before{content:"";display:block;width:2.55rem;height:5px;background:#ffb703;transform:skew(-22deg);margin-left:.1rem}
+#clients #gsc-title{max-width:100%;padding:0;margin:0;color:#112f4b;text-align:left;letter-spacing:-.047em;font:800 clamp(2.25rem,3.65vw,4.2rem)/1.07 Montserrat,Arial,sans-serif;text-wrap:balance}
+#clients .gsc-explore{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+#clients a.gsc-link{display:inline-flex;justify-content:flex-start;align-items:center;gap:.6rem;min-height:44px;padding:5px 0;box-sizing:border-box;color:#112f4b;font:700 .9375rem/1.32 Montserrat,Arial,sans-serif;text-decoration:underline solid #bd8303 2px;text-underline-offset:6px}
+#clients .gsc-link::after{content:"";display:block;width:.55em;height:.55em;border-right:.145em solid currentColor;border-top:.145em solid currentColor;transform:rotate(45deg);margin-right:.25rem}
+#clients .gsc-explore .gsc-link::after{transform:rotate(-45deg);margin-top:.28rem}
+#clients .gsc-link:hover{color:#855400;text-decoration-color:currentColor}
+#clients .gsc-link:focus-visible{outline:solid 3px #112f4b;outline-offset:4px;border-radius:2px}
+#clients .gsc-roster{--cols:6;display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;list-style:none;margin:0;padding:0;max-width:none;background:#fff;border-block:1px solid #d2dae0}
+#clients.gsc-complete .gsc-roster{--cols:5;border-bottom:0}
+#clients .gsc-logo{display:flex;position:relative;flex:0 0 calc(100% / var(--cols));padding:clamp(20px,2vw,34px) 0;min-width:0;box-sizing:border-box;margin:0;list-style:none;align-items:center;flex-direction:column;gap:1rem}
+#clients.gsc-complete .gsc-logo{border-bottom:1px solid #dbe1e5}
+#clients .gsc-logo::before,#clients .gsc-logo::after{content:none}
+#clients .gsc-art{position:relative;isolation:isolate;display:flex;justify-content:center;align-items:center;flex:none;width:min(84%,215px);aspect-ratio:2.03;min-width:0;overflow:hidden;margin:0 auto;padding:0}
+#clients .gsc-art img{display:block;position:relative;inset:auto;min-width:0;min-height:0;width:var(--gsc-w);height:var(--gsc-h);max-height:none;max-width:none;flex:0 0 auto;object-fit:contain;object-position:center;aspect-ratio:auto;box-shadow:none;background:none;border:0;border-radius:0;filter:none;transform:none;margin:0;padding:0}
+#clients .gsc-reverse .gsc-art{width:min(78%,199px);background:#112f4b;aspect-ratio:2.08;margin-block:auto}
+#clients .gsc-seal .gsc-art img{width:auto;clip-path:circle(49.6%)}
+#clients .gsc-name{display:block;font:600 .875rem/1.45 Montserrat,Arial,sans-serif;letter-spacing:-.012em;overflow-wrap:break-word;text-align:center;text-wrap:balance;padding:0 .57rem;margin:0 auto;max-width:100%;color:#324f66}
+@media(max-width:1150px){#clients .gsc-roster{--cols:3}#clients.gsc-complete .gsc-roster{--cols:4}#clients .gsc-art{width:min(81%,195px)}#clients .gsc-reverse .gsc-art{width:min(75%,183px)}}
+@media(max-width:870px){#clients.gsc-complete .gsc-roster{--cols:3}#clients .gsc-inner,#clients.gsc-complete .gsc-inner{width:91%}#clients .gsc-art{width:min(85%,193px)}}
+@media(max-width:630px){
+ #clients.gsc-press{padding:2.8rem 0}
+ #clients .gsc-inner,#clients.gsc-complete .gsc-inner{width:90%}
+ #clients #gsc-title{font-size:clamp(2rem,8.4vw,2.75rem)}
+ #clients .gsc-overline{font-size:.75rem;margin-bottom:.76rem}
+ #clients .gsc-heading{display:block;margin-bottom:1rem}
+ #clients .gsc-explore,#clients .gsc-heading>.gsc-link{margin-top:.57rem}
+ #clients .gsc-explore{gap:0 1.2rem}
+ #clients a.gsc-link{font-size:.89rem}
+ #clients .gsc-roster,#clients.gsc-complete .gsc-roster{--cols:2}
+ #clients .gsc-art{width:min(90%,192px)}
+ #clients .gsc-logo{padding:1rem 0;gap:.65rem}
+ #clients .gsc-name{font-size:.8125rem;line-height:1.35;padding:0 .36rem}
+ #clients .gsc-reverse .gsc-art{width:min(84%,180px)}
+}
+@media(max-width:340px){#clients .gsc-name{font-size:.78rem;padding:0 .25rem}#clients .gsc-explore{column-gap:1rem}}
+@media(max-width:280px){#clients .gsc-roster,#clients.gsc-complete .gsc-roster{--cols:1}}
+@media(forced-colors:active){#clients .gsc-art{forced-color-adjust:none;background:#fff}#clients .gsc-reverse .gsc-art{background:#112f4b}#clients .gsc-overline::before{background:CanvasText}}
+@media print{#clients .gsc-roster{--cols:4}#clients .gsc-logo{break-inside:avoid}#clients .gsc-art{print-color-adjust:exact}}
+
+/* One opening line of six featured marks, then five per line. Balance the last tablet rows. */
+@media screen and (min-width:1151px){#clients.gsc-complete .gsc-logo:nth-child(-n+6){flex-basis:calc(100% / 6)}}
+@media screen and (min-width:631px) and (max-width:870px){#clients.gsc-complete .gsc-logo:nth-last-child(-n+4){flex-basis:50%}}

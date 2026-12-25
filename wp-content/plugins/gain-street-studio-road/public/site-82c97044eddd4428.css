@@ -1,0 +1,45 @@
+#gain-edition #service-finder{--sv-ink:#112f4b;--sv-paper:#faf3e6;--sv-gold:#ffb703;--sv-line:#112f4b55;max-width:1320px;padding:clamp(38px,5.8vw,94px) 0;border-top:1px solid var(--sv-line);color:var(--sv-ink);scroll-margin-top:16px}
+#gain-edition #service-finder *,#gain-edition #service-finder *:after{box-sizing:border-box;min-width:0}
+#gain-edition #service-finder :is([hidden],li[hidden]){display:none!important}
+#gain-edition #service-finder :is(a,button,summary,input):focus-visible,#gain-edition a.gsv-jump:focus-visible{outline:3px solid #075783!important;outline-offset:3px}
+#gain-edition #service-finder .gsv-head{display:grid;grid-template-columns:1fr .92fr;align-items:end;gap:8%;margin-bottom:34px}
+#gain-edition #service-finder h2{font:660 clamp(2.3rem,4vw,4.3rem)/1.08 var(--gsn-serif);color:inherit;letter-spacing:-.049em;text-align:left;margin:10px 0 16px}
+#gain-edition #service-finder p{font:500 1rem/1.62 var(--gsn-sans);margin:0;color:var(--sv-ink);text-align:left}
+#gain-edition #service-finder .gsv-category{font:760 .8rem/1.4 var(--gsn-sans);letter-spacing:.12em;text-transform:uppercase}
+#gain-edition #service-finder .gsv-query{display:block;background:var(--sv-ink);padding:23px 26px;border-radius:15px;color:white}
+#gain-edition #service-finder label{display:block;font:690 1rem/1.45 var(--gsn-sans);color:white;letter-spacing:0;margin-bottom:12px;text-transform:none}
+#gain-edition #service-finder .gsv-control{display:flex;gap:9px}
+#gain-edition #service-finder :is(input,button){font:550 1rem/1.4 var(--gsn-sans);min-height:50px;border-radius:8px;background:#fffaf0;color:var(--sv-ink);margin:0;padding:11px 13px;border:0;width:auto;box-shadow:none}
+#gain-edition #service-finder .gsv-control input{flex:1;width:0}
+#gain-edition #service-finder input::placeholder{color:#50637a;opacity:1}
+#gain-edition #service-finder .gsv-control button{background:var(--sv-gold);font-weight:735;cursor:pointer}
+#gain-edition #service-finder .gsv-control :is(input,button):focus-visible{outline-color:white!important}
+#gain-edition #service-finder #gsv-matches{margin-top:9px;color:#fffaf0;font-size:.91rem}
+#gain-edition #gsv-results{display:grid;grid-template-columns:1fr 1fr;align-items:start;column-gap:48px}
+#gain-edition #service-finder details.gsv-collection{display:block;break-inside:avoid;border:0;border-top:1px solid var(--sv-line);padding:0;margin:0;background:none;box-shadow:none;border-radius:0;scroll-margin-top:15px;overflow:visible}
+#gain-edition #service-finder details.gsv-collection summary{display:flex;min-height:63px;gap:12px;align-items:center;list-style:none;cursor:pointer;padding:13px 5px;border:0;background:none;color:var(--sv-ink);font:700 clamp(1rem,1.37vw,1.23rem)/1.38 var(--gsn-sans);letter-spacing:-.022em;text-transform:none}
+#gain-edition #service-finder summary::-webkit-details-marker{display:none}
+#gain-edition #service-finder details.gsv-collection summary:before{content:none}
+#gain-edition #service-finder details.gsv-collection summary:after{content:'+';width:31px;height:31px;display:grid;place-items:center;font:580 22px/1 var(--gsn-sans);position:static;flex:none;background:var(--sv-gold);color:var(--sv-ink);transform:none;border:0;border-radius:50%;margin:0}
+#gain-edition #service-finder details.gsv-collection[open] summary:after{content:'−';color:var(--sv-paper);background:var(--sv-ink)}
+#gain-edition #service-finder summary span{flex:1}
+#gain-edition #service-finder summary:hover span{text-decoration:underline;text-underline-offset:4px}
+#gain-edition #service-finder summary small{font:640 .9rem/1 var(--gsn-sans);color:#3e5871;flex:none}
+#gain-edition #service-finder details.gsv-collection ul{list-style:none;padding:0;margin:0 0 22px;display:block}
+#gain-edition #service-finder details.gsv-collection li{position:static;padding:0;margin:0;list-style:none;border-top:1px solid #112f4b21;display:block}
+#gain-edition #service-finder details.gsv-collection li:before,#gain-edition #service-finder details.gsv-collection li:after{content:none}
+#gain-edition #service-finder a.gsv-result{border:0;display:grid;gap:3px 12px;grid-template-columns:1fr auto;align-items:center;padding:12px 10px 12px 18px;color:var(--sv-ink);background:#fffcf572;font:670 .98rem/1.38 var(--gsn-sans);text-decoration:none}
+#gain-edition #service-finder a.gsv-result small{display:block;font:560 .86rem/1.45 var(--gsn-sans);color:#344f68;grid-column:1}
+#gain-edition #service-finder a.gsv-result:after{content:'↗';grid-column:2;grid-row:1/3;font-size:1.18rem}
+#gain-edition #service-finder a.gsv-result:is(:hover,:focus-visible){background:#ffe6a0}
+#gain-edition #service-finder .gsv-tail{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:24px;border-top:1px solid var(--sv-line);padding-top:14px}
+#gain-edition .gsv-tail a,#gain-edition #service-catalog .gsv-follow a.gsv-jump,#gain-edition .sku-row .gsv-follow a.gsv-jump{display:inline-flex;align-items:center;gap:10px;padding:9px 0;min-height:44px;font:700 .94rem/1.45 var(--gsn-sans);color:#143d5a;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;background:none;margin:0;border:0}
+#gain-edition .gsv-tail a:hover,#gain-edition a.gsv-jump:hover{text-decoration-thickness:2px}
+#gain-edition .sku-row p.gsv-follow,#gain-edition #service-catalog p.gsv-follow{margin:8px 0 0}
+@media(max-width:880px){
+ #gain-edition #service-finder .gsv-head{grid-template-columns:minmax(0,1fr);gap:20px;margin-bottom:19px}
+ #gain-edition #gsv-results{grid-template-columns:minmax(0,1fr)}
+ #gain-edition #service-finder .gsv-query{padding:19px}
+ #gain-edition #service-finder details.gsv-collection summary{padding:13px 2px;gap:9px}
+}
+@media(max-width:400px){#gain-edition #service-finder .gsv-query{padding:16px 13px}#gain-edition #service-finder .gsv-control :is(input,button){padding:10px 8px}#gain-edition #service-finder .gsv-control input::placeholder{font-size:.88rem}}
