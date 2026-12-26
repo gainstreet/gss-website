@@ -1,0 +1,23 @@
+#main .gs-visit [hidden]{display:none!important}
+#main #gs-topic-wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin:0 0 12px}
+#main #gs-topic-wrap label{font-weight:740;letter-spacing:-.02em;line-height:1.4;color:inherit}
+#main #gs-topic{box-sizing:border-box;min-height:50px;max-width:100%;max-inline-size:100%;min-width:0;border:1.5px solid #15374d;border-radius:8px;color:#102d42;background:#fff;font:600 16px/1.4 "Montserrat",Arial,sans-serif;padding:10px 15px;scroll-margin-top:50px;cursor:pointer}
+#main #gs-topic:focus-visible,#main #gs-change-topic:focus-visible{outline:3px solid #aa0033;outline-offset:4px;box-shadow:0 0 0 5px white}
+#main #gs-topic-wrap small{display:block;font-size:14px;line-height:1.5;max-width:52ch}
+#main #gs-contact-origin{display:block;font-size:14px;font-weight:620}
+#main #gs-message-intent{font-weight:720;font-size:clamp(16px,1.2vw,20px);letter-spacing:-.014em}
+#main #gs-change-topic{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700}
+#main #gs-note-copy{font-size:16px;max-width:50ch;margin-top:8px}
+#main #send-a-message{scroll-margin-top:18px}
+#main #book-a-call .gs-booking[hidden]{display:none!important}
+@media(max-width:700px){
+ #main #gs-topic-wrap{display:block}
+ #main #gs-topic{display:block;width:100%;margin:.35rem 0}
+ #main #gs-topic-wrap label{font-size:16px}
+ #main #gs-topic-wrap small{font-size:13px}
+ #main #send-a-message>*{min-width:0;max-width:100%}
+ #main #send-a-message a{white-space:normal;overflow-wrap:anywhere}
+ #main #send-a-message .gsn-actions{margin-top:0}
+}
+
+#main #book-a-call{scroll-margin-top:10px}
