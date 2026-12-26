@@ -1,0 +1,32 @@
+#main #gs-config .gsm-card .gs-price-note{margin:0 0 16px;font:600 14px/1.5 Montserrat,Arial,sans-serif;color:#173d56}
+#main #gs-config .gsm-card.gsm-bundle .gs-price-note{color:#fff6dc}
+#main .gsm-hero-copy .gsm-sub{line-height:1.45;font-size:clamp(13px,1.02vw,16px);max-width:42em}
+#main .gsm-hero-copy .gsm-outside{font-size:clamp(13px,1vw,15px)}
+#main .gs-plan-links{display:grid;list-style:none;margin:18px 0;padding:0;gap:0;max-width:630px;width:100%}
+#main .gs-plan-links li{list-style:none;display:block;margin:0;padding:0;border-top:1px solid #14375733}
+#main .gs-plan-links li:last-child{border-bottom:1px solid #14375733}
+#main .gs-plan-links li:before{display:none}
+#main .gs-plan-links a{padding:13px 0;display:flex;min-height:48px;justify-content:space-between;align-items:baseline;gap:5px 16px;flex-wrap:wrap;font:650 clamp(15px,1vw,17px)/1.45 Montserrat,Arial,sans-serif;color:#112f4b;text-decoration:none}
+#main .gs-plan-links a span{text-decoration:underline;text-underline-offset:4px;color:#a03;font-weight:780}
+#main .gs-plan-links a:focus-visible{outline:3px solid #a03;outline-offset:4px}
+#main .gs-plan-links strong{font-size:14px;font-weight:610}
+#main #gsn-cover .gsn-type p.gs-amount-line{display:block;max-width:38em;color:#173d56;font:540 clamp(15px,1.08vw,18px)/1.5 Montserrat,Arial,sans-serif;margin:18px 0 10px;text-wrap:pretty}
+#main #gsn-cover .gsn-type p.gs-amount-line strong{display:block;color:var(--gs-red);font-weight:810;letter-spacing:-.035em;font-size:clamp(20px,1.55vw,27px);margin-bottom:4px}
+#main #book-a-call #gs-intent{font-size:clamp(16px,1.2vw,21px);font-weight:780;letter-spacing:-.015em;line-height:1.45;text-transform:none;margin:0 0 8px;text-wrap:pretty}
+#main #book-a-call #gs-intent-note{font-size:clamp(14px,1vw,16px);line-height:1.5;margin:8px 0 20px;max-width:72ch}
+#main #book-a-call #gs-intent-note[hidden]{display:none}
+@media(max-width:700px){#main .gs-plan-links a{display:grid;gap:4px}#main #gs-config .gsm-card .gs-price-note{font-size:14px}#main .gsm-hero-copy .gsm-sub{font-size:13px;line-height:1.45}}
+
+
+#main #get-started .gs-trial-info{display:none}
+#main #gs-config .gsm-card .gs-price-note{margin-bottom:12px}
+#main #book-a-call #website-calendar{text-wrap:balance}
+@media(max-width:700px){
+ #main #gs-config:has(#gs-plan-crm.is-current) .gsm-timing:not(.gs-trial-info){display:none}
+ #main #gs-config:has(#gs-plan-crm.is-current) .gs-trial-info{display:block}
+ #main #gs-config .gsm-bundle .gsm-math{margin:6px 0 8px;font-size:14px}
+ #main #gs-config .gsm-card>ul{gap:7px;margin-block:10px}
+ #main #gs-config .gsm-card>ul>li{margin-block:0}
+ #main #gs-config .gsm-card .gsm-suit{margin-bottom:10px}
+ #main #gs-config .gsm-bundle .gs-price-note{font-size:14px}
+}
